@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hary print production guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="./doc-page.js"></script>
+<style>
+doc-page:not(:defined){visibility:hidden}
+body{margin:0;font-family:'Instrument Sans',system-ui,sans-serif;color:#171A19;-webkit-font-smoothing:antialiased}
+a{color:#171A19;text-decoration:underline;text-underline-offset:2px}
+a:hover{color:#5F6E6A}
+*{box-sizing:border-box}
+</style>
+</helmet>
+
+<doc-page size="a4" orientation="landscape">
+
+<section class="page" data-screen-label="01 Cover" style="background:#171A19;color:#F3F1EB;display:flex;flex-direction:column;justify-content:space-between;padding:16mm 18mm;position:relative;overflow:hidden">
+  <svg viewBox="0 0 100 89.31" style="position:absolute;right:-34mm;top:-26mm;width:190mm;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#5F6E6A"></path></svg>
+  <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:9pt;letter-spacing:.06em;text-transform:uppercase;color:#B9BCB8;position:relative"><span>08 Print and stationery</span><span>Version 1.0 · November 2026</span></div>
+  <div style="display:flex;flex-direction:column;gap:7mm;position:relative">
+    <span style="font-size:40pt;font-weight:600;letter-spacing:-.04em;line-height:.95">Print production<br>guide</span>
+    <div style="height:3pt;width:62mm;background:#F3F1EB"></div>
+    <div style="display:flex;flex-direction:column;gap:1.5mm;font-size:11.5pt;color:#E4E1DA"><span>A · Bleed and trim guidelines (pages 02–03)</span><span>B · Colour production guide (page 04)</span><span>C · Print quality checklist (page 05)</span></div>
+  </div>
+  <img src="../../02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="Hary" style="height:9mm;width:auto;align-self:flex-start;position:relative">
+</section>
+
+<section class="page" data-screen-label="02 Bleed and trim" style="background:#F3F1EB;display:grid;grid-template-columns:1fr 1.2fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:grid;place-items:center;background:#FFFFFF;border:.5pt solid #D9D6CE">
+    <svg viewBox="-14 -14 113 83" style="width:110mm;height:auto">
+      <rect x="-3" y="-3" width="91" height="61" fill="#171A19"></rect>
+      <path d="M41.62 30.98A30.6 30.6 0 1 1 79.72 30.98Z" transform="translate(0 -14)" fill="#5F6E6A"></path>
+      <rect x="0" y="0" width="85" height="55" fill="none" stroke="#FF00FF" stroke-width=".35"></rect>
+      <rect x="4" y="4" width="77" height="47" fill="none" stroke="#00AEEF" stroke-width=".35" stroke-dasharray="1.5 1"></rect>
+      <path d="M0 -4V-9M85 -4V-9M0 59V64M85 59V64M-4 0H-9M-4 55H-9M89 0H94M89 55H94" stroke="#171A19" stroke-width=".3"></path>
+      <text x="6" y="48" font-family="Instrument Sans" font-size="2.6" fill="#F3F1EB">Build without the unnecessary.</text>
+      <text x="42.5" y="-10.5" text-anchor="middle" font-family="JetBrains Mono" font-size="2.4" fill="#171A19">CROP MARKS · 1 MM OFFSET FROM BLEED</text>
+      <text x="42.5" y="67" text-anchor="middle" font-family="JetBrains Mono" font-size="2.4" fill="#FF00FF">TRIM 85 × 55</text>
+      <text x="6" y="8.5" font-family="JetBrains Mono" font-size="2.2" fill="#00AEEF">SAFE AREA 4 MM</text>
+      <text x="-3" y="-4.5" font-family="JetBrains Mono" font-size="2.2" fill="#5E625F">BLEED 3 MM</text>
+    </svg>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">A · Bleed and trim</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Extend colour past the edge. Keep content inside the safe area.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45">
+      <sc-for list="{{ terms }}" as="r" hint-placeholder-count="6"><div style="display:grid;grid-template-columns:30mm 1fr;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE"><span style="font-weight:600">{{ r.k }}</span><span style="color:#2B2F2D">{{ r.v }}</span></div></sc-for>
+    </div>
+    <span style="font-size:9pt;line-height:1.5;color:#5E625F">Every SVG source has a hidden GUIDES_HIDDEN layer showing the trim (magenta), safe area (cyan) and folds or zones (green). Show it while editing and hide it before export.</span>
+  </div>
+</section>
+
+<section class="page" data-screen-label="03 Specification table" style="background:#FFFFFF;display:flex;flex-direction:column;gap:4mm;padding:13mm 16mm">
+  <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:16pt;font-weight:500;letter-spacing:-.02em">A · Bleed, trim and safe area by item</span><span style="font-family:'JetBrains Mono',monospace;font-size:7.5pt;color:#5E625F">All sizes in mm · confirm with the printer before ordering</span></div>
+  <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:7.8pt;line-height:1.25">
+    <div style="display:grid;grid-template-columns:52mm 30mm 14mm 14mm 1fr;gap:3mm;padding:1.5mm 0;border-bottom:.5pt solid #D9D6CE;font-family:'JetBrains Mono',monospace;font-size:6.5pt;text-transform:uppercase;color:#5E625F"><span>Item</span><span>Trim</span><span>Bleed</span><span>Safe</span><span>Note</span></div>
+    <sc-for list="{{ specs }}" as="d" hint-placeholder-count="24"><div style="display:grid;grid-template-columns:52mm 30mm 14mm 14mm 1fr;gap:3mm;padding:1.05mm 0;border-bottom:.5pt solid #ECE9E2;align-items:baseline"><span style="font-weight:600">{{ d.a }}</span><span style="font-family:'JetBrains Mono',monospace">{{ d.t }}</span><span style="font-family:'JetBrains Mono',monospace">{{ d.b }}</span><span style="font-family:'JetBrains Mono',monospace">{{ d.s }}</span><span style="color:#3D413F">{{ d.n }}</span></div></sc-for>
+  </div>
+</section>
+
+<section class="page" data-screen-label="04 Colour production" style="background:#F3F1EB;display:grid;grid-template-columns:1fr 1.25fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;gap:5mm">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">B · Colour production</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Charcoal and Ivory carry the brand. Get those two right.</span>
+    <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.4fr 1fr;gap:3mm">
+      <div style="background:#171A19;color:#F3F1EB;padding:4mm;display:flex;flex-direction:column;justify-content:flex-end;gap:1mm"><span style="font-size:12pt;font-weight:600">Charcoal</span><span style="font-family:'JetBrains Mono',monospace;font-size:7.5pt;line-height:1.6">#171A19<br>CMYK 12 0 4 90<br>Rich black for large areas:<br>60 40 40 100</span></div>
+      <div style="background:#F3F1EB;border:.5pt solid #D9D6CE;padding:4mm;display:flex;flex-direction:column;justify-content:flex-end;gap:1mm"><span style="font-size:12pt;font-weight:600">Ivory</span><span style="font-family:'JetBrains Mono',monospace;font-size:7.5pt;line-height:1.6">#F3F1EB<br>CMYK 0 1 3 5<br>Or a warm-white stock,<br>no ink</span></div>
+      <div style="background:#5F6E6A;color:#F3F1EB;padding:4mm;display:flex;flex-direction:column;justify-content:flex-end;gap:1mm"><span style="font-size:11pt;font-weight:600">Slate</span><span style="font-family:'JetBrains Mono',monospace;font-size:7.5pt;line-height:1.6">#5F6E6A · CMYK 14 0 4 57</span></div>
+      <div style="background:#FFFFFF;border:.5pt solid #D9D6CE;padding:4mm;display:flex;flex-direction:column;justify-content:flex-end;gap:1mm"><span style="font-size:11pt;font-weight:600">Pantone</span><span style="font-size:8pt;line-height:1.45;color:#3D413F">Not yet specified. Match from a physical swatch book at the first press proof.</span></div>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45;align-self:center">
+    <sc-for list="{{ colour }}" as="r" hint-placeholder-count="9"><div style="display:grid;grid-template-columns:36mm 1fr;padding:2.6mm 0;border-bottom:.5pt solid #D9D6CE"><span style="font-weight:600">{{ r.k }}</span><span style="color:#2B2F2D">{{ r.v }}</span></div></sc-for>
+  </div>
+</section>
+
+<section class="page" data-screen-label="05 Quality checklist" style="background:#FFFFFF;display:grid;grid-template-columns:1fr 1fr;gap:12mm;padding:14mm 18mm">
+  <div style="display:flex;flex-direction:column;gap:4mm">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">C · Print quality checklist</span>
+    <span style="font-size:18pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Before the file goes to the printer</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+      <sc-for list="{{ before }}" as="c" hint-placeholder-count="11"><div style="display:grid;grid-template-columns:6mm 1fr;gap:3mm;padding:2.1mm 0;border-bottom:.5pt solid #D9D6CE;font-size:9.3pt;line-height:1.4;align-items:start"><span style="width:3.6mm;height:3.6mm;border:.6pt solid #171A19;margin-top:.4mm"></span><span>{{ c }}</span></div></sc-for>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:4mm">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Proof and delivery</span>
+    <span style="font-size:18pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">When the proof and the job arrive</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+      <sc-for list="{{ after }}" as="c" hint-placeholder-count="9"><div style="display:grid;grid-template-columns:6mm 1fr;gap:3mm;padding:2.1mm 0;border-bottom:.5pt solid #D9D6CE;font-size:9.3pt;line-height:1.4;align-items:start"><span style="width:3.6mm;height:3.6mm;border:.6pt solid #171A19;margin-top:.4mm"></span><span>{{ c }}</span></div></sc-for>
+    </div>
+    <div style="margin-top:auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm;font-size:8.5pt">
+      <div style="display:flex;flex-direction:column;gap:6mm"><span style="font-family:'JetBrains Mono',monospace;font-size:7pt;color:#5E625F">CHECKED BY</span><span style="border-top:.5pt solid #171A19"></span></div>
+      <div style="display:flex;flex-direction:column;gap:6mm"><span style="font-family:'JetBrains Mono',monospace;font-size:7pt;color:#5E625F">APPROVED BY</span><span style="border-top:.5pt solid #171A19"></span></div>
+      <div style="display:flex;flex-direction:column;gap:6mm"><span style="font-family:'JetBrains Mono',monospace;font-size:7pt;color:#5E625F">DATE</span><span style="border-top:.5pt solid #171A19"></span></div>
+    </div>
+  </div>
+</section>
+
+</doc-page>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const done = () => { const d = document.querySelector('doc-page'); const s = d && d.shadowRoot && d.shadowRoot.querySelector('.sheet'); return s && s.classList.contains('paginated'); };
+    const kick = () => { const d = document.querySelector('doc-page'); if (d && d._measure) d._measure(); };
+    const start = Date.now();
+    this.pg = setInterval(() => { kick(); if (done() || Date.now() - start > 15000) clearInterval(this.pg); }, 250);
+    this.onLoad = () => kick();
+    window.addEventListener('load', this.onLoad);
+  }
+  componentWillUnmount() { clearInterval(this.pg); window.removeEventListener('load', this.onLoad); }
+  renderVals() {
+    const kv = a => a.map(r => ({ k: r[0], v: r[1] }));
+    return {
+      terms: kv([['Trim','The finished size, where the sheet is cut.'],['Bleed','Background colour and the Crop extend 3 mm past the trim (10 mm on large format), so cutting tolerance never leaves a white edge.'],['Safe area','Text, the logo and anything important stay inside it: 4 mm on cards, 6–8 mm on A6–A5, 10–15 mm on A4 and larger, 40–100 mm on banners.'],['Crop marks','Included on small formats (cards, A6–A3) in the print PDFs. Large-format printers use their own marks.'],['Folds','Tri-fold A4: panels 97 / 100 / 100 mm, so the inside flap folds without buckling.'],['Envelopes','Bought ready-made, so they\u2019re printed without bleed. Keep the address window area clear.']]),
+      specs: [
+        ['Business card','85 × 55','3','4','Two pages: front, back'],['Letterhead / continuation','210 × 297','3','15','Writing area 50–267 mm from the top; fold marks at 99 and 198'],['Envelope DL / C5 / C4','220×110 · 229×162 · 324×229','0','10','Printed on ready-made envelopes'],
+        ['Notepad A5 · memo pad A6','148 × 210 · 105 × 148','3','8 · 6','Glue edge at the top; 50 sheets'],['Presentation folder','445 × 310 (outer)','3','12','The printer supplies the die-line; spine 5 mm'],['Document cover','210 × 297','3','15',''],['Sticky note','76 × 76','0','4','Adhesive strip at the top 12 mm'],
+        ['Staff ID · access card','54 × 86 · 86 × 54','2','3','CR80 card printer; keep chip and stripe zones clear'],['Name badge','90 × 55','2','4','Insert for a reusable holder'],['Flyer A5','148 × 210','3','8','Two pages: front, back'],['Brochure tri-fold','297 × 210','3','8','Folds at 97 and 197 (outside)'],
+        ['Poster A2','420 × 594','3','15','Scales in proportion to A3/A1'],['Banner','2000 × 1000','10','50','Eyelets every 940 mm'],['Roll-up','850 × 2000','10','40','Bottom 150 mm sits inside the base'],['Event backdrop','3000 × 2250','10','100','Logo at head height for photos'],
+        ['Stickers','Ø 50 · 80 × 30','2','4 · 3','Die-cut to shape'],['Company profile pages','210 × 297','3','15','Saddle-stitched; pages in multiples of 4'],['Service brochure','297 × 210','3','8','Tri-fold, as above'],['Campaign concept board','420 × 297','3','15','For review, not print runs'],
+        ['Print ads','210 × 297 · 210 × 148.5','3','12 · 10','Check each publication\u2019s spec'],['Cards: thank-you, welcome, promo, invitation','148 × 105','3','6','Two pages: front, back'],['Client information sheet','210 × 297','3','15',''],['Event badge A6 · agenda A5','105 × 148 · 148 × 210','3','6 · 8','Lanyard slot 15 × 3 mm on the badge'],['Exhibition counter','1000 × 900','10','40','Confirm the stand system size']
+      ].map(d => ({ a: d[0], t: d[1], b: d[2], s: d[3], n: d[4] })),
+      colour: kv([['Colour mode','Supply PDFs to the printer\u2019s profile (usually Coated FOGRA39 or PSO Uncoated). The sources are RGB, so convert at export, not before.'],['Paper','Uncoated warm white is preferred. It suits the calm, flat identity and makes Ivory possible without ink.'],['Large dark areas','Use the rich black build for Charcoal backgrounds, so they print deep and even, not grey.'],['Small black text','Under 12 pt: 100% K only, never rich black, to avoid colour fringing.'],['Ivory backgrounds','On uncoated stock, use a warm-white paper and no ink; on coated stock, print the CMYK value.'],['Slate','Background colour only. Check it on the proof: it can drift green on uncoated paper.'],['Proofing','Always ask for a hard proof on the real paper for the first run of any item. Screens can\u2019t show uncoated colour.'],['Finishes','Matte or uncoated only. No gloss, foil, spot UV or metallic inks.'],['Large format','Ask for a printed strip of Charcoal and Slate on the actual material (PVC, fabric) before the full run.']]),
+      before: ['The file is the latest version, and placeholder [brackets] have been replaced.','Names, numbers, emails and the web address have been checked letter by letter.','Text and the logo sit inside the safe area (show GUIDES_HIDDEN).','Background colours extend into the bleed.','The logo is the master file, not resized out of proportion, recoloured or redrawn.','Fonts are outlined (the print PDFs already are) or embedded.','Images are at least 300 dpi at final size (150 dpi for large format).','Colour has been converted to the printer\u2019s profile; small text is 100% K.','The PDF is exported as PDF/X-4 with crop marks where needed.','Two-sided items: the page order is front, then back.','The file is named HARY_[Item]_FINAL.pdf and saved to Print_Ready_Files.'],
+      after: ['The proof is on the specified paper and finish.','Charcoal is deep and even; Ivory is warm, not yellow or grey.','Nothing important is trimmed; there are no white edges.','Folds sit on the fold lines; panels are the right way up.','Text is sharp; there are no missing or substituted characters.','The quantity, size and paper match the order.','The delivery has been spot-checked: first, middle and last sheets.','Approved files and the printer\u2019s details are recorded in Print_Ready_Files.','Any issue is noted for the next run.']
+    };
+  }
+}
+</script>
+</body>
+</html>

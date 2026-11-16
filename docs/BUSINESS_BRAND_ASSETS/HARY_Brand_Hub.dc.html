@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hary brand hub</title>
+<link rel="icon" href="07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY/hary-asset-data.js"></script>
+<script src="image-slot.js"></script>
+<style>
+body{margin:0;background:#F3F1EB;color:#171A19;font-family:'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#171A19;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:#5F6E6A}
+*{box-sizing:border-box}
+input,select,button{font-family:inherit}
+@media print{[data-noprint]{display:none !important}body{background:#FFFFFF}}
+</style>
+</helmet>
+
+<div style="display:flex;min-height:100vh;align-items:flex-start">
+
+<sc-if value="{{ ui.backdrop }}" hint-placeholder-val="{{ false }}"><div data-noprint="" onClick="{{ closeMenu }}" style="position:fixed;inset:0;background:rgba(23,26,25,.45);z-index:40"></div></sc-if>
+
+<sc-if value="{{ ui.showSide }}" hint-placeholder-val="{{ true }}">
+<aside data-noprint="" style="position:{{ ui.sidePos }};top:0;left:0;z-index:50;width:288px;flex-shrink:0;height:100vh;overflow-y:auto;background:{{ sb.bg }};color:{{ sb.fg }};display:flex;flex-direction:column;border-right:1px solid {{ sb.line }}">
+  <a href="#/home" style="display:flex;align-items:center;gap:12px;padding:24px 20px 18px;text-decoration:none;color:{{ sb.fg }}">
+    <img src="{{ sb.logo }}" alt="Hary" style="height:26px;width:auto;display:block">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:{{ sb.muted }};padding-top:5px">Brand hub</span>
+  </a>
+  <div style="padding:0 16px 10px"><a href="HARY_Brand_Studio.dc.html" style="display:flex;justify-content:space-between;align-items:center;padding:11px 12px;background:#F3F1EB;color:#171A19;text-decoration:none;font-size:14px;font-weight:500"><span>Open Brand Studio</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">217 templates →</span></a></div>
+  <div style="padding:0 16px 14px">
+    <input value="{{ q }}" onChange="{{ onQ }}" placeholder="Search pages and files" style="width:100%;height:38px;padding:0 12px;border:1px solid {{ sb.line }};background:{{ sb.inBg }};color:{{ sb.fg }};font-size:14px;outline:none">
+  </div>
+  <nav style="display:flex;flex-direction:column;gap:2px;padding:0 8px 24px">
+    <sc-for list="{{ nav }}" as="g" hint-placeholder-count="6">
+      <div style="display:flex;flex-direction:column;gap:1px;padding-top:{{ g.pt }}">
+        <sc-if value="{{ g.sup }}" hint-placeholder-val="{{ false }}"><span style="padding:6px 12px 2px;font-size:12px;font-weight:600;color:{{ sb.fg }}">{{ g.sup }}</span></sc-if>
+        <sc-if value="{{ g.title }}" hint-placeholder-val="{{ true }}"><span style="padding:6px 12px 4px;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:{{ sb.muted }}">{{ g.title }}</span></sc-if>
+        <sc-for list="{{ g.items }}" as="it" hint-placeholder-count="4">
+          <a href="#/{{ it.id }}" style="display:flex;gap:10px;align-items:baseline;padding:7px 12px;text-decoration:none;font-size:14px;line-height:1.3;background:{{ it.bg }};color:{{ it.fg }}" style-hover="background:{{ sb.hover }}">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;min-width:18px;color:{{ it.nfg }}">{{ it.num }}</span><span>{{ it.label }}</span>
+          </a>
+        </sc-for>
+      </div>
+    </sc-for>
+  </nav>
+  <div style="margin-top:auto;padding:16px 20px 22px;border-top:1px solid {{ sb.line }};font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.04em;color:{{ sb.muted }};line-height:1.6">Identity 1.0 · Grounded Circle<br>Approved Nov 2026</div>
+</aside>
+</sc-if>
+
+<main style="flex:1;min-width:0;display:flex;flex-direction:column;min-height:100vh">
+  <sc-if value="{{ ui.narrow }}" hint-placeholder-val="{{ false }}">
+    <div data-noprint="" style="position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;background:#171A19">
+      <a href="#/home" style="display:flex;text-decoration:none"><img src="02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="Hary" style="height:22px;width:auto"></a>
+      <button onClick="{{ openMenu }}" style="height:36px;padding:0 14px;background:#F3F1EB;color:#171A19;border:0;font-size:14px;font-weight:500;cursor:pointer">Menu</button>
+    </div>
+  </sc-if>
+
+  <div style="width:100%;max-width:1120px;margin:0 auto;padding:clamp(28px,5vw,56px) clamp(20px,4vw,48px) 40px;display:flex;flex-direction:column;gap:40px;flex:1">
+
+    <header style="display:flex;flex-direction:column;gap:18px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F;word-break:break-word">{{ meta.crumb }}</span>
+      <h1 style="margin:0;font-weight:500;font-size:clamp(36px,5vw,56px);letter-spacing:-.035em;line-height:1">{{ meta.title }}</h1>
+      <div style="height:4px;width:72px;background:#171A19"></div>
+      <p style="margin:0;max-width:62ch;font-size:clamp(17px,1.6vw,19px);line-height:1.5;color:#3D413F;text-wrap:pretty">{{ meta.lead }}</p>
+      <div data-noprint="" style="display:flex;flex-wrap:wrap;gap:8px;padding-top:4px">
+        <sc-for list="{{ meta.actions }}" as="a" hint-placeholder-count="0">
+          <a href="{{ a.href }}" download="{{ a.dl }}" target="{{ a.target }}" onClick="{{ a.click }}" style="display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;font-size:14px;font-weight:500;text-decoration:none;cursor:pointer;background:{{ a.bg }};color:{{ a.fg }};border:1px solid #171A19" style-hover="opacity:.86">{{ a.label }}</a>
+        </sc-for>
+        <button onClick="{{ printPage }}" style="display:inline-flex;align-items:center;height:40px;padding:0 16px;font-size:14px;font-weight:500;cursor:pointer;background:transparent;color:#171A19;border:1px solid #D9D6CE" style-hover="background:#ECE9E2">Save as PDF</button>
+      </div>
+    </header>
+
+    <!-- SEARCH -->
+    <sc-if value="{{ is.search }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:32px">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Pages · {{ sr.pageCount }}</span>
+          <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+            <sc-for list="{{ sr.pages }}" as="r" hint-placeholder-count="3">
+              <a href="#/{{ r.id }}" onClick="{{ clearQ }}" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:14px 0;border-bottom:1px solid #D9D6CE;text-decoration:none;font-size:16px"><span>{{ r.label }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">{{ r.group }} →</span></a>
+            </sc-for>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Files · {{ sr.fileCount }}</span>
+          <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+            <sc-for list="{{ sr.files }}" as="f" hint-placeholder-count="4">
+              <div style="display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid #D9D6CE">
+                <div style="width:52px;height:40px;background:{{ f.tbg }};border:1px solid #ECE9E2;display:grid;place-items:center;overflow:hidden"><sc-if value="{{ f.isImg }}" hint-placeholder-val="{{ false }}"><img src="{{ f.href }}" alt="" loading="lazy" style="max-width:80%;max-height:70%;display:block"></sc-if><sc-if value="{{ f.noImg }}" hint-placeholder-val="{{ true }}"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#5E625F">{{ f.f }}</span></sc-if></div>
+                <div style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-family:'JetBrains Mono',monospace;font-size:12.5px;word-break:break-all">{{ f.name }}</span><span style="font-size:13px;color:#5E625F;word-break:break-word">{{ f.folder }}</span></div>
+                <a href="{{ f.href }}" download="{{ f.dl }}" target="{{ f.target }}" style="display:inline-flex;align-items:center;height:34px;padding:0 12px;font-size:13px;font-weight:500;text-decoration:none;background:#171A19;color:#F3F1EB">{{ f.act }}</a>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- HOME -->
+    <sc-if value="{{ is.home }}" hint-placeholder-val="{{ true }}">
+      <section style="display:flex;flex-direction:column;gap:56px">
+        <div style="background:#171A19;color:#F3F1EB;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px;align-items:end;padding:clamp(28px,5vw,56px);position:relative;overflow:hidden">
+          <svg viewBox="0 0 100 89.31" style="position:absolute;right:-90px;top:-70px;width:420px;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#5F6E6A"></path></svg>
+          <div style="display:flex;flex-direction:column;gap:22px;position:relative">
+            <img src="02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="Hary" style="width:min(100%,300px);height:auto;display:block">
+            <span style="font-size:20px;letter-spacing:-.01em">Build without the unnecessary.</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:12px;position:relative">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#C9CCC7">Find anything</span>
+            <input value="{{ q }}" onChange="{{ onQ }}" placeholder="Logo, colours, invoice, favicon…" style="width:100%;height:48px;padding:0 16px;border:0;background:#F3F1EB;color:#171A19;font-size:16px;outline:none">
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid #171A19;padding-bottom:12px"><span style="font-size:24px;font-weight:500;letter-spacing:-.02em">00 · Brand overview and asset index</span><span style="font-size:14px;color:#5E625F">Start with these</span></div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px">
+            <sc-for list="{{ home.groups }}" as="g" hint-placeholder-count="4">
+              <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:22px;display:flex;flex-direction:column;gap:14px">
+                <div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">{{ g.folder }}</span><span style="font-size:19px;font-weight:500;letter-spacing:-.01em">{{ g.title }}</span><span style="font-size:14px;line-height:1.45;color:#3D413F">{{ g.desc }}</span></div>
+                <div style="display:flex;flex-direction:column;border-top:1px solid #ECE9E2">
+                  <sc-for list="{{ g.items }}" as="it" hint-placeholder-count="4"><a href="#/{{ it.id }}" style="display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #ECE9E2;text-decoration:none;font-size:14px"><span>{{ it.label }}</span><span style="color:#5E625F">→</span></a></sc-for>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid #171A19;padding-bottom:12px"><span style="font-size:24px;font-weight:500;letter-spacing:-.02em">The library · 01–16</span><span style="font-size:14px;color:#5E625F">{{ home.fileTotal }} files</span></div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+            <sc-for list="{{ home.lib }}" as="s" hint-placeholder-count="16">
+              <a href="#/s{{ s.n }}" style="background:#FFFFFF;padding:18px;display:flex;flex-direction:column;gap:10px;text-decoration:none;min-height:150px" style-hover="background:#F7F6F2">
+                <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500">{{ s.n }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:3px 7px;border:1px solid #D9D6CE;background:{{ s.st.bg }};color:{{ s.st.fg }}">{{ s.st.l }}</span></div>
+                <span style="font-size:17px;font-weight:500;letter-spacing:-.01em">{{ s.t }}</span>
+                <span style="font-size:13px;line-height:1.45;color:#5E625F;text-wrap:pretty">{{ s.d }}</span>
+                <span style="margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">{{ s.count }} files</span>
+              </a>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px">
+          <a href="#/register" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:20px;display:flex;flex-direction:column;gap:4px;text-decoration:none"><span style="font-size:32px;font-weight:600;letter-spacing:-.03em">{{ home.cFinal }}</span><span style="font-size:14px;color:#3D413F">Final, approved files</span></a>
+          <a href="#/register" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:20px;display:flex;flex-direction:column;gap:4px;text-decoration:none"><span style="font-size:32px;font-weight:600;letter-spacing:-.03em">{{ home.cReview }}</span><span style="font-size:14px;color:#3D413F">Production files in review</span></a>
+          <a href="#/register" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:20px;display:flex;flex-direction:column;gap:4px;text-decoration:none"><span style="font-size:32px;font-weight:600;letter-spacing:-.03em">{{ home.cPending }}</span><span style="font-size:14px;color:#3D413F">Items still to produce</span></a>
+          <a href="#/s12" style="background:#171A19;color:#F3F1EB;padding:20px;display:flex;flex-direction:column;gap:6px;text-decoration:none"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#C9CCC7">Before launch</span><span style="font-size:15px;line-height:1.4">Trademark search not yet conducted →</span></a>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- 01 BRAND INTRODUCTION -->
+    <sc-if value="{{ is.intro }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:48px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px">
+          <p style="margin:0;font-size:clamp(26px,3vw,36px);font-weight:500;letter-spacing:-.025em;line-height:1.12;text-wrap:pretty">Many people know that solutions exist. Hary knows which ones fit, and how to make them work.</p>
+          <div style="display:flex;flex-direction:column;gap:18px;font-size:16px;line-height:1.6;color:#2B2F2D">
+            <div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">What Hary is</span><span style="text-wrap:pretty">An intelligent business enabler. Hary helps businesses understand what they need, evaluate their options and find a practical way forward.</span></div>
+            <div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Who this hub is for</span><span style="text-wrap:pretty">The Hary team, and anyone producing work for Hary: designers, developers, printers, agencies and partners.</span></div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.015em">How to use this hub</span>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px">
+            <a href="#/summary" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">01</span><span style="font-size:19px;font-weight:500">Understand</span><span style="font-size:14px;line-height:1.5;color:#3D413F">Read the brand overview: who Hary is, the story, values and positioning.</span><span style="font-size:14px;margin-top:auto">Identity summary →</span></a>
+            <a href="#/index" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">02</span><span style="font-size:19px;font-weight:500">Find</span><span style="font-size:14px;line-height:1.5;color:#3D413F">Search, browse the asset index, or ask the location guide where something is.</span><span style="font-size:14px;margin-top:auto">Asset index →</span></a>
+            <a href="#/quick" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">03</span><span style="font-size:19px;font-weight:500">Apply</span><span style="font-size:14px;line-height:1.5;color:#3D413F">Use the quick references, download files, copy colours and open the templates.</span><span style="font-size:14px;margin-top:auto">Brand quick guide →</span></a>
+          </div>
+        </div>
+        <span style="font-size:13px;color:#5E625F">The mission, vision, audience and positioning wording is a draft for the brand owner to confirm.</span>
+      </section>
+    </sc-if>
+
+    <!-- 02 IDENTITY SUMMARY -->
+    <sc-if value="{{ is.summary }}" hint-placeholder-val="{{ false }}">
+      <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px">
+        <a href="#/logo" style="background:#171A19;color:#F3F1EB;padding:24px;display:flex;flex-direction:column;gap:14px;text-decoration:none;min-height:280px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#C9CCC7">Symbol</span><div style="flex:1;display:grid;place-items:center"><svg viewBox="0 0 100 89.31" style="width:110px;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#F3F1EB"></path></svg></div><span style="font-size:15px;line-height:1.45">Grounded Circle: a full circle with one straight cut at its base, so it can stand. →</span></a>
+        <a href="#/logo" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:14px;text-decoration:none;min-height:280px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Logo</span><div style="flex:1;display:grid;place-items:center"><img src="02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg" alt="" style="width:72%;height:auto"></div><span style="font-size:15px;line-height:1.45">"hary" in lowercase, Instrument Sans SemiBold, outlined and respaced. The symbol sits on the baseline. →</span></a>
+        <a href="#/palette" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:14px;text-decoration:none;min-height:280px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Colour</span><div style="flex:1;display:grid;grid-template-columns:2fr 2fr 1fr 1fr;min-height:110px"><div style="background:#171A19"></div><div style="background:#F3F1EB;box-shadow:inset 0 0 0 1px #D9D6CE"></div><div style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #D9D6CE"></div><div style="background:#5F6E6A"></div></div><span style="font-size:15px;line-height:1.45">Charcoal, Ivory and White. Slate is a secondary background only. →</span></a>
+        <a href="#/type" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:14px;text-decoration:none;min-height:280px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Typography</span><div style="flex:1;display:flex;align-items:center;gap:20px"><span style="font-size:84px;font-weight:600;letter-spacing:-.04em;line-height:.9">Aa</span><span style="font-family:'JetBrains Mono',monospace;font-size:26px">Aa</span></div><span style="font-size:15px;line-height:1.45">Instrument Sans for everything. JetBrains Mono for labels and figures. →</span></a>
+        <a href="#/style" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:14px;text-decoration:none;min-height:280px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Visual elements</span><div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:10px"><span style="font-size:24px;font-weight:600;letter-spacing:-.03em;line-height:1">Two tools,<br>not five.</span><div style="height:4px;width:62%;background:#171A19"></div></div><span style="font-size:15px;line-height:1.45">The Ground Line, the Crop, the Symbol Frame and line icons, all taken from the symbol. Nothing else is added. →</span></a>
+        <a href="#/values" style="background:#F3F1EB;border:1px solid #171A19;padding:24px;display:flex;flex-direction:column;gap:14px;text-decoration:none;min-height:280px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Voice and tagline</span><div style="flex:1;display:flex;align-items:center"><span style="font-size:26px;font-weight:500;letter-spacing:-.02em;line-height:1.1">Build without the unnecessary.</span></div><span style="font-size:15px;line-height:1.45">Plain words. Lead with the answer. Recommend, don't list. →</span></a>
+      </section>
+    </sc-if>
+
+    <!-- 03 BRAND STORY -->
+    <sc-if value="{{ is.story }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:56px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px;align-items:center">
+          <div style="display:flex;flex-direction:column;gap:14px;font-size:17px;line-height:1.6;color:#2B2F2D">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">The insight</span>
+            <span style="text-wrap:pretty">Businesses are surrounded by solutions: tools, services, platforms and advice. Knowing that solutions exist is easy. Knowing which ones are right, and making them work, is the hard part.</span>
+            <span style="text-wrap:pretty">That is where Hary works: understanding the business first, choosing only what fits, and staying until it works.</span>
+          </div>
+          <div style="background:#171A19;aspect-ratio:4/3;display:grid;place-items:center"><svg viewBox="0 0 100 89.31" style="width:34%;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#F3F1EB"></path></svg></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px">
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-size:19px;font-weight:500">The symbol</span><span style="font-size:15px;line-height:1.55;color:#3D413F">A circle holds every possibility, but it can't stand still. One straight cut at its base gives it a footing: possibility made practical.</span></div>
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-size:19px;font-weight:500">What it doesn't do</span><span style="font-size:15px;line-height:1.55;color:#3D413F">It doesn't illustrate what Hary does. It identifies Hary, and it will take its meaning from how Hary behaves, through consistent use over time.</span></div>
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:8px"><span style="font-size:19px;font-weight:500">The tagline</span><span style="font-size:15px;line-height:1.55;color:#3D413F">"Build without the unnecessary" describes the method and the mark alike: one decision, nothing added.</span></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.015em">How the identity was developed</span>
+          <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+            <div style="display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.5"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">Rounds 1–3</span><span>Threshold, Keystone and Convergence explored. Set aside: too architectural, and the last one read as the letter Y. <a href="#/s16">Archive</a></span></div>
+            <div style="display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.5"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">Round 4</span><span>Twelve abstract concepts in three territories: Distinction, Resolution and Alignment. <a href="../Hary%20Identity%20R4.dc.html" target="_blank">Development document</a></span></div>
+            <div style="display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.5"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">Nov 2026</span><span style="font-weight:600">A1 Grounded Circle approved. Identity 1.0.</span></div>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- 04 MISSION AND VISION -->
+    <sc-if value="{{ is.mission }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:12px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:12px">
+          <div style="background:#171A19;color:#F3F1EB;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:20px;min-height:300px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#C9CCC7">Mission · what we do every day</span><span style="margin-top:auto;font-size:clamp(26px,3vw,34px);font-weight:500;letter-spacing:-.025em;line-height:1.12">Help businesses make better decisions and act on them, with nothing unnecessary in the way.</span></div>
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:20px;min-height:300px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Vision · where we are going</span><span style="margin-top:auto;font-size:clamp(26px,3vw,34px);font-weight:500;letter-spacing:-.025em;line-height:1.12">Every business has a capable partner that sees clearly what matters.</span></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid #D9D6CE;font-size:15px"><span><strong style="font-weight:600">Purpose in one line:</strong> Build without the unnecessary.</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;padding:3px 8px;border:1px dashed #8A8E8B;color:#5E625F">DRAFT · OWNER TO CONFIRM</span></div>
+      </section>
+    </sc-if>
+
+    <!-- 05 VALUES -->
+    <sc-if value="{{ is.values }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:48px">
+        <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+          <div style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,1.2fr);gap:20px;padding:10px 0;border-bottom:1px solid #D9D6CE;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F"><span>Value</span><span>What it means</span><span>In practice</span></div>
+          <sc-for list="{{ values }}" as="v" hint-placeholder-count="5">
+            <div style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,1.2fr);gap:20px;padding:18px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.5;align-items:baseline"><span style="font-size:20px;font-weight:500;letter-spacing:-.01em">{{ v.n }}</span><span>{{ v.m }}</span><span style="color:#3D413F">{{ v.p }}</span></div>
+          </sc-for>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Personality</span>
+          <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+            <div style="display:grid;grid-template-columns:1fr 1fr;padding:10px 0;border-bottom:1px solid #D9D6CE;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F"><span>Hary is</span><span>Hary is not</span></div>
+            <sc-for list="{{ persona }}" as="p" hint-placeholder-count="5"><div style="display:grid;grid-template-columns:1fr 1fr;padding:14px 0;border-bottom:1px solid #D9D6CE;font-size:clamp(18px,2vw,22px);letter-spacing:-.01em"><span>{{ p.is }}</span><span style="color:#5E625F">{{ p.not }}</span></div></sc-for>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- 06 POSITIONING -->
+    <sc-if value="{{ is.positioning }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:40px">
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:18px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Positioning statement · draft</span>
+          <p style="margin:0;font-size:clamp(22px,2.6vw,30px);font-weight:500;letter-spacing:-.02em;line-height:1.25;text-wrap:pretty">For <u>business owners and leadership teams</u> facing decisions about tools, processes and growth, Hary is the <u>intelligent business enabler</u> that works out what is actually needed and makes it work. Unlike providers that sell more, Hary recommends only what fits, including nothing at all.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+          <sc-for list="{{ position }}" as="p" hint-placeholder-count="6"><div style="background:#FFFFFF;padding:20px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">{{ p.k }}</span><span style="font-size:15px;line-height:1.5">{{ p.v }}</span></div></sc-for>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- LOGO REFERENCE -->
+    <sc-if value="{{ is.logo }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:40px">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div data-noprint="" style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end">
+            <div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Configuration</span><div style="display:flex;border:1px solid #171A19"><sc-for list="{{ lg.cfgs }}" as="b" hint-placeholder-count="3"><button onClick="{{ b.on }}" style="height:38px;padding:0 16px;border:0;font-size:14px;font-weight:500;cursor:pointer;background:{{ b.bg }};color:{{ b.fg }}">{{ b.l }}</button></sc-for></div></div>
+            <div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Colour</span><div style="display:flex;border:1px solid #171A19"><sc-for list="{{ lg.cols }}" as="b" hint-placeholder-count="4"><button onClick="{{ b.on }}" style="height:38px;padding:0 16px;border:0;font-size:14px;font-weight:500;cursor:pointer;background:{{ b.bg }};color:{{ b.fg }}">{{ b.l }}</button></sc-for></div></div>
+          </div>
+          <div style="background:{{ lg.bg }};border:1px solid #D9D6CE;min-height:clamp(260px,38vw,420px);display:grid;place-items:center;padding:40px"><img src="{{ lg.svg }}" alt="Hary logo" style="width:{{ lg.w }};max-width:100%;height:auto;display:block"></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <button onClick="{{ lg.copyPath }}" style="background:transparent;border:0;padding:0;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3D413F;cursor:pointer;text-align:left;word-break:break-all" title="Copy path">{{ lg.svg }} ⧉</button>
+            <div data-noprint="" style="display:flex;gap:8px;flex-wrap:wrap">
+              <a href="{{ lg.svg }}" download="{{ lg.svgName }}" style="display:inline-flex;align-items:center;height:40px;padding:0 16px;font-size:14px;font-weight:500;text-decoration:none;background:#171A19;color:#F3F1EB">Download SVG</a>
+              <a href="{{ lg.png }}" download="{{ lg.pngName }}" style="display:inline-flex;align-items:center;height:40px;padding:0 16px;font-size:14px;font-weight:500;text-decoration:none;background:transparent;color:#171A19;border:1px solid #171A19">Download PNG · 1600 px</a>
+            </div>
+          </div>
+        </div>
+        <div style="background:#171A19;color:#F3F1EB;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
+          <div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#C9CCC7">Definitive master · never overwrite</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;word-break:break-all">01_PRIMARY_LOGO/01_MASTER_LOGO</span></div>
+          <div data-noprint="" style="display:flex;gap:8px;flex-wrap:wrap">
+            <a href="01_PRIMARY_LOGO/01_MASTER_LOGO/HARY_Logo_Primary_Charcoal_MASTER_FINAL.svg" download="HARY_Logo_Primary_Charcoal_MASTER_FINAL.svg" style="display:inline-flex;align-items:center;height:40px;padding:0 16px;font-size:14px;font-weight:500;text-decoration:none;background:#F3F1EB;color:#171A19">Master logo SVG</a>
+            <a href="01_PRIMARY_LOGO/01_MASTER_LOGO/HARY_Symbol_Charcoal_MASTER_FINAL.svg" download="HARY_Symbol_Charcoal_MASTER_FINAL.svg" style="display:inline-flex;align-items:center;height:40px;padding:0 16px;font-size:14px;font-weight:500;text-decoration:none;background:transparent;color:#F3F1EB;border:1px solid #F3F1EB">Master symbol SVG</a>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+          <div style="background:#FFFFFF;padding:22px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Construction</span><span style="font-size:14px;line-height:1.6">Circle of diameter D. Flat = 0.618 D. Cut 0.786 r below the centre. Height = 0.893 × width. Sharp corners.</span></div>
+          <div style="background:#FFFFFF;padding:22px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Lockup</span><span style="font-size:14px;line-height:1.6">The symbol's base sits on the baseline. It is 4% taller than the h so the curve looks equal in height.</span></div>
+          <div style="background:#FFFFFF;padding:22px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Clear space</span><span style="font-size:14px;line-height:1.6">X = half the symbol height on all sides. The PNG exports already include it.</span></div>
+          <div style="background:#FFFFFF;padding:22px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Minimum size</span><span style="font-size:14px;line-height:1.6">Horizontal: 20 mm / 72 px wide. Symbol: 4 mm / 12 px wide. No small-size variant is needed.</span></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Never</span>
+          <div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ nevers }}" as="n" hint-placeholder-count="7"><span style="font-size:14px;padding:8px 12px;border:1px solid #D9D6CE;background:#FFFFFF">{{ n }}</span></sc-for></div>
+          <a href="03_BRAND_GUIDELINES/07_MASTER_BRAND_MANUAL/HARY_Brand_Guidelines.dc.html" target="_blank" style="font-size:14px">See every rule in the brand guidelines →</a>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- COLOUR PALETTE -->
+    <sc-if value="{{ is.palette }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:44px">
+        <sc-for list="{{ swGroups }}" as="g" hint-placeholder-count="3">
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid #171A19;padding-bottom:10px"><span style="font-size:22px;font-weight:500;letter-spacing:-.015em">{{ g.t }}</span><span style="font-size:14px;color:#5E625F">{{ g.d }}</span></div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px">
+              <sc-for list="{{ g.items }}" as="s" hint-placeholder-count="3">
+                <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;flex-direction:column">
+                  <button onClick="{{ s.copyHex }}" title="Copy HEX" style="height:140px;border:0;border-bottom:1px solid #ECE9E2;background:{{ s.hex }};color:{{ s.on }};cursor:pointer;display:flex;align-items:flex-end;justify-content:space-between;padding:14px;font-size:15px;font-weight:500"><span>{{ s.n }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px">Copy ⧉</span></button>
+                  <div style="padding:14px;display:flex;flex-direction:column;gap:2px">
+                    <span style="font-size:13px;line-height:1.45;color:#3D413F;padding-bottom:8px">{{ s.role }}</span>
+                    <sc-for list="{{ s.vals }}" as="v" hint-placeholder-count="3"><button onClick="{{ v.copy }}" style="display:flex;justify-content:space-between;gap:10px;padding:7px 0;border:0;border-top:1px solid #ECE9E2;background:transparent;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:12px;color:#171A19;text-align:left" style-hover="color:#5F6E6A"><span style="color:#5E625F">{{ v.k }}</span><span>{{ v.v }}</span></button></sc-for>
+                  </div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Proportion</span>
+          <div style="display:grid;grid-template-columns:70fr 25fr 5fr;height:56px;border:1px solid #D9D6CE"><div style="background:#F3F1EB;display:flex;align-items:center;padding:0 14px;font-size:13px">Ivory + White · 70%</div><div style="background:#171A19;color:#F3F1EB;display:flex;align-items:center;padding:0 14px;font-size:13px">Charcoal · 25%</div><div style="background:#5F6E6A"></div></div>
+          <span style="font-size:13px;color:#5E625F">Slate 5% at most. No gold, no gradients, no tints of the logo colour.</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Approved pairings</span>
+          <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+            <sc-for list="{{ pairs }}" as="p" hint-placeholder-count="7">
+              <div style="display:grid;grid-template-columns:96px minmax(0,1fr) 90px 96px;gap:16px;align-items:center;padding:10px 0;border-bottom:1px solid #D9D6CE;font-size:14px">
+                <div style="height:40px;background:{{ p.bg }};color:{{ p.fg }};display:grid;place-items:center;font-weight:600;font-size:18px;border:1px solid #ECE9E2">Aa</div>
+                <span>{{ p.fgN }} on {{ p.bgN }} · <span style="color:#5E625F">{{ p.use }}</span></span>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:12px">{{ p.r }}</span>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:3px 7px;text-align:center;border:1px solid #D9D6CE;background:{{ p.chipBg }};color:{{ p.chipFg }}">{{ p.ok }}</span>
+              </div>
+            </sc-for>
+          </div>
+          <span style="font-size:13px;color:#5E625F">CMYK values are screen conversions. Proof on press; Pantone references will be matched from physical swatches.</span>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- TYPOGRAPHY -->
+    <sc-if value="{{ is.type }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:44px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px">
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:28px;display:flex;flex-direction:column;gap:16px">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Primary · everything</span>
+            <span style="font-size:96px;font-weight:600;letter-spacing:-.04em;line-height:.85">Aa</span>
+            <span style="font-size:24px;font-weight:500;letter-spacing:-.015em">Instrument Sans</span>
+            <div style="display:flex;flex-direction:column;gap:4px;font-size:18px"><span style="font-weight:400">Regular 400 · body</span><span style="font-weight:500">Medium 500 · headings</span><span style="font-weight:600">SemiBold 600 · display, wordmark</span></div>
+            <span style="font-size:13px;line-height:1.5;color:#5E625F">SIL Open Font License 1.1. Free for commercial use.</span>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:28px;display:flex;flex-direction:column;gap:16px">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Utility · labels and figures</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:72px;line-height:.95">Aa</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:22px">JetBrains Mono</span>
+            <div style="display:flex;flex-direction:column;gap:4px;font-family:'JetBrains Mono',monospace;font-size:15px"><span>0123456789 · HRY-0001</span><span style="letter-spacing:.06em;text-transform:uppercase;font-size:13px">Step 02 · Evaluate</span></div>
+            <span style="font-size:13px;line-height:1.5;color:#5E625F">Never for headlines or body text.</span>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid #171A19;padding-bottom:10px"><span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Hierarchy</span><span style="font-size:14px;color:#5E625F">Web size / print size · tracking · leading</span></div>
+          <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #D9D6CE"><div style="display:flex;flex-direction:column;gap:6px;min-width:0"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">DISPLAY · 600 · 64 px / 34 pt · −3.5% · 0.95</span><span style="font-size:clamp(40px,5vw,64px);font-weight:600;letter-spacing:-.035em;line-height:.95">Clear decisions</span></div><button onClick="{{ ty.display }}" style="height:34px;padding:0 12px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:13px;cursor:pointer">Copy CSS</button></div>
+          <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #D9D6CE"><div style="display:flex;flex-direction:column;gap:6px;min-width:0"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">HEADING · 500 · 40 px / 20 pt · −2.5% · 1.1</span><span style="font-size:clamp(28px,3.4vw,40px);font-weight:500;letter-spacing:-.025em;line-height:1.1">Know what matters first</span></div><button onClick="{{ ty.heading }}" style="height:34px;padding:0 12px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:13px;cursor:pointer">Copy CSS</button></div>
+          <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #D9D6CE"><div style="display:flex;flex-direction:column;gap:6px;min-width:0"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">SUBHEAD · 500 · 22 px / 13 pt · −1% · 1.3</span><span style="font-size:22px;font-weight:500;letter-spacing:-.01em;line-height:1.3">Three options, one recommendation</span></div><button onClick="{{ ty.subhead }}" style="height:34px;padding:0 12px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:13px;cursor:pointer">Copy CSS</button></div>
+          <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #D9D6CE"><div style="display:flex;flex-direction:column;gap:6px;min-width:0"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">BODY · 400 · 16 px / 10.5 pt · 0 · 1.5</span><span style="font-size:16px;line-height:1.5;max-width:60ch">We look at how your business runs today, find the two or three changes that matter, and help you make them work.</span></div><button onClick="{{ ty.body }}" style="height:34px;padding:0 12px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:13px;cursor:pointer">Copy CSS</button></div>
+          <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #D9D6CE"><div style="display:flex;flex-direction:column;gap:6px;min-width:0"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">LABEL · MONO 400 · 12 px / 8.5 pt · +6% · CAPS</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase">Step 02 · Evaluate options</span></div><button onClick="{{ ty.label }}" style="height:34px;padding:0 12px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:13px;cursor:pointer">Copy CSS</button></div>
+          <span style="font-size:13px;color:#5E625F;padding-top:4px">Sentence case everywhere. Left aligned, never justified. Fallback: Helvetica Neue, Arial.</span>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- VISUAL STYLE -->
+    <sc-if value="{{ is.style }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:44px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px">
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;flex-direction:column">
+            <div style="background:#F3F1EB;min-height:240px;display:flex;flex-direction:column;justify-content:flex-end;padding:32px"><span style="font-size:34px;font-weight:600;letter-spacing:-.035em;line-height:1">Fewer tools.<br>Better results.</span><div style="height:4px;width:62%;background:#171A19;margin-top:14px"></div></div>
+            <div style="padding:22px;display:flex;flex-direction:column;gap:10px"><span style="font-size:19px;font-weight:500">The Ground Line</span><span style="font-size:14px;line-height:1.55;color:#3D413F">The symbol's flat becomes a solid rule that gives a headline something to stand on. It is 1/12 of the cap height thick and sits under the text. Use one per layout.</span><a href="05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES/Primary_Shapes/HARY_Shape_GroundLine_v01.svg" download="HARY_Shape_GroundLine_v01.svg" data-noprint="" style="font-size:14px">Download SVG</a></div>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;flex-direction:column">
+            <div style="background:#171A19;min-height:240px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:32px"><svg viewBox="0 0 100 89.31" style="position:absolute;right:-60px;top:-40px;width:300px;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#F3F1EB"></path></svg><img src="02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="" style="height:24px;width:auto;position:relative"></div>
+            <div style="padding:22px;display:flex;flex-direction:column;gap:10px"><span style="font-size:19px;font-weight:500">The Crop</span><span style="font-size:14px;line-height:1.55;color:#3D413F">At large scale the symbol can run off the edge, but the arc and the flat must both stay visible. Use one per surface.</span><div data-noprint="" style="display:flex;gap:16px;font-size:14px"><a href="05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES/Background_Elements/HARY_Shape_CropBleed_Charcoal_v01.svg" download="HARY_Shape_CropBleed_Charcoal_v01.svg">Download light</a><a href="05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES/Background_Elements/HARY_Shape_CropBleed_Ivory_v01.svg" download="HARY_Shape_CropBleed_Ivory_v01.svg">Download dark</a></div></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px">
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;flex-direction:column">
+            <div style="background:#F3F1EB;min-height:240px;display:grid;place-items:center;padding:32px"><svg viewBox="0 0 100 89.31" style="width:150px;height:auto"><defs><clipPath id="hub-sf"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z"></path></clipPath></defs><g clip-path="url(#hub-sf)"><rect width="100" height="89.31" fill="#B9BCB8"></rect><rect y="56" width="100" height="34" fill="#9EA39F"></rect></g><text x="50" y="46" text-anchor="middle" font-family="JetBrains Mono" font-size="5" fill="#171A19">PHOTOGRAPH</text></svg></div>
+            <div style="padding:22px;display:flex;flex-direction:column;gap:10px"><span style="font-size:19px;font-weight:500">The Symbol Frame</span><span style="font-size:14px;line-height:1.55;color:#3D413F">The silhouette used as a window for one photograph. Use it for photographs only, never flat colour, and never next to the symbol at a similar size.</span><a href="05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES/Supporting_Shapes/HARY_Shape_SymbolFrame_Mask_v01.svg" download="HARY_Shape_SymbolFrame_Mask_v01.svg" data-noprint="" style="font-size:14px">Download mask SVG</a></div>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;flex-direction:column">
+            <div style="background:#F3F1EB;min-height:240px;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-content:center;padding:28px">
+              <sc-for list="{{ icons }}" as="i" hint-placeholder-count="20"><a href="{{ i.src }}" download="{{ i.file }}" title="{{ i.n }}" style="aspect-ratio:1;background:#FFFFFF;border:1px solid #ECE9E2;display:grid;place-items:center" style-hover="border-color:#171A19"><img src="{{ i.src }}" alt="{{ i.n }}" style="width:24px;height:24px;display:block"></a></sc-for>
+            </div>
+            <div style="padding:22px;display:flex;flex-direction:column;gap:10px"><span style="font-size:19px;font-weight:500">Line icons</span><span style="font-size:14px;line-height:1.55;color:#3D413F">20 functional icons on a 24 px grid with a 1.5 stroke and sharp corners. Click an icon to download it. Social icons always come from the platform's official files.</span><div data-noprint="" style="display:flex;gap:16px;font-size:14px"><a href="05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set/HARY_Icon_Sprite_v01.svg" download="HARY_Icon_Sprite_v01.svg">Download sprite</a><a href="#/s05">All files</a></div></div>
+          </div>
+        </div>
+        <a href="05_BRAND_VISUAL_ELEMENTS/07_VISUAL_ELEMENT_GUIDELINES/HARY_Visual_Element_Guidelines.dc.html" target="_blank" style="background:#171A19;color:#F3F1EB;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;text-decoration:none" style-hover="background:#2A2E2C"><span style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#C9CCC7">05 Brand visual elements</span><span style="font-size:18px;font-weight:500">Visual element guidelines: usage rules and the one-sheet reference</span></span><span style="font-size:14px">Open →</span></a>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:40px">
+          <div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Layout principles</span><div style="display:flex;flex-direction:column;border-top:1px solid #171A19"><sc-for list="{{ layout }}" as="l" hint-placeholder-count="6"><span style="padding:12px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.5">{{ l }}</span></sc-for></div></div>
+          <div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Not used</span><div style="display:flex;flex-direction:column;border-top:1px solid #171A19"><sc-for list="{{ notUsed }}" as="l" hint-placeholder-count="6"><span style="padding:12px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.5;color:#5E625F">{{ l }}</span></sc-for></div></div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- MOODBOARD -->
+    <sc-if value="{{ is.mood }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:32px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));grid-auto-rows:240px;gap:10px">
+          <div style="grid-row:span 2;background:#171A19;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:24px"><svg viewBox="0 0 100 89.31" style="position:absolute;left:-30px;top:-20px;width:380px;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#5F6E6A"></path></svg><span style="position:relative;color:#F3F1EB;font-size:26px;font-weight:600;letter-spacing:-.03em;line-height:1">Know what matters.<br>Then make it work.</span></div>
+          <div style="position:relative"><image-slot id="mood-people" shape="rect" placeholder="Drop a reference: people at work, daylight, eye level"></image-slot></div>
+          <div style="background:#F3F1EB;border:1px solid #D9D6CE;display:flex;flex-direction:column;justify-content:flex-end;padding:22px"><span style="font-size:28px;font-weight:600;letter-spacing:-.035em;line-height:1">Two tools,<br>not five.</span><div style="height:4px;width:62%;background:#171A19;margin-top:10px"></div></div>
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;align-items:center;justify-content:center;gap:18px"><span style="font-size:96px;font-weight:600;letter-spacing:-.04em;line-height:.9">Aa</span></div>
+          <div style="position:relative;grid-row:span 2"><image-slot id="mood-hands" shape="rect" placeholder="Drop a reference: hands, notes, a decision being made"></image-slot></div>
+          <div style="display:grid;grid-template-columns:2fr 2fr 1fr 1fr"><div style="background:#171A19"></div><div style="background:#F3F1EB;box-shadow:inset 0 0 0 1px #D9D6CE"></div><div style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #D9D6CE"></div><div style="background:#5F6E6A"></div></div>
+          <div style="background:#5F6E6A;color:#F3F1EB;display:flex;align-items:flex-end;padding:22px"><span style="font-size:22px;font-weight:500;letter-spacing:-.02em;line-height:1.15">We'll tell you if you don't need it.</span></div>
+          <div style="position:relative"><image-slot id="mood-space" shape="rect" placeholder="Drop a reference: calm workspace, real team"></image-slot></div>
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:grid;place-items:center"><img src="02_LOGO_VARIATIONS/02_STACKED/Charcoal/HARY_Logo_Stacked_Charcoal_v01.svg" alt="" style="height:44%;width:auto"></div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ moodWords }}" as="w" hint-placeholder-count="5"><span style="font-size:15px;padding:8px 14px;background:#171A19;color:#F3F1EB">{{ w }}</span></sc-for></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px">
+          <div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:20px;font-weight:500">Photography: look for</span><div style="display:flex;flex-direction:column;border-top:1px solid #171A19"><sc-for list="{{ photoDo }}" as="l" hint-placeholder-count="4"><span style="padding:11px 0;border-bottom:1px solid #D9D6CE;font-size:15px">{{ l }}</span></sc-for></div></div>
+          <div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:20px;font-weight:500">Photography: avoid</span><div style="display:flex;flex-direction:column;border-top:1px solid #171A19"><sc-for list="{{ photoNo }}" as="l" hint-placeholder-count="4"><span style="padding:11px 0;border-bottom:1px solid #D9D6CE;font-size:15px;color:#5E625F">{{ l }}</span></sc-for></div></div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- ASSET INDEX -->
+    <sc-if value="{{ is.index }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:18px">
+        <div data-noprint="" style="display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:1px solid #D9D6CE;padding:16px">
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <input value="{{ ix.q }}" onChange="{{ ix.onQ }}" placeholder="Filter by name, folder or use" style="flex:1 1 260px;height:40px;padding:0 12px;border:1px solid #D9D6CE;background:#F7F6F2;font-size:14px;outline:none">
+            <select value="{{ ix.sec }}" onChange="{{ ix.onSec }}" style="flex:0 1 260px;height:40px;padding:0 10px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:14px">
+              <sc-for list="{{ ix.secOpts }}" as="o" hint-placeholder-count="3"><option value="{{ o.v }}">{{ o.l }}</option></sc-for>
+            </select>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#5E625F;width:56px">FORMAT</span><sc-for list="{{ ix.fmts }}" as="c" hint-placeholder-count="6"><button onClick="{{ c.on }}" style="height:30px;padding:0 10px;font-family:'JetBrains Mono',monospace;font-size:11px;border:1px solid #171A19;cursor:pointer;background:{{ c.bg }};color:{{ c.fg }}">{{ c.l }}</button></sc-for></div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#5E625F;width:56px">STATUS</span><sc-for list="{{ ix.sts }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.on }}" style="height:30px;padding:0 10px;font-family:'JetBrains Mono',monospace;font-size:11px;border:1px solid #171A19;cursor:pointer;background:{{ c.bg }};color:{{ c.fg }}">{{ c.l }}</button></sc-for></div>
+        </div>
+        <span style="font-size:14px;color:#5E625F">Showing {{ ix.count }} of {{ ix.total }} files</span>
+        <div style="overflow-x:auto;border:1px solid #D9D6CE;background:#FFFFFF">
+          <div style="min-width:880px">
+            <div style="display:grid;grid-template-columns:64px minmax(0,1.6fr) minmax(0,1.3fr) 84px 96px 104px;gap:12px;padding:10px 12px;border-bottom:1px solid #171A19;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:#5E625F"><span></span><span>Asset · use</span><span>Folder</span><span>Format</span><span>Status</span><span></span></div>
+            <sc-for list="{{ ix.rows }}" as="f" hint-placeholder-count="8">
+              <div style="display:grid;grid-template-columns:64px minmax(0,1.6fr) minmax(0,1.3fr) 84px 96px 104px;gap:12px;align-items:center;padding:10px 12px;border-bottom:1px solid #ECE9E2">
+                <div style="width:64px;height:44px;background:{{ f.tbg }};border:1px solid #ECE9E2;display:grid;place-items:center;overflow:hidden"><sc-if value="{{ f.isImg }}" hint-placeholder-val="{{ false }}"><img src="{{ f.href }}" alt="" loading="lazy" style="max-width:80%;max-height:72%;display:block"></sc-if><sc-if value="{{ f.noImg }}" hint-placeholder-val="{{ true }}"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#5E625F">{{ f.f }}</span></sc-if></div>
+                <div style="display:flex;flex-direction:column;gap:3px;min-width:0"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;word-break:break-all">{{ f.name }}</span><span style="font-size:13px;line-height:1.4;color:#3D413F">{{ f.use }}</span></div>
+                <button onClick="{{ f.copyFolder }}" title="Copy folder path" style="background:transparent;border:0;padding:0;text-align:left;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:11px;line-height:1.45;color:#5E625F;word-break:break-all">{{ f.folder }}</button>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:3px 6px;border:1px solid #D9D6CE;justify-self:start">{{ f.f }}</span>
+                <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:3px 6px;border:1px solid #D9D6CE;justify-self:start;background:{{ f.st.bg }};color:{{ f.st.fg }}">{{ f.st.l }}</span>
+                <a href="{{ f.href }}" download="{{ f.dl }}" target="{{ f.target }}" style="display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 12px;font-size:13px;font-weight:500;text-decoration:none;background:#171A19;color:#F3F1EB">{{ f.act }}</a>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- LOCATION GUIDE -->
+    <sc-if value="{{ is.locate }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+        <sc-for list="{{ locate }}" as="l" hint-placeholder-count="10">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px 24px;align-items:center;padding:16px 0;border-bottom:1px solid #D9D6CE">
+            <span style="font-size:17px;font-weight:500;letter-spacing:-.01em">{{ l.need }}</span>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#3D413F;word-break:break-all;flex:1 1 200px">{{ l.path }}</span>
+              <div data-noprint="" style="display:flex;gap:6px">
+                <sc-if value="{{ l.href }}" hint-placeholder-val="{{ true }}"><a href="{{ l.href }}" download="{{ l.dl }}" target="{{ l.target }}" style="display:inline-flex;align-items:center;height:34px;padding:0 12px;font-size:13px;font-weight:500;text-decoration:none;background:#171A19;color:#F3F1EB">{{ l.act }}</a></sc-if>
+                <a href="#/{{ l.go }}" style="display:inline-flex;align-items:center;height:34px;padding:0 12px;font-size:13px;font-weight:500;text-decoration:none;border:1px solid #171A19;color:#171A19">Go →</a>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </section>
+    </sc-if>
+
+    <!-- NAMING CONVENTION -->
+    <sc-if value="{{ is.naming }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:44px">
+        <div style="display:flex;flex-wrap:wrap;gap:4px;font-family:'JetBrains Mono',monospace">
+          <sc-for list="{{ anatomy }}" as="a" hint-placeholder-count="6">
+            <div style="display:flex;flex-direction:column;gap:8px;flex:1 1 120px"><span style="padding:16px 12px;background:{{ a.bg }};color:{{ a.fg }};font-size:clamp(14px,1.6vw,18px);word-break:break-all">{{ a.v }}</span><span style="font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:#5E625F">{{ a.k }}</span></div>
+          </sc-for>
+        </div>
+        <div data-noprint="" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:22px;display:flex;flex-direction:column;gap:16px">
+          <span style="font-size:20px;font-weight:500">Name builder</span>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px">
+            <label style="display:flex;flex-direction:column;gap:5px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#5E625F">ASSET<select value="{{ nb.asset }}" onChange="{{ nb.onAsset }}" style="height:38px;padding:0 8px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:14px;color:#171A19"><sc-for list="{{ nb.assets }}" as="o" hint-placeholder-count="3"><option value="{{ o }}">{{ o }}</option></sc-for></select></label>
+            <label style="display:flex;flex-direction:column;gap:5px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#5E625F">VARIATION<input value="{{ nb.varn }}" onChange="{{ nb.onVarn }}" style="height:38px;padding:0 10px;border:1px solid #D9D6CE;font-size:14px;color:#171A19"></label>
+            <label style="display:flex;flex-direction:column;gap:5px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#5E625F">DETAIL<select value="{{ nb.det }}" onChange="{{ nb.onDet }}" style="height:38px;padding:0 8px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:14px;color:#171A19"><sc-for list="{{ nb.dets }}" as="o" hint-placeholder-count="3"><option value="{{ o }}">{{ o }}</option></sc-for></select></label>
+            <label style="display:flex;flex-direction:column;gap:5px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#5E625F">VERSION<select value="{{ nb.ver }}" onChange="{{ nb.onVer }}" style="height:38px;padding:0 8px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:14px;color:#171A19"><sc-for list="{{ nb.vers }}" as="o" hint-placeholder-count="3"><option value="{{ o }}">{{ o }}</option></sc-for></select></label>
+            <label style="display:flex;flex-direction:column;gap:5px;font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#5E625F">FORMAT<select value="{{ nb.ext }}" onChange="{{ nb.onExt }}" style="height:38px;padding:0 8px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:14px;color:#171A19"><sc-for list="{{ nb.exts }}" as="o" hint-placeholder-count="3"><option value="{{ o }}">{{ o }}</option></sc-for></select></label>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:#171A19;color:#F3F1EB;padding:14px 16px"><span style="font-family:'JetBrains Mono',monospace;font-size:15px;word-break:break-all">{{ nb.out }}</span><button onClick="{{ nb.copy }}" style="height:34px;padding:0 14px;background:#F3F1EB;color:#171A19;border:0;font-size:13px;font-weight:500;cursor:pointer">Copy name</button></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:40px">
+          <div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Versions</span><div style="display:flex;flex-direction:column;border-top:1px solid #171A19"><sc-for list="{{ versions }}" as="v" hint-placeholder-count="4"><div style="display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid #D9D6CE;font-size:15px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px">{{ v.k }}</span><span>{{ v.v }}</span></div></sc-for></div></div>
+          <div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Rules</span><div style="display:flex;flex-direction:column;border-top:1px solid #171A19"><sc-for list="{{ nameRules }}" as="r" hint-placeholder-count="4"><span style="padding:12px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.5">{{ r }}</span></sc-for></div></div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- STATUS REGISTER -->
+    <sc-if value="{{ is.register }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:44px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px">
+          <sc-for list="{{ rg.counts }}" as="c" hint-placeholder-count="4"><div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:20px;display:flex;flex-direction:column;gap:4px"><span style="font-size:34px;font-weight:600;letter-spacing:-.03em">{{ c.n }}</span><span style="font-size:14px;color:#3D413F">{{ c.l }}</span></div></sc-for>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Open items</span>
+          <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+            <sc-for list="{{ rg.open }}" as="o" hint-placeholder-count="6"><a href="#/{{ o.go }}" style="display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;align-items:center;padding:13px 0;border-bottom:1px solid #D9D6CE;text-decoration:none;font-size:15px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:3px 7px;border:1px solid #D9D6CE;justify-self:start;background:{{ o.bg }};color:{{ o.fg }}">{{ o.p }}</span><span>{{ o.t }}</span><span style="color:#5E625F">→</span></a></sc-for>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.015em">By section</span>
+          <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+            <sc-for list="{{ rg.secs }}" as="s" hint-placeholder-count="16"><a href="#/s{{ s.n }}" style="display:grid;grid-template-columns:40px minmax(0,1fr) 84px minmax(0,1.6fr);gap:16px;align-items:baseline;padding:12px 0;border-bottom:1px solid #D9D6CE;text-decoration:none;font-size:14px;line-height:1.45"><span style="font-family:'JetBrains Mono',monospace;font-size:12px">{{ s.n }}</span><span style="font-weight:500">{{ s.t }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:3px 7px;border:1px solid #D9D6CE;justify-self:start;background:{{ s.st.bg }};color:{{ s.st.fg }}">{{ s.st.l }}</span><span style="color:#3D413F">{{ s.next }}</span></a></sc-for>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- QUICK GUIDE -->
+    <sc-if value="{{ is.quick }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:40px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px">
+          <sc-for list="{{ rules }}" as="r" hint-placeholder-count="6"><a href="#/{{ r.go }}" style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:12px;text-decoration:none;min-height:190px" style-hover="border-color:#171A19"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">{{ r.n }}</span><span style="font-size:20px;font-weight:500;letter-spacing:-.015em;line-height:1.2">{{ r.t }}</span><span style="font-size:14px;line-height:1.5;color:#3D413F">{{ r.d }}</span><span style="margin-top:auto;font-size:13px">{{ r.link }} →</span></a></sc-for>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Never</span><div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ nevers }}" as="n" hint-placeholder-count="7"><span style="font-size:14px;padding:8px 12px;border:1px solid #D9D6CE;background:#FFFFFF">{{ n }}</span></sc-for></div></div>
+      </section>
+    </sc-if>
+
+    <!-- LOGO QUICK REFERENCE -->
+    <sc-if value="{{ is.logoq }}" hint-placeholder-val="{{ false }}">
+      <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:start">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Where will the logo appear?</span>
+          <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+            <sc-for list="{{ lq.opts }}" as="o" hint-placeholder-count="10"><button onClick="{{ o.on }}" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 14px;border:0;border-bottom:1px solid #D9D6CE;cursor:pointer;font-size:15px;text-align:left;background:{{ o.bg }};color:{{ o.fg }}"><span>{{ o.l }}</span><span>→</span></button></sc-for>
+          </div>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;flex-direction:column;position:sticky;top:24px">
+          <div style="background:{{ lq.r.bg }};min-height:240px;display:grid;place-items:center;padding:32px;border-bottom:1px solid #ECE9E2"><img src="{{ lq.r.href }}" alt="" style="max-width:{{ lq.r.w }};max-height:170px;height:auto;display:block"></div>
+          <div style="padding:22px;display:flex;flex-direction:column;gap:12px">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Use this file</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:13px;word-break:break-all">{{ lq.r.name }}</span>
+            <span style="font-size:15px;line-height:1.55;color:#3D413F">{{ lq.r.why }}</span>
+            <div data-noprint="" style="display:flex;gap:8px;flex-wrap:wrap;padding-top:4px"><a href="{{ lq.r.href }}" download="{{ lq.r.name }}" style="display:inline-flex;align-items:center;height:40px;padding:0 16px;font-size:14px;font-weight:500;text-decoration:none;background:#171A19;color:#F3F1EB">Download</a><button onClick="{{ lq.r.copy }}" style="height:40px;padding:0 16px;font-size:14px;font-weight:500;background:transparent;border:1px solid #171A19;cursor:pointer">Copy path</button></div>
+          </div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- COLOUR QUICK REFERENCE -->
+    <sc-if value="{{ is.colourq }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:40px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px">
+          <sc-for list="{{ cq }}" as="s" hint-placeholder-count="4"><button onClick="{{ s.copyHex }}" style="height:220px;border:1px solid #D9D6CE;background:{{ s.hex }};color:{{ s.on }};cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:4px;padding:18px;text-align:left" style-hover="opacity:.92"><span style="font-size:20px;font-weight:500">{{ s.n }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px">{{ s.hex }} · click to copy</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px">RGB {{ s.rgb }}</span></button></sc-for>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px">
+          <div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:20px;font-weight:500">Do</span><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div style="height:84px;background:#F3F1EB;border:1px solid #D9D6CE;display:grid;place-items:center"><img src="02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg" alt="" style="height:22px;width:auto"></div><div style="height:84px;background:#171A19;display:grid;place-items:center"><img src="02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="" style="height:22px;width:auto"></div><div style="height:84px;background:#FFFFFF;border:1px solid #D9D6CE;display:grid;place-items:center"><img src="02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg" alt="" style="height:22px;width:auto"></div><div style="height:84px;background:#5F6E6A;display:grid;place-items:center"><img src="02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="" style="height:22px;width:auto"></div></div></div>
+          <div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:20px;font-weight:500">Don't</span><div style="display:flex;flex-direction:column;border-top:1px solid #171A19"><span style="padding:11px 0;border-bottom:1px solid #D9D6CE;font-size:15px">Charcoal on Slate: 3.2 : 1 is too low</span><span style="padding:11px 0;border-bottom:1px solid #D9D6CE;font-size:15px">Slate, or any other colour, as logo ink</span><span style="padding:11px 0;border-bottom:1px solid #D9D6CE;font-size:15px">Tints, gradients or gold</span><span style="padding:11px 0;border-bottom:1px solid #D9D6CE;font-size:15px">Light grey text on Ivory: use Graphite or Ash</span></div></div>
+        </div>
+      </section>
+    </sc-if>
+
+    <!-- LIBRARY SECTION -->
+    <sc-if value="{{ is.section }}" hint-placeholder-val="{{ false }}">
+      <section style="display:flex;flex-direction:column;gap:40px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px">
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:20px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Status</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;padding:4px 9px;border:1px solid #D9D6CE;align-self:flex-start;background:{{ sec.st.bg }};color:{{ sec.st.fg }}">{{ sec.st.l }}</span><span style="font-size:14px;color:#3D413F">{{ sec.count }} files in this folder</span></div>
+          <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:20px;display:flex;flex-direction:column;gap:10px;grid-column:span 2"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Next action</span><span style="font-size:16px;line-height:1.5">{{ sec.next }}</span></div>
+        </div>
+        <sc-if value="{{ sec.hasTpl }}" hint-placeholder-val="{{ false }}">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px">
+            <sc-for list="{{ sec.tpls }}" as="t" hint-placeholder-count="1"><a href="{{ t.href }}" target="_blank" style="background:#171A19;color:#F3F1EB;padding:24px;display:flex;flex-direction:column;gap:10px;text-decoration:none" style-hover="background:#2A2E2C"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#C9CCC7">Editable template</span><span style="font-size:19px;font-weight:500">{{ t.title }}</span><span style="font-size:14px;line-height:1.5;color:#E4E1DA">{{ t.use }}</span><span style="font-size:14px;margin-top:6px">Open template →</span></a></sc-for>
+          </div>
+        </sc-if>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.015em">Coverage</span>
+          <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+            <sc-for list="{{ sec.cov }}" as="c" hint-placeholder-count="6"><div style="display:grid;grid-template-columns:minmax(0,1.2fr) 92px minmax(0,1fr);gap:16px;align-items:baseline;padding:12px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.45"><span>{{ c.l }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:3px 7px;border:1px solid #D9D6CE;justify-self:start;background:{{ c.st.bg }};color:{{ c.st.fg }}">{{ c.st.l }}</span><span style="font-size:14px;color:#5E625F">{{ c.note }}</span></div></sc-for>
+          </div>
+        </div>
+        <sc-for list="{{ sec.groups }}" as="g" hint-placeholder-count="2">
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid #171A19;padding-bottom:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;word-break:break-all">{{ g.path }}</span><span style="font-size:13px;color:#5E625F">{{ g.count }} files</span></div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px">
+              <sc-for list="{{ g.files }}" as="f" hint-placeholder-count="4">
+                <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;flex-direction:column">
+                  <div style="height:130px;background:{{ f.tbg }};border-bottom:1px solid #ECE9E2;display:grid;place-items:center;overflow:hidden"><sc-if value="{{ f.isImg }}" hint-placeholder-val="{{ false }}"><img src="{{ f.href }}" alt="" loading="lazy" style="max-width:72%;max-height:64%;display:block"></sc-if><sc-if value="{{ f.noImg }}" hint-placeholder-val="{{ true }}"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#5E625F">{{ f.f }}</span></sc-if></div>
+                  <div style="padding:14px;display:flex;flex-direction:column;gap:8px;flex:1">
+                    <span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;line-height:1.45;word-break:break-all">{{ f.name }}</span>
+                    <span style="font-size:13px;line-height:1.45;color:#3D413F">{{ f.use }}</span>
+                    <div style="display:flex;gap:6px;flex-wrap:wrap"><span style="font-family:'JetBrains Mono',monospace;font-size:10px;padding:2px 6px;border:1px solid #D9D6CE">{{ f.f }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;padding:2px 6px;border:1px solid #D9D6CE;background:{{ f.st.bg }};color:{{ f.st.fg }}">{{ f.st.l }}</span></div>
+                    <div data-noprint="" style="display:flex;gap:6px;margin-top:auto;padding-top:6px"><a href="{{ f.href }}" download="{{ f.dl }}" target="{{ f.target }}" style="flex:1;display:inline-flex;align-items:center;justify-content:center;height:34px;font-size:13px;font-weight:500;text-decoration:none;background:#171A19;color:#F3F1EB">{{ f.act }}</a><button onClick="{{ f.copyPath }}" title="Copy path" style="height:34px;padding:0 10px;border:1px solid #D9D6CE;background:#FFFFFF;font-size:13px;cursor:pointer">⧉</button></div>
+                  </div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
+      </section>
+    </sc-if>
+
+    <nav data-noprint="" style="margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:24px;border-top:1px solid #D9D6CE">
+      <sc-if value="{{ pn.prev }}" hint-placeholder-val="{{ false }}"><a href="#/{{ pn.prev.id }}" style="display:flex;flex-direction:column;gap:4px;padding:16px;background:#FFFFFF;border:1px solid #D9D6CE;text-decoration:none"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#5E625F">← PREVIOUS</span><span style="font-size:15px;font-weight:500">{{ pn.prev.label }}</span></a></sc-if>
+      <sc-if value="{{ pn.noPrev }}" hint-placeholder-val="{{ true }}"><span></span></sc-if>
+      <sc-if value="{{ pn.next }}" hint-placeholder-val="{{ false }}"><a href="#/{{ pn.next.id }}" style="display:flex;flex-direction:column;gap:4px;padding:16px;background:#FFFFFF;border:1px solid #D9D6CE;text-decoration:none;text-align:right"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#5E625F">NEXT →</span><span style="font-size:15px;font-weight:500">{{ pn.next.label }}</span></a></sc-if>
+    </nav>
+  </div>
+</main>
+
+<sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}"><div data-noprint="" style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:60;background:#171A19;color:#F3F1EB;padding:12px 18px;font-size:14px;font-family:'JetBrains Mono',monospace">{{ toast }}</div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;sidebarTheme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;dark&quot;,&quot;light&quot;],&quot;default&quot;:&quot;dark&quot;,&quot;tsType&quot;:&quot;'dark' | 'light'&quot;}}">
+const HUB_PAGES = [
+  ['home','Start here','start'],
+  ['intro','Brand introduction','ov'],['summary','Identity summary','ov'],['story','Brand story','ov'],['mission','Mission and vision','ov'],['values','Values and personality','ov'],['positioning','Positioning','ov'],
+  ['logo','Approved logo','ref'],['palette','Colour palette','ref'],['type','Typography','ref'],['style','Visual style','ref'],['mood','Moodboard','ref'],
+  ['index','Asset index','dir'],['locate','Location guide','dir'],['naming','Naming convention','dir'],['register','Status register','dir'],
+  ['quick','Brand quick guide','qr'],['logoq','Logo quick reference','qr'],['colourq','Colour quick reference','qr']
+];
+const HUB_GROUPS = {
+  ov:{t:'01 Brand overview',f:'01_BRAND_OVERVIEW',d:'Who Hary is: story, mission, values and positioning.'},
+  ref:{t:'02 Identity reference',f:'02_BRAND_IDENTITY_REFERENCE',d:'The approved logo, colour, type, visual style and mood.'},
+  dir:{t:'03 Asset directory',f:'03_ASSET_DIRECTORY',d:'Every file, where it lives, how it is named, and its status.'},
+  qr:{t:'04 Quick reference',f:'04_QUICK_REFERENCE',d:'One-screen answers for everyday decisions.'}
+};
+const HUB_LEADS = {
+  home:'Understand the brand, find any file and copy what you need. Everything here follows the approved Grounded Circle identity.',
+  intro:'Who Hary is, and how to use this hub.', summary:'The whole identity on one page. Each part links to its detail.',
+  story:'The thinking behind Hary and its symbol.', mission:'Why Hary exists and where it is going.',
+  values:'What Hary believes, and how that shows in its work.', positioning:'Where Hary sits, for whom, and why it is different.',
+  logo:'The definitive artwork. Choose a configuration and a colour, then download.', palette:'The official colour values. Click any swatch or value to copy it.',
+  type:'One family for everything, with a monospace for labels and figures.', style:'Three devices and one icon set, all taken from the symbol, plus what Hary deliberately doesn\'t use.',
+  mood:'The feel of the brand, built from its own elements. Drop photo references into the empty frames; they are saved with the hub.',
+  index:'Every file in the library. Search, filter, copy a path or download.', locate:'Pick what you need and go straight to it.',
+  naming:'One pattern for every file name. Build a name and copy it.', register:'What is ready, what is partial and what is still to do.',
+  quick:'Hary in one minute: six rules that cover most decisions.', logoq:'Choose where the logo will appear to get the right file.',
+  colourq:'The four brand colours and the pairings that are allowed.'
+};
+const HUB_SW = [
+  {n:'Charcoal',hex:'#171A19',role:'Logo, type and dark grounds.',cmyk:'12 0 4 90',g:'p'},
+  {n:'Ivory',hex:'#F3F1EB',role:'Primary light ground.',cmyk:'0 1 3 5',g:'p'},
+  {n:'White',hex:'#FFFFFF',role:'Documents and interfaces.',cmyk:'0 0 0 0',g:'p'},
+  {n:'Slate',hex:'#5F6E6A',role:'Secondary ground only. Never logo ink.',cmyk:'14 0 4 57',g:'s'},
+  {n:'Stone',hex:'#D9D6CE',role:'Rules and borders.',g:'n'},
+  {n:'Mist',hex:'#ECE9E2',role:'Subtle fills.',g:'n'},
+  {n:'Graphite',hex:'#3D413F',role:'Secondary text on light grounds.',g:'n'},
+  {n:'Ash',hex:'#5E625F',role:'Captions and labels on light grounds.',g:'n'}
+];
+const HUB_TOKENS = ":root{\n  --hary-charcoal:#171A19;\n  --hary-ivory:#F3F1EB;\n  --hary-white:#FFFFFF;\n  --hary-slate:#5F6E6A;\n  --hary-stone:#D9D6CE;\n  --hary-mist:#ECE9E2;\n  --hary-graphite:#3D413F;\n  --hary-ash:#5E625F;\n  --hary-font-sans:'Instrument Sans','Helvetica Neue',Arial,sans-serif;\n  --hary-font-mono:'JetBrains Mono',ui-monospace,monospace;\n}";
+const HUB_TYPE = {
+  display:"font-family:'Instrument Sans',sans-serif;font-weight:600;font-size:64px;letter-spacing:-0.035em;line-height:0.95;",
+  heading:"font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:40px;letter-spacing:-0.025em;line-height:1.1;",
+  subhead:"font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:22px;letter-spacing:-0.01em;line-height:1.3;",
+  body:"font-family:'Instrument Sans',sans-serif;font-weight:400;font-size:16px;line-height:1.5;",
+  label:"font-family:'JetBrains Mono',monospace;font-weight:400;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;"
+};
+const LV = '02_LOGO_VARIATIONS/';
+const HUB_WHERE = [
+  ['web','Website header',LV+'06_SPECIAL_APPLICATIONS/Website_Logo/HARY_Logo_Website_Charcoal_v01.svg','SVG stays sharp on every screen. Display it 24–28 px high. Use the Ivory version on dark headers.','64%'],
+  ['doc','Document or slide',LV+'01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_Transparent_1600px_v01.png','A transparent PNG works in every Office version; current versions also accept the SVG.','64%'],
+  ['dark','Dark background',LV+'01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg','Ivory on Charcoal or Slate. White is for pure black grounds.','64%'],
+  ['photo','On a photograph',LV+'01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg','Place it on a calm area. Ivory on dark images, Charcoal on light ones, with at least 4.5 : 1 contrast.','64%'],
+  ['square','Square or tall space',LV+'02_STACKED/Charcoal/HARY_Logo_Stacked_Charcoal_v01.svg','Covers, signage and merchandise. The stacked version keeps the symbol prominent.','40%'],
+  ['small','Space under 72 px wide',LV+'03_STANDALONE_ICON/Charcoal/HARY_Symbol_Charcoal_v01.svg','Below 72 px the wordmark gets too small, so use the symbol alone. It works down to 12 px.','30%'],
+  ['app','App icon',LV+'03_STANDALONE_ICON/App_Icon/HARY_AppIcon_Charcoal_1024px_v01.png','The operating system applies the corner mask, so don\'t round it yourself.','40%'],
+  ['fav','Favicon',LV+'06_SPECIAL_APPLICATIONS/Favicon/favicon.svg','Switches to ivory in dark browser themes. Add the 32 px PNG and apple-touch-icon as fallbacks.','28%'],
+  ['social','Social profile picture',LV+'06_SPECIAL_APPLICATIONS/Social_Profile_Icon/HARY_SocialProfile_Charcoal_1080px_v01.png','The symbol sits safely inside the circular crop on every platform.','40%'],
+  ['email','Email signature',LV+'06_SPECIAL_APPLICATIONS/Email_Logo/HARY_Logo_Email_Charcoal_320x80_v01.png','Display it at 160 × 40. The file is double size for sharp screens.','64%'],
+  ['print','Professional print','01_PRIMARY_LOGO/01_MASTER_LOGO/HARY_Logo_Primary_Charcoal_MASTER_FINAL.svg','Send the vector master and ask the printer to convert it to PDF or EPS. Never send a PNG for print.','64%']
+];
+const HUB_LOCATE = [
+  ['A logo for a website header','07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Header_Logo','07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Header_Logo/HARY_Logo_Website_Charcoal_v01.svg','s07'],
+  ['A favicon','07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon','07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon/favicon.svg','s07'],
+  ['A logo for Word or PowerPoint','02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal',LV+'01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_Transparent_1600px_v01.png','s02'],
+  ['A logo on a dark background','02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory',LV+'01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg','s02'],
+  ['A logo for professional print','01_PRIMARY_LOGO/01_MASTER_LOGO','01_PRIMARY_LOGO/01_MASTER_LOGO/HARY_Logo_Primary_Charcoal_MASTER_FINAL.svg','s01'],
+  ['A social profile picture','06_SOCIAL_MEDIA_ASSETS/00_PROFILE_ICONS','06_SOCIAL_MEDIA_ASSETS/00_PROFILE_ICONS/HARY_SocialProfile_Charcoal_1080px_v01.png','s06'],
+  ['An app icon','07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Icons','07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Icons/HARY_AppIcon_Charcoal_1024px_v01.png','s07'],
+  ['Brand colours as code','04_COLOUR_AND_TYPOGRAPHY/02_COLOUR_SPECIFICATIONS','04_COLOUR_AND_TYPOGRAPHY/02_COLOUR_SPECIFICATIONS/HARY_Colour_Tokens_v01.css','palette'],
+  ['The fonts','04_COLOUR_AND_TYPOGRAPHY/03_TYPOGRAPHY','https://fonts.google.com/specimen/Instrument+Sans','type'],
+  ['A presentation theme (PowerPoint / Google Slides)','07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/PowerPoint_Theme','07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/PowerPoint_Theme/HARY_Presentation_Theme_v01.pptx','s07'],
+  ['An email newsletter','07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Newsletter_Templates','07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Newsletter_Templates/HARY_Newsletter_Template_v01.html','s07'],
+  ['A web or display ad','07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING','07_DIGITAL_BRAND_ASSETS/06_DIGITAL_ASSET_GUIDELINES/HARY_Digital_Brand_Application_Guide.dc.html','s07'],
+  ['A social media post','06_SOCIAL_MEDIA_ASSETS','06_SOCIAL_MEDIA_ASSETS/07_SOCIAL_MEDIA_GUIDELINES/HARY_Social_Media_Guidelines.dc.html','s06'],
+  ['Social media sizes','06_SOCIAL_MEDIA_ASSETS/07_SOCIAL_MEDIA_GUIDELINES','06_SOCIAL_MEDIA_ASSETS/07_SOCIAL_MEDIA_GUIDELINES/HARY_Social_Media_Guidelines.dc.html','s06'],
+  ['A presentation','07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS','07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/HARY_Presentation_Template.dc.html','s07'],
+  ['An invoice (Word)','11_BUSINESS_DOCUMENT_TEMPLATES/01_FINANCIAL_DOCUMENTS/Invoice_Template','11_BUSINESS_DOCUMENT_TEMPLATES/01_FINANCIAL_DOCUMENTS/Invoice_Template/HARY_Invoice_v01.docx','s11'],
+  ['A letter or proposal (Word)','11_BUSINESS_DOCUMENT_TEMPLATES','11_BUSINESS_DOCUMENT_TEMPLATES/02_OFFICIAL_CORRESPONDENCE/Official_Letter_Template/HARY_Official_Letter_v01.docx','s11'],
+  ['Legal documents and status','12_LICENCES_AND_LEGAL_DOCUMENTATION/07_LEGAL_REFERENCE','12_LICENCES_AND_LEGAL_DOCUMENTATION/07_LEGAL_REFERENCE/HARY_Legal_Documentation_Index_v01.docx','s12'],
+  ['Approved final files','14_EXPORTS_AND_FINAL_DELIVERABLES/06_FINAL_HANDOVER','14_EXPORTS_AND_FINAL_DELIVERABLES/06_FINAL_HANDOVER/HARY_Final_Asset_Index_v01.xlsx','s14'],
+  ['How to use the files (guides)','15_BRAND_ASSET_USAGE_GUIDES','15_BRAND_ASSET_USAGE_GUIDES/01_LOGO_USAGE/HARY_How_To_Use_Logo_Files_v01.docx','s15'],
+  ['Version history and revision log','16_ARCHIVE_AND_VERSION_HISTORY/10_VERSION_DOCUMENTATION','16_ARCHIVE_AND_VERSION_HISTORY/10_VERSION_DOCUMENTATION/HARY_Asset_Revision_Log_v01.xlsx','s16'],
+  ['Brand presentation and mockups','10_BRAND_MOCKUPS_AND_PRESENTATION/06_BRAND_PRESENTATION','10_BRAND_MOCKUPS_AND_PRESENTATION/06_BRAND_PRESENTATION/HARY_Brand_Presentation.dc.html','s10'],
+  ['A business card or letterhead','08_PRINT_AND_STATIONERY/01_BUSINESS_CARDS','08_PRINT_AND_STATIONERY/01_BUSINESS_CARDS/Print_Ready_PDF/HARY_Business_Card_PRINT_v01.pdf','s08'],
+  ['Print specs: bleed, colour, checklist','08_PRINT_AND_STATIONERY/08_PRINT_PRODUCTION','08_PRINT_AND_STATIONERY/08_PRINT_PRODUCTION/HARY_Print_Production_Guide.dc.html','s08'],
+  ['A company profile','09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE','09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Company_Profile_PDF/HARY_Company_Profile_PRINT_v01.pdf','s09'],
+  ['A sales presentation','09_MARKETING_AND_PROMOTIONAL_MATERIALS/06_MARKETING_PRESENTATIONS','09_MARKETING_AND_PROMOTIONAL_MATERIALS/06_MARKETING_PRESENTATIONS/Sales_Presentation/HARY_Sales_Presentation_v01.pptx','s09'],
+  ['An email signature','07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Signatures','07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Signatures/HARY_Email_Signature_v01.html','s07'],
+  ['An icon','05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set','05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set/HARY_Icon_Sprite_v01.svg','style'],
+  ['A background for slides or social','05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds','05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds/HARY_Background_Solid_Charcoal_1920x1080_v01.png','s05'],
+  ['A photography brief','05_BRAND_VISUAL_ELEMENTS/05_PHOTOGRAPHY/Photography_References','05_BRAND_VISUAL_ELEMENTS/05_PHOTOGRAPHY/Photography_References/HARY_Photography_Brief_v01.md','mood'],
+  ['Every brand rule','03_BRAND_GUIDELINES/07_MASTER_BRAND_MANUAL','03_BRAND_GUIDELINES/07_MASTER_BRAND_MANUAL/HARY_Brand_Guidelines.dc.html','s03'],
+  ['Trademark and legal status','12_LICENCES_AND_LEGAL_DOCUMENTATION','12_LICENCES_AND_LEGAL_DOCUMENTATION/README.md','s12'],
+  ['Earlier logo concepts','16_ARCHIVE_AND_VERSION_HISTORY',null,'s16']
+];
+const HUB_FST = {FINAL:{l:'Final',bg:'#171A19',fg:'#F3F1EB'},v01:{l:'In review',bg:'#ECE9E2',fg:'#171A19'},PENDING:{l:'Pending',bg:'#FFFFFF',fg:'#5E625F'},ARCHIVED:{l:'Archived',bg:'transparent',fg:'#5E625F'}};
+const HUB_CST = {R:{l:'Ready',bg:'#171A19',fg:'#F3F1EB'},P:{l:'Partial',bg:'#5F6E6A',fg:'#F3F1EB'},W:{l:'Pending',bg:'#FFFFFF',fg:'#5E625F'},N:{l:'N/A',bg:'transparent',fg:'#5E625F'}};
+
+class Component extends DCLogic {
+  state = { page: this.readHash(), q:'', menu:false, w: window.innerWidth, toast:'', cfg:'Horizontal', col:'Charcoal', where:'web', iq:'', isec:'all', ifmt:'all', ist:'all', nb:{asset:'Logo',varn:'Horizontal',det:'Charcoal',ver:'v01',ext:'svg'}, loaded: !!window.HARY_ASSETS };
+
+  readHash() { const h = (window.location.hash || '').replace(/^#\/?/, ''); return h || 'home'; }
+
+  componentDidMount() {
+    this.onHash = () => { this.setState({ page: this.readHash(), menu: false }); window.scrollTo(0, 0); };
+    this.onResize = () => this.setState({ w: window.innerWidth });
+    window.addEventListener('hashchange', this.onHash);
+    window.addEventListener('resize', this.onResize);
+    if (!window.HARY_ASSETS) this.poll = setInterval(() => { if (window.HARY_ASSETS) { clearInterval(this.poll); this.setState({ loaded: true }); } }, 100);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('hashchange', this.onHash);
+    window.removeEventListener('resize', this.onResize);
+    clearInterval(this.poll); clearTimeout(this.tt);
+  }
+
+  copy(text, label) {
+    const done = () => { this.setState({ toast: 'Copied ' + (label || text) }); clearTimeout(this.tt); this.tt = setTimeout(() => this.setState({ toast: '' }), 1800); };
+    const fb = () => { const a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (e) {} a.remove(); done(); };
+    try { navigator.clipboard.writeText(text).then(done, fb); } catch (e) { fb(); }
+  }
+
+  file(a) {
+    const parts = a.p.split('/'); const name = parts.pop();
+    const isImg = a.f === 'SVG' || a.f === 'PNG';
+    const tpl = a.f === 'TEMPLATE' || a.f === 'HTML';
+    const view = a.f === 'MD' || a.f === 'TXT' || a.f === 'JSON' || a.f === 'CSS' || a.f === 'JS';
+    const dark = /_(Ivory|White)(_|\.)/.test(name) && !/Bg_/.test(name);
+    return {
+      name, folder: parts.join('/') || '(library root)', f: a.f, use: a.u || '—', href: a.p,
+      isImg, noImg: !isImg, tbg: dark ? '#171A19' : '#F7F6F2',
+      st: HUB_FST[a.s] || HUB_FST.v01,
+      act: tpl ? 'Open' : (view ? 'View' : 'Download'),
+      dl: tpl || view ? undefined : name, target: tpl || view ? '_blank' : undefined,
+      copyFolder: () => this.copy(parts.join('/') + '/', 'folder path'),
+      copyPath: () => this.copy(a.p, 'file path')
+    };
+  }
+
+  renderVals() {
+    const s = this.state;
+    const A = window.HARY_ASSETS || [];
+    const SECS = window.HARY_SECTIONS || [];
+    const narrow = s.w < 960;
+    const light = (this.props.sidebarTheme ?? 'dark') === 'light';
+    const sb = light
+      ? { bg:'#FFFFFF', fg:'#171A19', muted:'#5E625F', line:'#D9D6CE', inBg:'#F3F1EB', hover:'#ECE9E2', actBg:'#171A19', actFg:'#F3F1EB', logo:LV+'01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg' }
+      : { bg:'#171A19', fg:'#F3F1EB', muted:'#B9BCB8', line:'#2F3331', inBg:'#222624', hover:'#2A2E2C', actBg:'#F3F1EB', actFg:'#171A19', logo:LV+'01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg' };
+
+    const secPages = SECS.map(x => ['s' + x.n, x.t, 'lib', x]);
+    const all = HUB_PAGES.concat(secPages);
+    let page = s.page;
+    if (!all.find(p => p[0] === page)) page = 'home';
+    const searching = s.q.trim().length > 0;
+
+    const item = (p, num) => { const act = p[0] === page && !searching; return { id:p[0], label:p[1], num, bg: act ? sb.actBg : 'transparent', fg: act ? sb.actFg : sb.fg, nfg: act ? sb.actFg : sb.muted }; };
+    const nav = [{ title:'', sup:'', pt:'0px', items:[item(HUB_PAGES[0], '◐')] }];
+    Object.keys(HUB_GROUPS).forEach((k, gi) => {
+      const ps = HUB_PAGES.filter(p => p[2] === k);
+      nav.push({ sup: gi === 0 ? '00 · Brand overview and asset index' : '', title: HUB_GROUPS[k].t, pt: gi === 0 ? '14px' : '8px', items: ps.map((p, i) => item(p, String(i + 1).padStart(2, '0'))) });
+    });
+    nav.push({ sup:'', title:'Library · 01–16', pt:'14px', items: secPages.map(p => item(p, p[3].n)) });
+    nav[0].items[0].num = '';
+
+    const cur = all.find(p => p[0] === page);
+    const curSec = cur[2] === 'lib' ? cur[3] : null;
+    const btn = (label, extra) => Object.assign({ label, bg:'transparent', fg:'#171A19' }, extra);
+    const pri = (label, extra) => Object.assign({ label, bg:'#171A19', fg:'#F3F1EB' }, extra);
+    const ACT = {
+      home:[pri('Open Brand Studio',{ href:'HARY_Brand_Studio.dc.html' }), btn('Download primary logo · SVG',{ href:'01_PRIMARY_LOGO/01_MASTER_LOGO/HARY_Logo_Primary_Charcoal_MASTER_FINAL.svg', dl:'HARY_Logo_Primary_Charcoal_MASTER_FINAL.svg' }), btn('Brand guidelines',{ href:'03_BRAND_GUIDELINES/07_MASTER_BRAND_MANUAL/HARY_Brand_Guidelines.dc.html', target:'_blank' }), btn('Copy brand colours',{ click:() => this.copy(HUB_TOKENS, 'brand colours as CSS') })],
+      logo:[btn('Logo quick reference',{ href:'#/logoq' })],
+      palette:[pri('Copy CSS tokens',{ click:() => this.copy(HUB_TOKENS, 'CSS tokens') }), btn('Download tokens .css',{ href:'04_COLOUR_AND_TYPOGRAPHY/02_COLOUR_SPECIFICATIONS/HARY_Colour_Tokens_v01.css', dl:'HARY_Colour_Tokens_v01.css' })],
+      type:[pri('Get Instrument Sans',{ href:'https://fonts.google.com/specimen/Instrument+Sans', target:'_blank' }), btn('Get JetBrains Mono',{ href:'https://fonts.google.com/specimen/JetBrains+Mono', target:'_blank' }), btn('Copy font link',{ click:() => this.copy('<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">', 'font link') })],
+      index:[pri('Download Excel',{ href:'00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY/HARY_Brand_Asset_Index_v01.xlsx', dl:'HARY_Brand_Asset_Index_v01.xlsx' }), btn('Download CSV',{ href:'00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY/HARY_Brand_Asset_Index_v01.csv', dl:'HARY_Brand_Asset_Index_v01.csv' })],
+      register:[pri('Download register · Excel',{ href:'00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY/HARY_Asset_Status_Register_v01.xlsx', dl:'HARY_Asset_Status_Register_v01.xlsx' })],
+      naming:[btn('Naming rules · .md',{ href:'00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY/HARY_File_Naming_Convention_v01.md', target:'_blank' })],
+      mood:[btn('Photography brief',{ href:'05_BRAND_VISUAL_ELEMENTS/05_PHOTOGRAPHY/Photography_References/HARY_Photography_Brief_v01.md', target:'_blank' })],
+      style:[pri('Visual element guidelines',{ href:'05_BRAND_VISUAL_ELEMENTS/07_VISUAL_ELEMENT_GUIDELINES/HARY_Visual_Element_Guidelines.dc.html', target:'_blank' }), btn('Download icon sprite',{ href:'05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set/HARY_Icon_Sprite_v01.svg', dl:'HARY_Icon_Sprite_v01.svg' })]
+    };
+    let meta;
+    if (searching) meta = { crumb:'Search', title:'Results for "' + s.q.trim() + '"', lead:'Pages and files that match. Clear the search box to go back.', actions:[] };
+    else if (curSec) meta = { crumb:'Library · ' + curSec.k, title:curSec.t, lead:curSec.d, actions:[] };
+    else if (page === 'home') meta = { crumb:'BUSINESS_BRAND_ASSETS · Start here', title:'Hary brand hub', lead:HUB_LEADS.home, actions:ACT.home };
+    else { const g = HUB_GROUPS[cur[2]]; meta = { crumb:'00_BRAND_OVERVIEW_AND_ASSET_INDEX · ' + g.f, title:cur[1], lead:HUB_LEADS[page], actions:ACT[page] || [] }; }
+
+    const is = {}; all.forEach(p => is[p[0]] = false);
+    if (searching) is.search = true; else if (curSec) is.section = true; else is[page] = true;
+
+    const files = A.map(a => this.file(a));
+    const secOf = a => { const m = a.p.match(/^(\d\d)_/); return m ? m[1] : 'root'; };
+
+    // search
+    const ql = s.q.trim().toLowerCase();
+    const sr = { pages:[], files:[], pageCount:0, fileCount:0 };
+    if (searching) {
+      sr.pages = all.filter(p => (p[1] + ' ' + (HUB_LEADS[p[0]] || '') + ' ' + (p[3] ? p[3].d + ' ' + p[3].cov.map(c => c.l).join(' ') : '')).toLowerCase().includes(ql)).map(p => ({ id:p[0], label:p[1], group: p[2] === 'lib' ? 'Library ' + p[3].n : (HUB_GROUPS[p[2]] ? HUB_GROUPS[p[2]].t : 'Start') }));
+      const fm = A.filter(a => (a.p + ' ' + a.u + ' ' + a.f).toLowerCase().includes(ql));
+      sr.fileCount = fm.length; sr.files = fm.slice(0, 40).map(a => this.file(a)); sr.pageCount = sr.pages.length;
+    }
+
+    // home
+    const home = {
+      groups: Object.keys(HUB_GROUPS).map(k => ({ folder:HUB_GROUPS[k].f, title:HUB_GROUPS[k].t.slice(3), desc:HUB_GROUPS[k].d, items: HUB_PAGES.filter(p => p[2] === k).map(p => ({ id:p[0], label:p[1] })) })),
+      lib: SECS.map(x => ({ n:x.n, t:x.t, d:x.d, st:HUB_CST[x.s], count:A.filter(a => a.p.startsWith(x.k + '/')).length })),
+      fileTotal: A.length,
+      cFinal: A.filter(a => a.s === 'FINAL').length, cReview: A.filter(a => a.s === 'v01').length,
+      cPending: SECS.reduce((n, x) => n + x.cov.filter(c => c.s === 'W').length, 0)
+    };
+
+    // logo
+    const fold = { Horizontal:'01_HORIZONTAL', Stacked:'02_STACKED', Symbol:'03_STANDALONE_ICON' };
+    const base = { Horizontal:'Logo_Horizontal', Stacked:'Logo_Stacked', Symbol:'Symbol' };
+    const svg = `${LV}${fold[s.cfg]}/${s.col}/HARY_${base[s.cfg]}_${s.col}_v01.svg`;
+    const png = svg.replace('_v01.svg', '_Transparent_1600px_v01.png');
+    const seg = (list, curv, key) => list.map(l => ({ l, bg: l === curv ? '#171A19' : '#FFFFFF', fg: l === curv ? '#F3F1EB' : '#171A19', on: () => this.setState({ [key]: l }) }));
+    const lg = { cfgs: seg(['Horizontal','Stacked','Symbol'], s.cfg, 'cfg'), cols: seg(['Charcoal','Ivory','Black','White'], s.col, 'col'),
+      svg, png, svgName: svg.split('/').pop(), pngName: png.split('/').pop(),
+      bg: (s.col === 'Ivory' || s.col === 'White') ? '#171A19' : '#F3F1EB',
+      w: s.cfg === 'Horizontal' ? '420px' : (s.cfg === 'Stacked' ? '200px' : '150px'),
+      copyPath: () => this.copy(svg, 'file path') };
+
+    // colour
+    const rgb = h => [1,3,5].map(i => parseInt(h.substr(i, 2), 16)).join(' ');
+    const sw = x => ({ n:x.n, hex:x.hex, role:x.role, rgb:rgb(x.hex), on: ['Charcoal','Slate','Graphite','Ash'].includes(x.n) ? '#F3F1EB' : '#171A19',
+      copyHex: () => this.copy(x.hex, x.n + ' ' + x.hex),
+      vals: [{ k:'HEX', v:x.hex, copy:() => this.copy(x.hex) }, { k:'RGB', v:rgb(x.hex), copy:() => this.copy('rgb(' + rgb(x.hex).split(' ').join(', ') + ')') }, { k:'CMYK', v:x.cmyk || 'Screen only', copy:() => this.copy(x.cmyk || 'Screen only') }] });
+    const swGroups = [
+      { t:'Primary', d:'The identity runs on these three.', items: HUB_SW.filter(x => x.g === 'p').map(sw) },
+      { t:'Secondary', d:'A background colour for marketing, never logo ink.', items: HUB_SW.filter(x => x.g === 's').map(sw) },
+      { t:'Support neutrals', d:'For interfaces and documents.', items: HUB_SW.filter(x => x.g === 'n').map(sw) }
+    ];
+    const pairs = [['Charcoal','#171A19','Ivory','#F3F1EB','15.5 : 1','Primary',1],['Charcoal','#171A19','White','#FFFFFF','17.5 : 1','Documents and UI',1],['Ivory','#F3F1EB','Charcoal','#171A19','15.5 : 1','Primary reverse',1],['Ivory','#F3F1EB','Slate','#5F6E6A','4.7 : 1','Headlines and logo on Slate',1],['Graphite','#3D413F','Ivory','#F3F1EB','9.1 : 1','Secondary text',1],['Ash','#5E625F','Ivory','#F3F1EB','5.4 : 1','Captions',1],['Charcoal','#171A19','Slate','#5F6E6A','3.2 : 1','Too low for text or logo',0]]
+      .map(p => ({ fgN:p[0], fg:p[1], bgN:p[2], bg:p[3], r:p[4], use:p[5], ok: p[6] ? 'ALLOWED' : 'NOT ALLOWED', chipBg: p[6] ? '#171A19' : '#FFFFFF', chipFg: p[6] ? '#F3F1EB' : '#5E625F' }));
+    const ty = {}; Object.keys(HUB_TYPE).forEach(k => ty[k] = () => this.copy(HUB_TYPE[k], k + ' style'));
+
+    // index
+    const fmts = ['all','SVG','PNG','TEMPLATE','MD','other'];
+    const sts = [['all','All'],['FINAL','Final'],['v01','In review'],['PENDING','Pending'],['ARCHIVED','Archived']];
+    const rows = A.filter(a => {
+      if (s.isec !== 'all' && secOf(a) !== s.isec) return false;
+      if (s.ifmt !== 'all') { if (s.ifmt === 'other') { if (['SVG','PNG','TEMPLATE','MD'].includes(a.f)) return false; } else if (a.f !== s.ifmt) return false; }
+      if (s.ist !== 'all' && a.s !== s.ist) return false;
+      if (s.iq.trim() && !(a.p + ' ' + a.u).toLowerCase().includes(s.iq.trim().toLowerCase())) return false;
+      return true;
+    }).map(a => this.file(a));
+    const chip = (v, l, curv, key) => ({ l, bg: v === curv ? '#171A19' : '#FFFFFF', fg: v === curv ? '#F3F1EB' : '#171A19', on: () => this.setState({ [key]: v }) });
+    const ix = { q:s.iq, sec:s.isec, count:rows.length, total:A.length, rows,
+      onQ: e => this.setState({ iq: e.target.value }), onSec: e => this.setState({ isec: e.target.value }),
+      secOpts: [{ v:'all', l:'All sections' }, { v:'root', l:'Library root' }, { v:'00', l:'00 Brand overview and index' }].concat(SECS.map(x => ({ v:x.n, l:x.n + ' ' + x.t }))),
+      fmts: fmts.map(f => chip(f, f === 'all' ? 'All' : (f === 'other' ? 'Other' : f), s.ifmt, 'ifmt')),
+      sts: sts.map(x => chip(x[0], x[1], s.ist, 'ist')) };
+
+    // locate
+    const locate = HUB_LOCATE.map(l => { const h = l[2]; const ext = h ? h.split('.').pop() : ''; const open = !h || /^https?:/.test(h) || h.endsWith('.html') || ext === 'md';
+      return { need:l[0], path:l[1], href:h || '', go:l[3], act: !h ? '' : (/^https?:/.test(h) ? 'Get fonts' : (h.endsWith('.html') ? 'Open' : (ext === 'md' ? 'View' : 'Download'))), dl: open ? undefined : h.split('/').pop(), target: open ? '_blank' : undefined }; });
+
+    // naming
+    const nbs = s.nb; const upd = k => e => this.setState({ nb: Object.assign({}, this.state.nb, { [k]: e.target.value }) });
+    const clean = v => String(v || '').replace(/[^A-Za-z0-9]+/g, '');
+    const out = ['HARY', nbs.asset, clean(nbs.varn), nbs.det === '—' ? '' : nbs.det, nbs.ver].filter(Boolean).join('_') + '.' + nbs.ext;
+    const nb = Object.assign({}, nbs, { out,
+      assets:['Logo','Symbol','AppIcon','SocialProfile','BusinessCard','Letterhead','Invoice','Proposal','Report','Instagram','LinkedIn','Presentation','BrandGuidelines'],
+      dets:['Charcoal','Ivory','Black','White','Front','Back','Square','Portrait','Print','—'], vers:['v01','v02','v03','FINAL','SUPERSEDED'], exts:['svg','png','pdf','docx','pptx','xlsx','fig'],
+      onAsset:upd('asset'), onVarn:upd('varn'), onDet:upd('det'), onVer:upd('ver'), onExt:upd('ext'), copy: () => this.copy(out, out) });
+    const anatomy = [['HARY','Brand'],['Logo','Asset'],['Horizontal','Variation'],['Charcoal','Colour or detail'],['v01','Version'],['.svg','Format']].map((a, i) => ({ v:a[0], k:a[1], bg: i === 0 ? '#171A19' : '#FFFFFF', fg: i === 0 ? '#F3F1EB' : '#171A19' }));
+
+    // register
+    const covAll = SECS.flatMap(x => x.cov);
+    const rg = {
+      counts: [{ n:A.filter(a => a.s === 'FINAL').length, l:'Final files' }, { n:A.filter(a => a.s === 'v01').length, l:'Files in review' }, { n:covAll.filter(c => c.s === 'R').length, l:'Items ready' }, { n:covAll.filter(c => c.s === 'W' || c.s === 'P').length, l:'Items pending or partial' }],
+      open: [['Critical','Trademark clearance search for the symbol and "hary"','s12'],['High','IP assignment from the designer to the Hary legal entity','s12'],['High','Confirm the mission, vision, audience and positioning wording','mission'],['Medium','Press proof: confirm CMYK values and match Pantone','s04'],['Medium','Convert the SVG masters to AI, EPS and print PDF','s01'],['Medium','Commission photography to the brief','s05'],['Medium','Provide the services list and client cases for marketing','s09'],['Low','Produce mockups once the templates are approved','s10']]
+        .map(o => ({ p:o[0].toUpperCase(), t:o[1], go:o[2], bg: o[0] === 'Critical' ? '#171A19' : (o[0] === 'High' ? '#5F6E6A' : '#FFFFFF'), fg: o[0] === 'Critical' || o[0] === 'High' ? '#F3F1EB' : '#5E625F' })),
+      secs: SECS.map(x => ({ n:x.n, t:x.t, st:HUB_CST[x.s], next:x.next }))
+    };
+
+    // logo quick
+    const wq = HUB_WHERE.find(w => w[0] === s.where) || HUB_WHERE[0];
+    const lq = { opts: HUB_WHERE.map(w => ({ l:w[1], bg: w[0] === s.where ? '#171A19' : 'transparent', fg: w[0] === s.where ? '#F3F1EB' : '#171A19', on: () => this.setState({ where: w[0] }) })),
+      r: { href:wq[2], name:wq[2].split('/').pop(), why:wq[3], w:wq[4], bg: /Ivory/.test(wq[2]) ? '#171A19' : '#F3F1EB', copy: () => this.copy(wq[2], 'file path') } };
+
+    // section
+    let sec = { st:HUB_CST.W, count:0, next:'', cov:[], groups:[], tpls:[], hasTpl:false };
+    if (curSec) {
+      const fs = A.filter(a => a.p.startsWith(curSec.k + '/'));
+      const gm = {}; fs.forEach(a => { const rel = a.p.slice(curSec.k.length + 1).split('/'); rel.pop(); const key = rel.join('/') || '(folder root)'; (gm[key] = gm[key] || []).push(a); });
+      const tpls = fs.filter(a => a.f === 'TEMPLATE').map(a => ({ href:a.p, title:a.p.split('/').pop().replace('HARY_','').replace('.dc.html','').replace(/_/g,' '), use:a.u }));
+      sec = { st:HUB_CST[curSec.s], count:fs.length, next:curSec.next, cov:curSec.cov.map(c => ({ l:c.l, note:c.note, st:HUB_CST[c.s] })),
+        groups: Object.keys(gm).sort().map(k => ({ path:k, count:gm[k].length, files:gm[k].map(a => this.file(a)) })), tpls, hasTpl: tpls.length > 0 };
+    }
+
+    // prev / next
+    const order = all.map(p => p[0]); const i = order.indexOf(page);
+    const pn = { prev: !searching && i > 0 ? { id:order[i - 1], label:all[i - 1][1] } : null, next: !searching && i < order.length - 1 ? { id:order[i + 1], label:all[i + 1][1] } : null };
+    pn.noPrev = !pn.prev;
+
+    return {
+      sb, nav, meta, is, q:s.q, toast:s.toast, sr, home, lg, swGroups, pairs, ty, ix, locate, nb, anatomy, rg, lq, sec, pn,
+      cq: HUB_SW.filter(x => x.g !== 'n').map(sw),
+      ui: { narrow, showSide: !narrow || s.menu, sidePos: narrow ? 'fixed' : 'sticky', backdrop: narrow && s.menu },
+      onQ: e => this.setState({ q: e.target.value }),
+      clearQ: () => this.setState({ q:'' }),
+      openMenu: () => this.setState({ menu:true }), closeMenu: () => this.setState({ menu:false }),
+      printPage: () => window.print(),
+      values: [['Discernment','We find what matters and leave the rest.','Every recommendation names what we would remove.'],['Capability','Good advice is only half the job. We make it work.','We stay until the solution is running.'],['Clarity','If it can\'t be explained simply, it isn\'t understood yet.','One clear page before a long deck.'],['Resourcefulness','We start with what a business already has.','Existing tools are reviewed before new ones are proposed.'],['Confidence','We give a recommendation, not a menu.','Options always come with our choice and the reason.']].map(v => ({ n:v[0], m:v[1], p:v[2] })),
+      persona: [['Intelligent','Clever'],['Capable','Corporate'],['Confident','Loud'],['Simple','Basic'],['Solution-minded','Tech-obsessed']].map(p => ({ is:p[0], not:p[1] })),
+      position: [['Category','Intelligent business enabler'],['Audience','Business owners and leadership teams. To be confirmed.'],['Need','Choosing the right tools, processes and partners, and making them work.'],['Difference','Recommends only what fits, including nothing at all.'],['Proof to collect','2–3 client cases with before-and-after results'],['Not','A software vendor, a reseller or a generic consultancy']].map(p => ({ k:p[0], v:p[1] })),
+      nevers: ['Stretch or squash','Rotate or tilt','Turn it upside down','Use it as an outline','Recolour it','Add letters or effects','Rearrange the lockup'],
+      layout: ['Generous margins; one idea per surface.','Left aligned, never justified. Sentence case.','The logo bottom-left on social, top-left on documents.','Lead with the answer; the headline states the point.','Charcoal and Ivory carry the layout; Slate is an accent ground.','One device per surface: a Ground Line, a Crop or a Symbol Frame.'],
+      notUsed: ['Patterns: tested, but the cut disappears and it reads as polka dots','Textures, gradients and shadows','Illustrations and decorative elements','Rounded, bubbly shapes','Gold or metallic effects','Stock clichés: handshakes, skylines, charts'],
+      icons: ['ArrowRight','ArrowLeft','ArrowUpRight','ChevronDown','ChevronRight','Plus','Minus','Close','Check','Menu','Search','Download','Copy','Document','Mail','Phone','Location','Calendar','User','Clock'].map(n => ({ n: n.replace(/([a-z])([A-Z])/g, '$1 $2').toLowerCase(), file: 'HARY_Icon_' + n + '_v01.svg', src: '05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set/HARY_Icon_' + n + '_v01.svg' })),
+      moodWords: ['Clear','Grounded','Considered','Warm','Precise'],
+      photoDo: ['Real owners and teams at work','Daylight, eye level, unposed','Calm spaces with room for type','Hands, notes and decisions in progress'],
+      photoNo: ['Handshakes and staged meetings','City skylines and glass towers','Screens full of charts','Heavy filters or colour grading'],
+      versions: [['v01, v02…','Working or production versions under review'],['FINAL','Approved. Never edit; save changes as a new version'],['MASTER','The single definitive source for an asset'],['SUPERSEDED','Replaced, and moved to 16 Archive']].map(v => ({ k:v[0], v:v[1] })),
+      nameRules: ['Underscores only; no spaces.','Colour names come from the palette.','Raster files include the pixel size: _1600px_.','When a file is approved, rename it FINAL and archive the old FINAL as SUPERSEDED.'],
+      rules: [['01','Use the master files','Never redraw, retype or rebuild the logo. Download it.','Approved logo','logo'],['02','Charcoal on light, Ivory on dark','Those two cover almost every case. Slate is a ground, never ink.','Colour quick reference','colourq'],['03','Give it room','Clear space X = half the symbol height on every side.','Approved logo','logo'],['04','One typeface','Instrument Sans for everything; JetBrains Mono only for labels and figures.','Typography','type'],['05','One device per surface','A single Ground Line, Crop or Symbol Frame. Nothing decorative; no patterns or gradients.','Visual style','style'],['06','Lead with the answer','Plain words, a clear recommendation and nothing unnecessary.','Values and personality','values']].map(r => ({ n:r[0], t:r[1], d:r[2], link:r[3], go:r[4] }))
+    };
+  }
+}
+</script>
+</body>
+</html>

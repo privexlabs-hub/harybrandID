@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Hary design tokens — values from 04_COLOUR_AND_TYPOGRAPHY/02_COLOUR_SPECIFICATIONS/HARY_Colour_Tokens_v01.css */
+@theme {
+  --color-charcoal: #171A19;
+  --color-ivory: #F3F1EB;
+  --color-white: #FFFFFF;
+  --color-slate: #5F6E6A;
+  --color-stone: #D9D6CE;
+  --color-mist: #ECE9E2;
+  --color-graphite: #3D413F;
+  --color-ash: #5E625F;
+  /* Supporting greys used across the original pages */
+  --color-ink-2: #2B2F2D;
+  --color-paper: #F7F6F2;
+  --color-desk: #E4E1DA;
+  --color-label-dark: #B9BCB8;
+  --color-label-dark-2: #C9CCC7;
+  --color-dash: #8A8E8B;
+  --color-dim: #9EA39F;
+  --color-sb-line: #2F3331;
+  --color-sb-input: #222624;
+  --color-sb-hover: #2A2E2C;
+  /* Rounds 1–3 accent (superseded by Slate in Identity 1.0) */
+  --color-sage: #7D8B78;
+  --color-sage-dark: #5C6B58;
+
+  --font-sans: "Instrument Sans", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-schibsted: "Schibsted Grotesk", "Instrument Sans", sans-serif;
+  --font-redhat: "Red Hat Display", "Instrument Sans", sans-serif;
+}
+
+:root {
+  --hary-charcoal: #171A19;
+  --hary-ivory: #F3F1EB;
+  --hary-white: #FFFFFF;
+  --hary-slate: #5F6E6A;
+  --hary-stone: #D9D6CE;
+  --hary-mist: #ECE9E2;
+  --hary-graphite: #3D413F;
+  --hary-ash: #5E625F;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Default link style from the original pages */
+.prose-link,
+.hary-links a {
+  color: var(--color-charcoal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-link:hover,
+.hary-links a:hover {
+  color: var(--color-slate);
+}
+
+.text-pretty { text-wrap: pretty; }
+.text-balance { text-wrap: balance; }
+
+/* Mono label used everywhere: 12px, uppercase, +.06em */
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-ash);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-slate);
+  outline-offset: 2px;
+}
+
+@media print {
+  [data-noprint] { display: none !important; }
+  body { background: #fff; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

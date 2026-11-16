@@ -1,0 +1,19 @@
+.canvas {
+  min-height: 100vh;
+  background: #E4E1DA;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+.boards { display: flex; gap: 56px; align-items: flex-start; flex-wrap: wrap; }
+.item { display: flex; flex-direction: column; gap: 12px; flex: 0 1 210mm; min-width: 0; }
+.caption { font-family: var(--font-mono); font-size: 14px; color: #3D413F; }
+@media (max-width: 1023px) { .canvas { padding: 56px 32px; } }
+@media (max-width: 640px) { .canvas { padding: 56px 16px 48px; gap: 32px; } .boards { gap: 40px; } }
+@media print {
+  .canvas { padding: 0; gap: 0; background: none; min-height: 0; display: block; }
+  .boards { display: block; }
+  .item { display: block; break-after: page; page-break-after: always; }
+  .item:last-child { break-after: auto; page-break-after: auto; }
+}

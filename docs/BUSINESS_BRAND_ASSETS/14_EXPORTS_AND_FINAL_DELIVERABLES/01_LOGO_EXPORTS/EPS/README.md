@@ -1,0 +1,1 @@
+No EPS yet: it can't be produced reliably here. To create one, open ../SVG/HARY_Logo_Primary_Charcoal_FINAL.svg (and the stacked and symbol files) in Illustrator or Affinity Designer, then Save As / Export as EPS (Illustrator 10 or later), keeping it as a single compound path. Save it here as the same name with .eps.

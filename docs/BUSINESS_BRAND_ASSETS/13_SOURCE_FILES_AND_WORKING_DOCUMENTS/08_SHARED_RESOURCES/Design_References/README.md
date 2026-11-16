@@ -1,0 +1,1 @@
+Research behind the identity (Round 4, links in "Hary Identity R4.dc.html" at the project root): Paul Rand's writing on logos (paulrand.design), the Chase and National Geographic case studies (Chermayeff & Geismar & Haviv), Sagi Haviv's criteria, IBM and Deloitte brand histories. Store new reference material here as PDF or image with its source in the file name.

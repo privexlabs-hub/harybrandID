@@ -1,0 +1,23 @@
+/* Link styling from the original Identity pages (a: charcoal, underline; hover: #5C6B58). */
+.page a {
+  color: #171a19;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.page a:hover {
+  color: #5c6b58;
+}
+
+/* Cover table of contents: anchor links that keep the original plain-text look. */
+.page a.toc {
+  color: inherit;
+  text-decoration: none;
+}
+.page a.toc:hover {
+  color: #171a19;
+  text-decoration: underline;
+}
+
+.page section[id] {
+  scroll-margin-top: 16px;
+}

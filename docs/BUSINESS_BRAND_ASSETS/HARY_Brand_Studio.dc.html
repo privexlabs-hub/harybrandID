@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hary Brand Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3F1EB;color:#171A19;font-family:'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#171A19;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:#5F6E6A}
+*{box-sizing:border-box}
+textarea,input,button{font-family:inherit}
+</style>
+</helmet>
+
+<div style="min-height:100vh;display:grid;grid-template-rows:auto 1fr">
+  <header style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 24px;background:#171A19;color:#F3F1EB;flex-wrap:wrap">
+    <div style="display:flex;align-items:center;gap:14px">
+      <img src="02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="Hary" style="height:22px;width:auto;display:block">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#B9BCB8">Brand Studio</span>
+    </div>
+    <div style="display:flex;gap:4px;flex-wrap:wrap">
+      <sc-for list="{{ cats }}" as="c" hint-placeholder-count="4">
+        <button onClick="{{ c.go }}" style="border:0;cursor:pointer;padding:8px 14px;font-size:14px;font-weight:500;background:{{ c.bg }};color:{{ c.fg }}">{{ c.name }} <span style="font-family:'JetBrains Mono',monospace;font-size:11px;opacity:.7">{{ c.n }}</span></button>
+      </sc-for>
+    </div>
+    <a href="HARY_Brand_Hub.dc.html" style="color:#F3F1EB;font-size:14px">Brand hub →</a>
+  </header>
+
+  <sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}">
+    <div style="display:grid;place-items:center;padding:80px 24px"><div style="display:flex;flex-direction:column;align-items:center;gap:16px"><svg viewBox="0 0 100 89.31" width="56" height="50"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#171A19"></path></svg><span style="font-size:16px">{{ status }}</span></div></div>
+  </sc-if>
+
+  <sc-if value="{{ ready }}" hint-placeholder-val="{{ true }}">
+    <div style="display:grid;grid-template-columns:minmax(190px,260px) minmax(0,1fr) minmax(240px,320px);min-height:0">
+
+      <aside style="border-right:1px solid #D9D6CE;background:#FFFFFF;display:flex;flex-direction:column;min-height:0;max-height:calc(100vh - 52px)">
+        <div style="padding:14px;border-bottom:1px solid #ECE9E2"><input value="{{ q }}" onInput="{{ onSearch }}" placeholder="Search templates" style="width:100%;padding:10px 12px;border:1px solid #D9D6CE;background:#F3F1EB;font-size:14px;outline:none"></div>
+        <div style="overflow-y:auto;flex:1;padding:6px 0 24px">
+          <sc-for list="{{ groups }}" as="g" hint-placeholder-count="5">
+            <div style="display:flex;flex-direction:column">
+              <span style="padding:14px 14px 6px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">{{ g.name }} · {{ g.n }}</span>
+              <sc-for list="{{ g.items }}" as="t" hint-placeholder-count="4">
+                <button onClick="{{ t.go }}" style="display:grid;grid-template-columns:48px minmax(0,1fr);gap:10px;align-items:center;text-align:left;border:0;cursor:pointer;padding:7px 14px;background:{{ t.bg }};color:#171A19" style-hover="background:#ECE9E2">
+                  <span style="width:48px;height:48px;background:#ECE9E2;display:grid;place-items:center;overflow:hidden"><img src="{{ t.thumb }}" alt="" loading="lazy" width="48" height="48" style="width:48px;height:48px;object-fit:contain;display:block"></span>
+                  <span style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:13px;font-weight:500;line-height:1.3">{{ t.name }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#5E625F">{{ t.size }}{{ t.edited }}</span></span>
+                </button>
+              </sc-for>
+            </div>
+          </sc-for>
+        </div>
+      </aside>
+
+      <main style="display:flex;flex-direction:column;min-width:0;max-height:calc(100vh - 52px)">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid #D9D6CE;flex-wrap:wrap">
+          <div style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:18px;font-weight:600;letter-spacing:-.01em">{{ cur.name }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F;word-break:break-all">{{ cur.path }}</span></div>
+          <div style="display:flex;gap:8px;align-items:center">
+            <sc-if value="{{ isArt }}" hint-placeholder-val="{{ true }}"><button onClick="{{ toggleGuides }}" style="border:1px solid #171A19;cursor:pointer;padding:7px 12px;font-size:13px;background:{{ guidesBg }};color:{{ guidesFg }}">Safe zones</button></sc-if>
+          </div>
+        </div>
+        <div style="flex:1;overflow:auto;display:grid;place-items:center;padding:28px;background:#E4E1DA">
+          <sc-for list="{{ previewList }}" as="pv" hint-placeholder-count="0"><img ref="{{ pv.ref }}" alt="Preview" style="max-width:100%;max-height:calc(100vh - 190px);width:auto;height:auto;display:block;box-shadow:0 0 0 1px #D9D6CE;background:#FFFFFF"></sc-for>
+        </div>
+        <div style="padding:10px 20px;border-top:1px solid #D9D6CE;font-size:13px;color:#3D413F">{{ cur.use }}</div>
+      </main>
+
+      <aside style="border-left:1px solid #D9D6CE;background:#FFFFFF;display:flex;flex-direction:column;min-height:0;max-height:calc(100vh - 52px)">
+        <div style="overflow-y:auto;flex:1;padding:18px;display:flex;flex-direction:column;gap:14px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Content</span>
+          <sc-for list="{{ fields }}" as="f" hint-placeholder-count="4">
+            <label style="display:flex;flex-direction:column;gap:6px">
+              <span style="font-size:12px;font-weight:500;color:#3D413F">{{ f.label }}</span>
+              <textarea value="{{ f.v }}" onChange="{{ f.on }}" rows="{{ f.rows }}" style="width:100%;padding:9px 10px;border:1px solid #D9D6CE;background:#F3F1EB;font-size:14px;line-height:1.4;resize:vertical;outline:none;color:#171A19"></textarea>
+            </label>
+          </sc-for>
+          <sc-if value="{{ hasToggles }}" hint-placeholder-val="{{ false }}">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F;margin-top:6px">Options</span>
+            <sc-for list="{{ toggles }}" as="f" hint-placeholder-count="1">
+              <button onClick="{{ f.on }}" style="display:flex;justify-content:space-between;align-items:center;border:1px solid #D9D6CE;background:#FFFFFF;cursor:pointer;padding:9px 10px;font-size:14px;color:#171A19"><span>{{ f.label }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;padding:2px 8px;background:{{ f.bg }};color:{{ f.fg }}">{{ f.state }}</span></button>
+            </sc-for>
+          </sc-if>
+          <sc-if value="{{ hasNums }}" hint-placeholder-val="{{ false }}">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F;margin-top:6px">Layout</span>
+            <sc-for list="{{ nums }}" as="f" hint-placeholder-count="1">
+              <label style="display:grid;grid-template-columns:1fr 90px;gap:10px;align-items:center"><span style="font-size:13px;color:#3D413F">{{ f.label }}</span><input type="number" value="{{ f.v }}" onChange="{{ f.on }}" style="padding:7px 8px;border:1px solid #D9D6CE;background:#F3F1EB;font-size:14px;font-family:'JetBrains Mono',monospace;outline:none"></label>
+            </sc-for>
+          </sc-if>
+          <sc-if value="{{ hasImage }}" hint-placeholder-val="{{ false }}">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F;margin-top:6px">Image</span>
+            <label style="display:flex;justify-content:center;align-items:center;border:1px dashed #8A8E8B;padding:14px;cursor:pointer;font-size:14px;background:#F3F1EB">{{ imageLabel }}<input type="file" accept="image/*" onChange="{{ onImage }}" style="display:none"></label>
+            <span style="font-size:12px;line-height:1.5;color:#5E625F">Photographs only, from the approved brief. The image is cropped to fill the placeholder.</span>
+          </sc-if>
+        </div>
+        <div style="border-top:1px solid #D9D6CE;padding:14px 18px;display:flex;flex-direction:column;gap:8px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Download</span>
+          <sc-if value="{{ isArt }}" hint-placeholder-val="{{ true }}"><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+            <button onClick="{{ dlPng }}" style="border:0;cursor:pointer;padding:11px;font-size:14px;font-weight:500;background:#171A19;color:#F3F1EB" style-hover="background:#2A2E2C">PNG</button>
+            <button onClick="{{ dlSvg }}" style="border:1px solid #171A19;cursor:pointer;padding:11px;font-size:14px;font-weight:500;background:#FFFFFF;color:#171A19">Editable SVG</button>
+          </div></sc-if>
+          <sc-if value="{{ isDoc }}" hint-placeholder-val="{{ false }}"><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+            <button onClick="{{ dlDocx }}" style="border:0;cursor:pointer;padding:11px;font-size:14px;font-weight:500;background:#171A19;color:#F3F1EB" style-hover="background:#2A2E2C">Word (.docx)</button>
+            <button onClick="{{ dlPng }}" style="border:1px solid #171A19;cursor:pointer;padding:11px;font-size:14px;font-weight:500;background:#FFFFFF;color:#171A19">Preview PNG</button>
+          </div></sc-if>
+          <sc-if value="{{ isMock }}" hint-placeholder-val="{{ false }}"><a href="{{ mockHref }}" download="{{ mockName }}" style="display:block;text-align:center;padding:11px;font-size:14px;font-weight:500;background:#171A19;color:#F3F1EB;text-decoration:none">Download mockup PNG</a><span style="font-size:12px;line-height:1.5;color:#5E625F">Mockups are for presentation only and can't be edited here. Edit the production template, then update the mockup from 07_MOCKUP_SOURCE_FILES.</span></sc-if>
+          <sc-if value="{{ isPrint }}" hint-placeholder-val="{{ false }}">
+            <button onClick="{{ dlPdf }}" style="border:1px solid #171A19;cursor:pointer;padding:11px;font-size:14px;font-weight:500;background:#FFFFFF;color:#171A19">Print PDF · bleed + crop marks</button>
+          </sc-if>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:2px"><span style="font-size:12px;color:#5E625F">{{ note }}</span><button onClick="{{ reset }}" style="border:0;background:none;cursor:pointer;font-size:12px;text-decoration:underline;color:#3D413F;padding:0">Reset</button></div>
+        </div>
+      </aside>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { loading: true, status: 'Loading fonts and templates…', cat: '06', sel: null, q: '', edits: {}, imgs: {}, guides: false, note: 'Edits save in this browser.' };
+  componentDidMount() {
+    try { const s = JSON.parse(localStorage.getItem('hary-studio-v1') || '{}'); if (s.edits) this.setState({ edits: s.edits }); } catch (e) {}
+    this.load().catch(e => this.setState({ status: 'Could not load the studio: ' + e.message }));
+  }
+  async load() {
+    const m = await import('https://cdn.jsdelivr.net/npm/opentype.js@1.3.4/+esm'); const ot = m.default || m;
+    const fu = n => `https://cdn.jsdelivr.net/npm/@fontsource/instrument-sans@5/files/instrument-sans-latin-${n}-normal.woff`;
+    const S = '13_SOURCE_FILES_AND_WORKING_DOCUMENTS/';
+    const txt = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.text(); });
+    const ab = u => fetch(u).then(r => r.arrayBuffer());
+    const DS = await txt('13_SOURCE_FILES_AND_WORKING_DOCUMENTS/06_PRESENTATION_SOURCE_FILES/hary-docx-templates.js'); this.DOC = new Function(DS + ';return HARY_DOC_SPECS;')()();
+    const [f6, f5, f4, fm, ls, soc, dig, pr] = await Promise.all([ab(fu(600)), ab(fu(500)), ab(fu(400)), ab('https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.0.0/files/jetbrains-mono-latin-400-normal.woff'), txt('02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg'), txt(S + '03_SOCIAL_MEDIA_SOURCE_FILES/hary-social-templates.js'), txt(S + '05_DIGITAL_DESIGN_SOURCE_FILES/hary-digital-templates.js'), txt(S + '04_PRINT_DESIGN_SOURCE_FILES/hary-print-templates.js')]);
+    const fonts = { 600: ot.parse(f6), 500: ot.parse(f5), 400: ot.parse(f4), mono: ot.parse(fm) };
+    const vb = ls.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/); const logo = { w: +vb[1], h: +vb[2], d: ls.match(/<path[^>]* d="([^"]+)"/)[1] };
+    const SOC = new Function(soc + ';return HARY_SOCIAL;')(), DIG = new Function(dig + ';return HARY_DIGITAL;')(), PR = new Function(pr + ';return HARY_PRINT;')();
+    const mk = outline => { const s = SOC({ fonts, logo, outline }); return { s, d: DIG(s.K), p: PR(s.K) }; };
+    this.ed = mk(false); this.ou = mk(true);
+    this.icons = Object.keys(this.ed.s.ICONS);
+    const tag = (list, lib) => list.map((t, i) => ({ ...t, lib, i, id: t.file }));
+    const MK = [['01_LOGO_MOCKUPS/Logo_On_Light_Background','Logo_Light','Logo on Ivory'],['01_LOGO_MOCKUPS/Logo_On_Dark_Background','Logo_Dark','Logo on Charcoal'],['01_LOGO_MOCKUPS/Logo_Embossed','Symbol_Blind_Emboss','Symbol blind emboss'],['01_LOGO_MOCKUPS/Logo_Application','App_Icon_Avatar_Tab','App icon, avatar, browser tab'],['02_STATIONERY_MOCKUPS/Business_Cards','Business_Cards','Business cards'],['02_STATIONERY_MOCKUPS/Letterheads','Letterhead','Letterhead'],['02_STATIONERY_MOCKUPS/Envelopes','Envelopes','Envelopes'],['02_STATIONERY_MOCKUPS/Office_Stationery','Office_Stationery','Office stationery'],['03_PACKAGING_MOCKUPS/Stickers','Stickers','Stickers'],['04_DIGITAL_MOCKUPS/Website','Website_Desktop','Website, desktop'],['04_DIGITAL_MOCKUPS/Mobile','Mobile_App','Mobile app'],['04_DIGITAL_MOCKUPS/Email','Newsletter','Newsletter'],['04_DIGITAL_MOCKUPS/Social_Media','Instagram_Grid','Instagram grid'],['05_PHYSICAL_BRANDING/Storefront_Signage','Fascia_Sign','Fascia sign'],['05_PHYSICAL_BRANDING/Office_Signage','Reception_Wall','Reception wall'],['05_PHYSICAL_BRANDING/Uniforms','Staff_ID_and_Badge','Staff ID and badge'],['05_PHYSICAL_BRANDING/Merchandise','Notebook','Notebook']].map(m => ({ dir: '10_BRAND_MOCKUPS_AND_PRESENTATION/' + m[0], file: 'HARY_MOCKUP_' + m[1] + '_v01', id: 'HARY_MOCKUP_' + m[1] + '_v01', lib: 'm', W: 2400, H: 1600, p: {}, use: 'Mockup, presentation only: ' + m[2] }));
+    this.T = [...tag(this.ed.s.templates, 's'), ...tag(this.ed.d.templates, 'd'), ...tag(this.ed.p.templates, 'p'), ...MK, ...this.DOC.specs.map(d => ({ ...d, id: d.file, lib: 'doc', W: 210, H: 297 }))];
+    this.cache = {};
+    this.setState({ loading: false, sel: this.T[0].id });
+  }
+  componentDidUpdate() { if (this.pvEl && this.pvSrc && this.pvEl.src !== this.pvSrc) this.pvEl.src = this.pvSrc; }
+  save(edits) { try { localStorage.setItem('hary-studio-v1', JSON.stringify({ edits })); } catch (e) {} }
+  tpl(id) { return this.T.find(t => t.id === id); }
+  params(t) { return Object.assign(JSON.parse(JSON.stringify(t.p)), this.state.edits[t.id] ? JSON.parse(JSON.stringify(this.state.edits[t.id])) : {}); }
+  buildSvg(t, outline) {
+    if (t.lib === 'doc') return this.docSvg(t);
+    if (t.lib === 'm') return '';
+    const lib = (outline ? this.ou : this.ed)[t.lib];
+    const src = lib.templates[t.i];
+    let svg = lib.build({ ...src, p: this.params(t) });
+    const img = this.state.imgs[t.id];
+    if (img) {
+      svg = svg.replace(/<g id="IMAGE_PLACEHOLDER"><rect x="([\d.-]+)" y="([\d.-]+)" width="([\d.-]+)" height="([\d.-]+)"[^>]*\/>[\s\S]*?<\/g>/g, (m, x, y, w, h) => `<image id="IMAGE" href="${img}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>`);
+      let n = 0;
+      svg = svg.replace(/<g id="SYMBOL_FRAME_IMAGE"><path fill="[^"]*" d="(M([\d.-]+) ([\d.-]+)A([\d.-]+)[^"]*)"\/>[\s\S]*?<\/g>/g, (m, d, mx, my, r) => { const w = 2 * r, h = w * 0.8931, x = mx - 0.191 * w, y = my - h, id = 'sf' + (n++); return `<defs><clipPath id="${id}"><path d="${d}"/></clipPath></defs><image id="SYMBOL_FRAME_IMAGE" href="${img}" x="${x}" y="${y}" width="${w}" height="${h}" clip-path="url(#${id})" preserveAspectRatio="xMidYMid slice"/>`; });
+    }
+    return svg;
+  }
+  previewUrl(t) {
+    if (t.lib === 'm') return t.dir + '/' + t.file + '.png';
+    const key = t.id + '|' + JSON.stringify(this.state.edits[t.id] || {}) + '|' + this.state.guides + '|' + (this.state.imgs[t.id] ? this.state.imgs[t.id].length : 0);
+    if (this.cache.key === key) return this.cache.url;
+    let svg = this.buildSvg(t, true);
+    if (this.state.guides) svg = svg.replace('id="GUIDES_HIDDEN" display="none"', 'id="GUIDES_HIDDEN"');
+    const vbm = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/), isDocT = t.lib === 'doc';
+    const pw = isDocT ? Math.round(+vbm[1] * 3.78) : t.lib === 'p' ? Math.round((t.W + 2 * t.b) * 3.78) : t.W, ph = isDocT ? Math.round(+vbm[2] * 3.78) : t.lib === 'p' ? Math.round((t.H + 2 * t.b) * 3.78) : t.H;
+    svg = svg.replace(/<svg([^>]*?) width="[^"]+" height="[^"]+"/, `<svg$1 width="${pw}" height="${ph}"`);
+    const url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    this.cache = { key, url }; return url;
+  }
+  setPath(t, path, val) {
+    const e = JSON.parse(JSON.stringify(this.state.edits)); const p = e[t.id] || {};
+    const full = this.params(t); let o = full; for (let i = 0; i < path.length - 1; i++) o = o[path[i]]; o[path[path.length - 1]] = val;
+    p[path[0]] = full[path[0]]; e[t.id] = p; this.setState({ edits: e }); this.save(e);
+  }
+  download(blob, name) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); }
+  isPrintT(t) { return t.lib === 'p'; }
+  docSvg(t) {
+    const K = this.ou.s.K, T = K.T, C = K.C, P = v => v * 0.3528, L = 20, CW = 170, blocks = this.params(t).blocks;
+    let y = 42, o = '';
+    const tx = (text, x, top, pt, o2) => { const r = T(Object.assign({ text, size: P(pt), x, fill: '#171A19', wt: 400, track: 0, lh: 1.35 }, o2 || {})); o += r.svg(top); return r.h; };
+    const rect = (x, yy, w, h, f) => { o += '<rect x="' + x + '" y="' + yy + '" width="' + w + '" height="' + h + '" fill="' + f + '"/>'; };
+    const lab = (text, x, top) => tx(text, x, top, 7.5, { wt: 'mono', fill: '#5E625F', caps: true, track: 0.06 });
+    const cellsRow = (cells, ws, top, opt) => { let x = L, h = 0; cells.forEach((c, i) => { const w = CW * ws[i] / 100, right = opt.right && opt.right.indexOf(i) >= 0, xx = right ? x + w - 2 : x + (i ? 2 : 0); const hh = opt.head ? lab(c, xx, top) : tx(c, xx, top, 9.5, { wt: opt.mono && opt.mono.indexOf(i) >= 0 ? 'mono' : (opt.b ? 600 : 400), anchor: right ? 'end' : 'start', maxW: w - 4 }); h = Math.max(h, hh); x += w; }); return h; };
+    const table = (head, rows, ws, opt) => { rect(L, y, CW, 0.5, C.ch); y += 3; if (head) { y += cellsRow(head, ws, y, Object.assign({ head: true }, opt)) + 3; rect(L, y, CW, 0.2, C.st); y += 3; } rows.forEach(r => { y += cellsRow(r, ws, y, opt || {}) + 3; rect(L, y, CW, 0.2, C.st); y += 3; }); y += 1; };
+    blocks.forEach(b => {
+      if (b.t === 'h1') { y += tx(b.v, L, y, 24, { wt: 600, track: -0.02, maxW: CW, lh: 1.05 }) + 3; rect(L, y, 50, 0.6, C.ch); y += 8; }
+      else if (b.t === 'h2') { y += 5; y += tx(b.v, L, y, 13, { wt: 600, maxW: CW }) + 3.5; }
+      else if (b.t === 'label') { y += b.cover ? 20 : 4; y += lab(b.v, L, y) + 2; }
+      else if (b.t === 'p') { y += (b.before || 0) / 57; y += tx(b.v, L, y, b.small ? 8 : (b.lead ? 12 : 10.5), { fill: b.muted ? '#3D413F' : (b.small ? '#5E625F' : '#171A19'), wt: b.b ? 600 : 400, maxW: CW, lh: b.lead ? 1.45 : 1.43 }) + ((b.after == null ? 120 : b.after) / 57) + 1; }
+      else if (b.t === 'sp') y += 2;
+      else if (b.t === 'kv') table(null, b.rows, [30, 70], { mono: [] , kv: true });
+      else if (b.t === 'table') table(b.head, b.rows, b.w, { mono: b.mono, right: b.right });
+      else if (b.t === 'totals') { const x0 = L + CW / 2; b.rows.forEach((r, i) => { const last = i === b.rows.length - 1; if (last) rect(x0, y, CW / 2, 0.5, C.ch); y += 2.5; const h1 = tx(r[0], x0, y, last ? 11 : 9.5, { wt: last ? 600 : 400, fill: last ? '#171A19' : '#3D413F' }); tx(r[1], L + CW, y, last ? 11 : 9.5, { wt: 'mono', anchor: 'end' }); y += h1 + 2.5; if (!last) rect(x0, y, CW / 2, 0.2, C.st); }); y += 3; }
+      else if (b.t === 'field') { y += 4; y += lab(b.v, L, y) + 1; for (let i = 0; i < (b.n || 1); i++) { y += 7; rect(L, y, CW, 0.2, C.st); } y += 2; }
+      else if (b.t === 'check') { b.items.forEach(it => { o += '<rect x="' + L + '" y="' + (y - 0.2) + '" width="3.2" height="3.2" fill="none" stroke="#171A19" stroke-width="0.25"/>'; y += tx(it, L + 6, y, 10.5, { maxW: CW - 6 }) + 3.2; }); }
+      else if (b.t === 'scale') { const w = CW / 11; for (let i = 0; i <= 10; i++) { tx(String(i), L + i * w, y, 8, { wt: 'mono' }); o += '<rect x="' + (L + i * w) + '" y="' + (y + 5) + '" width="3.2" height="3.2" fill="none" stroke="#171A19" stroke-width="0.25"/>'; } y += 12; }
+    });
+    const H = Math.max(297, Math.ceil((y + 34) / 297) * 297);
+    let head = K.LG(L, 14, 10.6, C.ch); const ad = T({ text: '[Street address]\n[City, postcode]\n[hary.com]', size: P(8), x: 190, anchor: 'end', fill: '#3D413F', wt: 400, track: 0, lh: 1.3 }); head += ad.svg(14);
+    let foot = ''; for (let pg = 1; pg * 297 <= H; pg++) { const fy = pg * 297 - 14; foot += '<rect x="20" y="' + fy + '" width="170" height="0.25" fill="#171A19"/>' + T({ text: '[Hary legal entity name] · [Registered number] · [Registered address]', size: P(7), x: 20, fill: '#5E625F', wt: 400, track: 0 }).svg(fy + 2) + T({ text: 'Page ' + pg + ' of ' + (H / 297), size: P(7), x: 190, anchor: 'end', fill: '#5E625F', wt: 400, track: 0 }).svg(fy + 2); if (pg > 1) foot += '<rect x="0" y="' + ((pg - 1) * 297) + '" width="210" height="0.4" fill="#D9D6CE"/>'; }
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="' + H + 'mm" viewBox="0 0 210 ' + H + '"><rect width="210" height="' + H + '" fill="#FFFFFF"/>' + head + o + foot + '</svg>';
+  }
+  async docx(t) {
+    this.setState({ note: 'Building Word file…' });
+    const D = await import('https://cdn.jsdelivr.net/npm/docx@8.5.0/+esm');
+    const S = '13_SOURCE_FILES_AND_WORKING_DOCUMENTS/06_PRESENTATION_SOURCE_FILES/';
+    const [src, logo] = await Promise.all([fetch(S + 'hary-docx-builder.js').then(r => r.text()), fetch(S + 'HARY_Logo_Document_Header_v01.png').then(r => r.arrayBuffer())]);
+    const X = new Function(src + ';return HARY_DOCX;')()(D, new Uint8Array(logo), Math.round(30 * 1344 / 417), 30);
+    const blob = await D.Packer.toBlob(X.build({ title: t.title, body: this.DOC.toBody(X, this.params(t)) }));
+    this.download(blob, t.file.replace('_v01', '') + '_EDIT.docx'); this.setState({ note: 'Word file downloaded.' });
+  }
+  async png(t) {
+    this.setState({ note: 'Exporting PNG…' });
+    let svg = this.buildSvg(t, true).replace(/<g id="GUIDES_HIDDEN"[\s\S]*?<\/g><\/svg>/, '</svg>');
+    let w = t.W, h = t.H;
+    if (t.lib === 'doc') { const vb = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/), k = 300 / 25.4; w = Math.round(+vb[1] * k); h = Math.round(+vb[2] * k); }
+    else if (this.isPrintT(t)) { const tw = t.W + 2 * t.b, th = t.H + 2 * t.b, k = Math.min(4000 / Math.max(tw, th), 300 / 25.4); w = Math.round(tw * k); h = Math.round(th * k); }
+    svg = svg.replace(/<svg([^>]*?) width="[^"]+" height="[^"]+"/, `<svg$1 width="${w}" height="${h}"`);
+    const img = new Image(); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); await img.decode();
+    const c = document.createElement('canvas'); c.width = w; c.height = h; c.getContext('2d').drawImage(img, 0, 0, w, h);
+    c.toBlob(b => { this.download(b, t.file.replace('_v01', '') + '_EDIT.png'); this.setState({ note: 'PNG downloaded.' }); }, 'image/png');
+  }
+  svgDl(t) { this.download(new Blob([this.buildSvg(t, false)], { type: 'image/svg+xml' }), t.file.replace('_v01', '') + '_EDIT.svg'); this.setState({ note: 'SVG downloaded. Install the brand fonts to edit it.' }); }
+  async pdf(t) {
+    this.setState({ note: 'Exporting PDF…' });
+    const { jsPDF } = await import('https://cdn.jsdelivr.net/npm/jspdf@2.5.1/+esm'); const { svg2pdf } = await import('https://cdn.jsdelivr.net/npm/svg2pdf.js@2.2.3/+esm');
+    const big = t.W > 500, SL = big ? 0 : 8, tw = t.W + 2 * t.b, th = t.H + 2 * t.b, PW = tw + 2 * SL, PH = th + 2 * SL;
+    const doc = new jsPDF({ unit: 'mm', format: [PW, PH], orientation: PW > PH ? 'l' : 'p', compress: true });
+    const el = new DOMParser().parseFromString(this.buildSvg(t, true).replace(/<g id="GUIDES_HIDDEN"[\s\S]*?<\/g><\/svg>/, '</svg>'), 'image/svg+xml').documentElement;
+    el.setAttribute('width', tw); el.setAttribute('height', th); el.style.position = 'absolute'; el.style.left = '-99999px'; document.body.appendChild(el);
+    await svg2pdf(el, doc, { x: SL, y: SL, width: tw, height: th }); el.remove();
+    if (!big) { doc.setLineWidth(0.25); doc.setDrawColor(0, 0, 0); const x0 = SL + t.b, y0 = SL + t.b, x1 = x0 + t.W, y1 = y0 + t.H, g = t.b + 1, L = Math.min(5, SL - g - 0.5); for (const x of [x0, x1]) { doc.line(x, y0 - g, x, y0 - g - L); doc.line(x, y1 + g, x, y1 + g + L); } for (const y of [y0, y1]) { doc.line(x0 - g, y, x0 - g - L, y); doc.line(x1 + g, y, x1 + g + L, y); } }
+    this.download(doc.output('blob'), t.file.replace('_v01', '') + '_EDIT_PRINT.pdf'); this.setState({ note: 'PDF downloaded.' });
+  }
+  renderVals() {
+    const C = [['06', 'Social'], ['07', 'Digital'], ['08', 'Print'], ['09', 'Marketing'], ['10', 'Mockups'], ['11', 'Documents'], ['12', 'Legal'], ['14', 'Handover'], ['15', 'Guides']];
+    if (!this.T) return { loading: true, ready: false, status: this.state.status, cats: C.map(c => ({ name: c[1], n: '', bg: 'transparent', fg: '#F3F1EB', go: () => {} })) };
+    const st = this.state, T = this.T;
+    const hum = s => s.replace(/^\d+_/, '').replace(/_/g, ' ').replace(/\b(IG|FB|LI|TT|YT|GEN)\b ?/g, '').replace(/ v01$/, '').trim().replace(/^./, x => x.toUpperCase());
+    const cats = C.map(c => ({ name: c[1], n: T.filter(t => t.dir.startsWith(c[0])).length, bg: st.cat === c[0] ? '#F3F1EB' : 'transparent', fg: st.cat === c[0] ? '#171A19' : '#F3F1EB', go: () => { const f = T.find(t => t.dir.startsWith(c[0])); this.setState({ cat: c[0], sel: f.id, q: '' }); } }));
+    const q = st.q.trim().toLowerCase();
+    const list = T.filter(t => q ? (t.file + ' ' + t.use + ' ' + t.dir).toLowerCase().includes(q) : t.dir.startsWith(st.cat));
+    const gm = {}; list.forEach(t => { const parts = t.dir.split('/'); const g = hum(parts[1] || parts[0]); (gm[g] = gm[g] || []).push(t); });
+    const thumb = t => t.lib === 'doc' ? '05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set/HARY_Icon_Document_v01.svg' : t.lib === 'm' ? t.dir + '/' + t.file + '.png' : t.lib === 'p' ? t.png + '/' + t.file + '_PREVIEW.png' : t.dir + '/' + t.file + '.png';
+    const sizeOf = t => t.lib === 'doc' ? 'A4 · Word' : t.lib === 'm' ? 'Mockup' : t.lib === 'p' ? `${t.W} × ${t.H} mm` : `${t.W} × ${t.H}`;
+    const groups = Object.entries(gm).map(([name, items]) => ({ name, n: items.length, items: items.map(t => ({ name: hum(t.file.replace(/^HARY_/, '')), size: sizeOf(t), edited: st.edits[t.id] ? ' · edited' : '', thumb: thumb(t), bg: t.id === st.sel ? '#ECE9E2' : 'transparent', go: () => this.setState({ sel: t.id }) })) }));
+    const t = this.tpl(st.sel) || T[0];
+    const P = this.params(t);
+    const LB = { head: 'Headline', body: 'Body', label: 'Label', page: 'Page number', num: 'Number', attr: 'Attribution', quote: 'Quote', btn: 'Button', terms: 'Terms', q: 'Question', a: 'Answer', day: 'Day', month: 'Month', caption: 'Caption', kicker: 'Kicker', handle: 'Handle', name: 'Name', role: 'Role', contact: 'Contact', address: 'Address', legal: 'Legal line', ret: 'Return text', sub: 'Subtitle', web: 'Web address', rows: 'Row', steps: 'Step', flap: 'Flap item', coverHead: 'Cover headline', coverLabel: 'Cover label', flapLabel: 'Flap label', rsvp: 'RSVP', event: 'Event', kv: 'Key visual note', formats: 'Formats', nums: 'Figure', noLabel: 'Number label' };
+    const NL = { hs: 'Headline size', ns: 'Number size', qs: 'Quote size', pt: 'Headline size (pt)', fw: 'Frame width (0–1)', imgH: 'Image height', img: 'Image height', rightSafe: 'Right safe zone', m: 'Margin', lh: 'Logo height' };
+    const TL = { dark: 'Dark background', crop: 'Show the Crop', photo: 'Portrait photo', atTop: 'Headline at top', sticker: 'Sticker zone', img: 'Use photo' };
+    const fields = [], toggles = [], nums = [];
+    const walk = (v, path, label) => {
+      if (typeof v === 'string') { if (this.icons.includes(v)) return; fields.push({ label, v, rows: Math.min(6, Math.max(1, Math.ceil(v.length / 34) + (v.split('\n').length - 1))), on: e => this.setPath(t, path, e.target.value) }); }
+      else if (Array.isArray(v)) v.forEach((x, i) => walk(x, path.concat(i), Array.isArray(x) ? label + ' ' + (path.length === 1 ? i + 1 : '') : (path.length === 1 ? label + ' ' + (i + 1) : label + ' · ' + (i === 0 ? 'title' : i === 1 ? 'text' : 'detail'))));
+    };
+    if (t.lib === 'doc') {
+      const BL = { h1: 'Title', h2: 'Heading', label: 'Label', p: 'Paragraph', field: 'Field label' };
+      P.blocks.forEach((b, i) => {
+        const add = (label, path, v) => fields.push({ label, v, rows: Math.min(6, Math.max(1, Math.ceil(v.length / 34) + (v.split('\n').length - 1))), on: e => this.setPath(t, path, e.target.value) });
+        if (typeof b.v === 'string' && b.v) add(BL[b.t] || 'Text', ['blocks', i, 'v'], b.v);
+        if (b.head) b.head.forEach((h, c) => { if (h) add('Table header · ' + (c + 1), ['blocks', i, 'head', c], h); });
+        if (b.rows) b.rows.forEach((r, ri) => r.forEach((c, ci) => add((b.t === 'kv' ? 'Detail ' : b.t === 'totals' ? 'Total ' : 'Row ') + (ri + 1) + ' · ' + (b.t === 'kv' ? (ci ? 'value' : 'label') : 'cell ' + (ci + 1)), ['blocks', i, 'rows', ri, ci], c)));
+        if (b.items) b.items.forEach((it, ii) => add('Checklist item ' + (ii + 1), ['blocks', i, 'items', ii], it));
+      });
+    } else
+    Object.keys(P).forEach(k => { const v = P[k];
+      if (typeof v === 'boolean') toggles.push({ label: TL[k] || k, state: v ? 'On' : 'Off', bg: v ? '#171A19' : '#ECE9E2', fg: v ? '#F3F1EB' : '#3D413F', on: () => this.setPath(t, [k], !v) });
+      else if (typeof v === 'number') nums.push({ label: NL[k] || k, v, on: e => { const n = parseFloat(e.target.value); if (!isNaN(n)) this.setPath(t, [k], n); } });
+      else walk(v, [k], LB[k] || k);
+    });
+    this.pvSrc = this.previewUrl(t);
+    if (this.pvEl && this.pvEl.src !== this.pvSrc) this.pvEl.src = this.pvSrc;
+    const svgProbe = t.lib === 'doc' || t.lib === 'm' ? '' : this.buildSvg({ ...t }, true);
+    const hasImage = /<g id="(IMAGE_PLACEHOLDER|SYMBOL_FRAME_IMAGE)"|<image id="(IMAGE|SYMBOL_FRAME_IMAGE)"/.test(svgProbe);
+    return {
+      loading: false, ready: true, status: st.status, cats, groups, q: st.q,
+      onSearch: e => this.setState({ q: e.target.value }),
+      cur: { name: hum(t.file.replace(/^HARY_/, '')), path: t.dir + '/' + t.file + (t.lib === 'doc' ? '.docx' : t.lib === 'm' ? '.png' : '.svg'), use: t.use + ' · ' + sizeOf(t) },
+      previewList: [{ ref: this.pvRef || (this.pvRef = el => { this.pvEl = el; if (el && this.pvSrc && el.src !== this.pvSrc) el.src = this.pvSrc; }) }], fields, toggles, nums, hasToggles: toggles.length > 0, hasNums: nums.length > 0, hasImage, isPrint: this.isPrintT(t), isDoc: t.lib === 'doc', isMock: t.lib === 'm', isArt: t.lib !== 'doc' && t.lib !== 'm', dlDocx: () => this.docx(t).catch(e => this.setState({ note: 'Export failed: ' + e.message })), mockHref: t.dir + '/' + t.file + '.png', mockName: t.file + '.png',
+      imageLabel: st.imgs[t.id] ? 'Replace photo' : 'Choose a photo',
+      onImage: e => { const f = e.target.files && e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => this.setState({ imgs: { ...st.imgs, [t.id]: r.result } }); r.readAsDataURL(f); },
+      toggleGuides: () => this.setState({ guides: !st.guides }), guidesBg: st.guides ? '#171A19' : '#FFFFFF', guidesFg: st.guides ? '#F3F1EB' : '#171A19',
+      dlPng: () => this.png(t).catch(e => this.setState({ note: 'Export failed: ' + e.message })),
+      dlSvg: () => this.svgDl(t),
+      dlPdf: () => this.pdf(t).catch(e => this.setState({ note: 'Export failed: ' + e.message })),
+      reset: () => { const e = { ...st.edits }; delete e[t.id]; const im = { ...st.imgs }; delete im[t.id]; this.setState({ edits: e, imgs: im, note: 'Template reset.' }); this.save(e); },
+      note: st.note
+    };
+  }
+}
+</script>
+</body>
+</html>

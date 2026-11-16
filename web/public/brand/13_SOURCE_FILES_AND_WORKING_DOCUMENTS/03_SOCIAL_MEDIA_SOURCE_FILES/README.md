@@ -1,0 +1,1 @@
+hary-social-templates.js generates all 70 social templates and holds the shared layout system used by the digital and print generators. hary-social-export.js renders a template to PNG with the fonts embedded. Designers can edit the SVGs in 06 directly; change the generator only to change a layout for every template.

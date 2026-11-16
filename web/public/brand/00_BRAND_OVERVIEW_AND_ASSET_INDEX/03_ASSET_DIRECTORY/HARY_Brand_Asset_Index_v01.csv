@@ -1,0 +1,679 @@
+Asset,Folder,Format,Version,Status,Intended use
+HARY_Approved_Logo_Reference.png,00_BRAND_OVERVIEW_AND_ASSET_INDEX/02_BRAND_IDENTITY_REFERENCE,PNG,v01,In review,Approved logo reference image
+HARY_Asset_Status_Register_v01.xlsx,00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY,XLSX,v01,In review,Section status and open actions (Excel)
+HARY_Brand_Asset_Index_v01.csv,00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY,CSV,v01,In review,Master asset index (CSV)
+HARY_Brand_Asset_Index_v01.xlsx,00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY,XLSX,v01,In review,Master asset index (Excel)
+HARY_File_Naming_Convention_v01.md,00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY,MD,v01,In review,Naming rules
+hary-asset-data.js,00_BRAND_OVERVIEW_AND_ASSET_INDEX/03_ASSET_DIRECTORY,JS,v01,In review,Data behind the brand hub
+README.md,00_BRAND_OVERVIEW_AND_ASSET_INDEX,MD,v01,In review,Library entry notes
+HARY_Logo_Primary_Charcoal_MASTER_FINAL.svg,01_PRIMARY_LOGO/01_MASTER_LOGO,SVG,FINAL,Final,DEFINITIVE MASTER: horizontal lockup
+HARY_Symbol_Charcoal_MASTER_FINAL.svg,01_PRIMARY_LOGO/01_MASTER_LOGO,SVG,FINAL,Final,DEFINITIVE MASTER: Grounded Circle symbol
+HARY_Logo_Primary_Black_FINAL.svg,01_PRIMARY_LOGO/02_VECTOR_FILES/SVG,SVG,FINAL,Final,"Primary logo, Black"
+HARY_Logo_Primary_Charcoal_FINAL.svg,01_PRIMARY_LOGO/02_VECTOR_FILES/SVG,SVG,FINAL,Final,"Primary logo, Charcoal"
+HARY_Logo_Primary_Ivory_FINAL.svg,01_PRIMARY_LOGO/02_VECTOR_FILES/SVG,SVG,FINAL,Final,"Primary logo, Ivory"
+HARY_Logo_Primary_White_FINAL.svg,01_PRIMARY_LOGO/02_VECTOR_FILES/SVG,SVG,FINAL,Final,"Primary logo, White"
+HARY_Logo_Primary_White_BlackBg_2400px_FINAL.png,01_PRIMARY_LOGO/03_PNG_EXPORTS/Black_Background,PNG,FINAL,Final,"Digital, black background, includes clear space"
+HARY_Logo_Primary_Ivory_DarkBg_2400px_FINAL.png,01_PRIMARY_LOGO/03_PNG_EXPORTS/Dark_Background,PNG,FINAL,Final,"Digital, dark background, includes clear space"
+HARY_Logo_Primary_Charcoal_LightBg_2400px_FINAL.png,01_PRIMARY_LOGO/03_PNG_EXPORTS/Light_Background,PNG,FINAL,Final,"Digital, light background, includes clear space"
+HARY_Logo_Primary_Charcoal_TransparentBg_2400px_FINAL.png,01_PRIMARY_LOGO/03_PNG_EXPORTS/Transparent_Background,PNG,FINAL,Final,"Digital, transparent background, includes clear space"
+HARY_Logo_Primary_Charcoal_WhiteBg_2400px_FINAL.png,01_PRIMARY_LOGO/03_PNG_EXPORTS/White_Background,PNG,FINAL,Final,"Digital, white background, includes clear space"
+HARY_Logo_Primary_Charcoal_Transparent_3000px_FINAL.png,01_PRIMARY_LOGO/04_HIGH_RESOLUTION/3000px,PNG,FINAL,Final,Large-format digital
+HARY_Logo_Primary_Charcoal_Transparent_4000px_FINAL.png,01_PRIMARY_LOGO/04_HIGH_RESOLUTION/4000px,PNG,FINAL,Final,Large-format digital
+HARY_Logo_Horizontal_Black_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/01_HORIZONTAL/Black,PNG,v01,In review,"Logo Horizontal, Black, transparent"
+HARY_Logo_Horizontal_Black_v01.svg,02_LOGO_VARIATIONS/01_HORIZONTAL/Black,SVG,v01,In review,"Logo Horizontal, Black"
+HARY_Logo_Horizontal_Charcoal_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal,PNG,v01,In review,"Logo Horizontal, Charcoal, transparent"
+HARY_Logo_Horizontal_Charcoal_v01.svg,02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal,SVG,v01,In review,"Logo Horizontal, Charcoal"
+HARY_Logo_Horizontal_Ivory_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory,PNG,v01,In review,"Logo Horizontal, Ivory, transparent"
+HARY_Logo_Horizontal_Ivory_v01.svg,02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory,SVG,v01,In review,"Logo Horizontal, Ivory"
+HARY_Logo_Horizontal_White_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/01_HORIZONTAL/White,PNG,v01,In review,"Logo Horizontal, White, transparent"
+HARY_Logo_Horizontal_White_v01.svg,02_LOGO_VARIATIONS/01_HORIZONTAL/White,SVG,v01,In review,"Logo Horizontal, White"
+HARY_Logo_Stacked_Black_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/02_STACKED/Black,PNG,v01,In review,"Logo Stacked, Black, transparent"
+HARY_Logo_Stacked_Black_v01.svg,02_LOGO_VARIATIONS/02_STACKED/Black,SVG,v01,In review,"Logo Stacked, Black"
+HARY_Logo_Stacked_Charcoal_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/02_STACKED/Charcoal,PNG,v01,In review,"Logo Stacked, Charcoal, transparent"
+HARY_Logo_Stacked_Charcoal_v01.svg,02_LOGO_VARIATIONS/02_STACKED/Charcoal,SVG,v01,In review,"Logo Stacked, Charcoal"
+HARY_Logo_Stacked_Ivory_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/02_STACKED/Ivory,PNG,v01,In review,"Logo Stacked, Ivory, transparent"
+HARY_Logo_Stacked_Ivory_v01.svg,02_LOGO_VARIATIONS/02_STACKED/Ivory,SVG,v01,In review,"Logo Stacked, Ivory"
+HARY_Logo_Stacked_White_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/02_STACKED/White,PNG,v01,In review,"Logo Stacked, White, transparent"
+HARY_Logo_Stacked_White_v01.svg,02_LOGO_VARIATIONS/02_STACKED/White,SVG,v01,In review,"Logo Stacked, White"
+HARY_AppIcon_Charcoal_1024_v01.svg,02_LOGO_VARIATIONS/03_STANDALONE_ICON/App_Icon,SVG,v01,In review,App icon master; OS applies the corner mask
+HARY_AppIcon_Charcoal_1024px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/App_Icon,PNG,v01,In review,App icon 1024px
+HARY_AppIcon_Charcoal_180px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/App_Icon,PNG,v01,In review,App icon 180px
+HARY_AppIcon_Charcoal_512px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/App_Icon,PNG,v01,In review,App icon 512px
+HARY_AppIcon_Ivory_1024_v01.svg,02_LOGO_VARIATIONS/03_STANDALONE_ICON/App_Icon,SVG,v01,In review,"App icon, light alternative"
+HARY_Symbol_Black_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Black,PNG,v01,In review,"Symbol, Black, transparent"
+HARY_Symbol_Black_v01.svg,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Black,SVG,v01,In review,"Symbol, Black"
+HARY_Symbol_Charcoal_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Charcoal,PNG,v01,In review,"Symbol, Charcoal, transparent"
+HARY_Symbol_Charcoal_v01.svg,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Charcoal,SVG,v01,In review,"Symbol, Charcoal"
+HARY_Symbol_Ivory_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Ivory,PNG,v01,In review,"Symbol, Ivory, transparent"
+HARY_Symbol_Ivory_v01.svg,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Ivory,SVG,v01,In review,"Symbol, Ivory"
+HARY_Symbol_Charcoal_16px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Small_Size,PNG,v01,In review,"Symbol at 16px — same artwork, no optical variant needed"
+HARY_Symbol_Charcoal_24px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Small_Size,PNG,v01,In review,"Symbol at 24px — same artwork, no optical variant needed"
+HARY_Symbol_Charcoal_32px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Small_Size,PNG,v01,In review,"Symbol at 32px — same artwork, no optical variant needed"
+HARY_Symbol_Charcoal_48px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Small_Size,PNG,v01,In review,"Symbol at 48px — same artwork, no optical variant needed"
+HARY_Symbol_Square_Charcoal_v01.svg,02_LOGO_VARIATIONS/03_STANDALONE_ICON/Small_Size,SVG,v01,In review,"Symbol centred on square canvas, for icon slots"
+HARY_Symbol_White_Transparent_1600px_v01.png,02_LOGO_VARIATIONS/03_STANDALONE_ICON/White,PNG,v01,In review,"Symbol, White, transparent"
+HARY_Symbol_White_v01.svg,02_LOGO_VARIATIONS/03_STANDALONE_ICON/White,SVG,v01,In review,"Symbol, White"
+README.md,02_LOGO_VARIATIONS/04_MONOGRAM,MD,FINAL,Final,Why there is no monogram
+README.md,02_LOGO_VARIATIONS/05_MONOCHROME,MD,v01,In review,Monochrome file map
+HARY_Logo_Email_Charcoal_320x80_v01.png,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Email_Logo,PNG,v01,In review,"Email header/signature, display at 160×40"
+android-chrome-192.png,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Favicon,PNG,v01,In review,Android/PWA 192px
+android-chrome-512.png,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Favicon,PNG,v01,In review,Android/PWA 512px
+apple-touch-icon.png,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Favicon,PNG,v01,In review,iOS home screen 180px
+favicon-16.png,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Favicon,PNG,v01,In review,Favicon 16px fallback
+favicon-32.png,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Favicon,PNG,v01,In review,Favicon 32px fallback
+favicon-48.png,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Favicon,PNG,v01,In review,Favicon 48px fallback
+favicon.svg,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Favicon,SVG,v01,In review,Favicon; switches to ivory in dark browser UI
+HARY_SocialProfile_Charcoal_1080px_v01.png,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Social_Profile_Icon,PNG,v01,In review,"Profile picture, all platforms"
+HARY_SocialProfile_Charcoal_v01.svg,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Social_Profile_Icon,SVG,v01,In review,Profile picture; symbol stays inside the circular crop
+HARY_SocialProfile_Ivory_1080px_v01.png,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Social_Profile_Icon,PNG,v01,In review,"Profile picture, light"
+HARY_SocialProfile_Ivory_v01.svg,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Social_Profile_Icon,SVG,v01,In review,"Profile picture, light alternative"
+HARY_Symbol_Watermark_Charcoal_8pct_v01.svg,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Watermark,SVG,v01,In review,"Watermark, 8% opacity"
+HARY_Logo_Website_Charcoal_v01.svg,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Website_Logo,SVG,v01,In review,"Website header logo, display height 24–28 px"
+HARY_Logo_Website_Ivory_v01.svg,02_LOGO_VARIATIONS/06_SPECIAL_APPLICATIONS/Website_Logo,SVG,v01,In review,Website logo on dark sections
+HARY_Brand_Guidelines.dc.html,03_BRAND_GUIDELINES/07_MASTER_BRAND_MANUAL,TEMPLATE,v01,In review,"Complete brand manual, 16 pages, A4 landscape"
+HARY_Primary_Colour_Codes_v01.txt,04_COLOUR_AND_TYPOGRAPHY/01_COLOUR_PALETTE/Primary_Colours,TXT,v01,In review,Primary colour values
+HARY_Secondary_Colour_Codes_v01.txt,04_COLOUR_AND_TYPOGRAPHY/01_COLOUR_PALETTE/Secondary_Colours,TXT,v01,In review,Secondary colour values
+HARY_Colour_Contrast_v01.md,04_COLOUR_AND_TYPOGRAPHY/02_COLOUR_SPECIFICATIONS,MD,v01,In review,Contrast pairings
+HARY_Colour_Tokens_v01.css,04_COLOUR_AND_TYPOGRAPHY/02_COLOUR_SPECIFICATIONS,CSS,v01,In review,Colour and font tokens for web
+HARY_Font_Licences_v01.md,04_COLOUR_AND_TYPOGRAPHY/03_TYPOGRAPHY/Font_Licence_Information,MD,v01,In review,Font licence record
+README.md,05_BRAND_VISUAL_ELEMENTS/01_BRAND_PATTERNS,MD,v01,Pending,Why there is no pattern: tested and rejected
+HARY_Shape_CropBleed_Charcoal_v01.svg,05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES/Background_Elements,SVG,v01,In review,Large-scale symbol crop for backgrounds
+HARY_Shape_CropBleed_Ivory_v01.svg,05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES/Background_Elements,SVG,v01,In review,"Symbol crop, reverse"
+HARY_Shape_GroundLine_Ivory_v01.svg,05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES/Primary_Shapes,SVG,v01,In review,Ground Line for dark grounds
+HARY_Shape_GroundLine_v01.svg,05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES/Primary_Shapes,SVG,v01,In review,"The Ground Line: the symbol's flat, used as a horizontal rule"
+README.md,05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES,MD,v01,In review,Shape rules
+HARY_Shape_SymbolFrame_Mask_v01.svg,05_BRAND_VISUAL_ELEMENTS/02_GRAPHIC_SHAPES/Supporting_Shapes,SVG,v01,In review,Symbol Frame: clipping mask for one photograph
+HARY_Icon_ArrowLeft_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: arrow left
+HARY_Icon_ArrowRight_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: arrow right
+HARY_Icon_ArrowUpRight_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: arrow up right
+HARY_Icon_Calendar_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: calendar
+HARY_Icon_Check_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: check
+HARY_Icon_ChevronDown_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: chevron down
+HARY_Icon_ChevronRight_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: chevron right
+HARY_Icon_Clock_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: clock
+HARY_Icon_Close_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: close
+HARY_Icon_Copy_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: copy
+HARY_Icon_Document_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: document
+HARY_Icon_Download_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: download
+HARY_Icon_Location_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: location
+HARY_Icon_Mail_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: mail
+HARY_Icon_Menu_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: menu
+HARY_Icon_Minus_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: minus
+HARY_Icon_Phone_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: phone
+HARY_Icon_Plus_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: plus
+HARY_Icon_Search_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: search
+HARY_Icon_Sprite_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,All 20 icons as one SVG sprite; colour follows CSS currentColor
+HARY_Icon_User_v01.svg,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY/Primary_Icon_Set,SVG,v01,In review,Icon: user
+README.md,05_BRAND_VISUAL_ELEMENTS/03_ICONOGRAPHY,MD,v01,In review,Icon spec and social icon policy
+README.md,05_BRAND_VISUAL_ELEMENTS/04_ILLUSTRATIONS,MD,FINAL,Final,Why there are no illustrations
+HARY_Photography_Brief_v01.md,05_BRAND_VISUAL_ELEMENTS/05_PHOTOGRAPHY/Photography_References,MD,v01,In review,Photography brief for commissioning
+README.md,05_BRAND_VISUAL_ELEMENTS/05_PHOTOGRAPHY,MD,v01,Pending,Photography folders; awaiting commission
+README.md,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS,MD,v01,In review,Background rules
+HARY_Background_Solid_Charcoal_1080x1080_v01.svg,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,SVG,v01,In review,Solid Charcoal background 1080×1080
+HARY_Background_Solid_Charcoal_1920x1080_v01.png,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,PNG,v01,In review,"Solid Charcoal background 1920×1080, PNG for Office and social tools"
+HARY_Background_Solid_Charcoal_1920x1080_v01.svg,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,SVG,v01,In review,Solid Charcoal background 1920×1080
+HARY_Background_Solid_Ivory_1080x1080_v01.svg,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,SVG,v01,In review,Solid Ivory background 1080×1080
+HARY_Background_Solid_Ivory_1920x1080_v01.png,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,PNG,v01,In review,"Solid Ivory background 1920×1080, PNG for Office and social tools"
+HARY_Background_Solid_Ivory_1920x1080_v01.svg,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,SVG,v01,In review,Solid Ivory background 1920×1080
+HARY_Background_Solid_Slate_1080x1080_v01.svg,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,SVG,v01,In review,Solid Slate background 1080×1080
+HARY_Background_Solid_Slate_1920x1080_v01.png,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,PNG,v01,In review,"Solid Slate background 1920×1080, PNG for Office and social tools"
+HARY_Background_Solid_Slate_1920x1080_v01.svg,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,SVG,v01,In review,Solid Slate background 1920×1080
+HARY_Background_Solid_White_1080x1080_v01.svg,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,SVG,v01,In review,Solid White background 1080×1080
+HARY_Background_Solid_White_1920x1080_v01.png,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,PNG,v01,In review,"Solid White background 1920×1080, PNG for Office and social tools"
+HARY_Background_Solid_White_1920x1080_v01.svg,05_BRAND_VISUAL_ELEMENTS/06_TEXTURES_AND_BACKGROUNDS/Solid_Backgrounds,SVG,v01,In review,Solid White background 1920×1080
+HARY_Visual_Element_Guidelines.dc.html,05_BRAND_VISUAL_ELEMENTS/07_VISUAL_ELEMENT_GUIDELINES,TEMPLATE,v01,In review,"Graphic element usage + visual identity reference, 9 pp"
+README.md,05_BRAND_VISUAL_ELEMENTS/07_VISUAL_ELEMENT_GUIDELINES,MD,v01,In review,Which pages are usage and which are the reference
+README.md,05_BRAND_VISUAL_ELEMENTS,MD,v01,In review,Overview of the visual elements
+HARY_SocialProfile_Charcoal_1080px_v01.png,06_SOCIAL_MEDIA_ASSETS/00_PROFILE_ICONS,PNG,v01,In review,"Profile picture, all platforms"
+HARY_SocialProfile_Charcoal_v01.svg,06_SOCIAL_MEDIA_ASSETS/00_PROFILE_ICONS,SVG,v01,In review,Profile picture; symbol stays inside the circular crop
+HARY_SocialProfile_Ivory_1080px_v01.png,06_SOCIAL_MEDIA_ASSETS/00_PROFILE_ICONS,PNG,v01,In review,"Profile picture, light"
+HARY_SocialProfile_Ivory_v01.svg,06_SOCIAL_MEDIA_ASSETS/00_PROFILE_ICONS,SVG,v01,In review,"Profile picture, light alternative"
+HARY_IG_Portrait_Crop_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Portrait_Post_1080x1350,PNG,v01,In review,"Export: Feed post: dark, with the Crop"
+HARY_IG_Portrait_Crop_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Portrait_Post_1080x1350,SVG,v01,In review,"Editable source: Feed post: dark, with the Crop (1080×1350)"
+HARY_IG_Portrait_Frame_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Portrait_Post_1080x1350,PNG,v01,In review,Export: Feed post: Symbol Frame photo
+HARY_IG_Portrait_Frame_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Portrait_Post_1080x1350,SVG,v01,In review,Editable source: Feed post: Symbol Frame photo (1080×1350)
+HARY_IG_Portrait_Image_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Portrait_Post_1080x1350,PNG,v01,In review,Export: Feed post: photo and headline
+HARY_IG_Portrait_Image_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Portrait_Post_1080x1350,SVG,v01,In review,Editable source: Feed post: photo and headline (1080×1350)
+HARY_IG_Portrait_Statement_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Portrait_Post_1080x1350,PNG,v01,In review,Export: Feed post: statement and body
+HARY_IG_Portrait_Statement_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Portrait_Post_1080x1350,SVG,v01,In review,Editable source: Feed post: statement and body (1080×1350)
+HARY_IG_Square_Crop_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080,PNG,v01,In review,"Export: Feed post: dark, with the Crop"
+HARY_IG_Square_Crop_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080,SVG,v01,In review,"Editable source: Feed post: dark, with the Crop (1080×1080)"
+HARY_IG_Square_Image_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080,PNG,v01,In review,Export: Feed post: photo and headline
+HARY_IG_Square_Image_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080,SVG,v01,In review,Editable source: Feed post: photo and headline (1080×1080)
+HARY_IG_Square_Proof_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080,PNG,v01,In review,Export: Feed post: one result
+HARY_IG_Square_Proof_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080,SVG,v01,In review,Editable source: Feed post: one result (1080×1080)
+HARY_IG_Square_Statement_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080,PNG,v01,In review,Export: Feed post: one statement
+HARY_IG_Square_Statement_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080,SVG,v01,In review,Editable source: Feed post: one statement (1080×1080)
+HARY_IG_Carousel_Educational_01_Cover_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Educational_Carousel,PNG,v01,In review,Export: Slide 1: cover
+HARY_IG_Carousel_Educational_01_Cover_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Educational_Carousel,SVG,v01,In review,Editable source: Slide 1: cover (1080×1350)
+HARY_IG_Carousel_Educational_02_Step_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Educational_Carousel,PNG,v01,In review,Export: Slides 2–4: one point each; duplicate as needed
+HARY_IG_Carousel_Educational_02_Step_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Educational_Carousel,SVG,v01,In review,Editable source: Slides 2–4: one point each; duplicate as needed (1080×1350)
+HARY_IG_Carousel_Educational_03_Close_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Educational_Carousel,PNG,v01,In review,Export: Last slide: call to action
+HARY_IG_Carousel_Educational_03_Close_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Educational_Carousel,SVG,v01,In review,Editable source: Last slide: call to action (1080×1350)
+HARY_IG_Carousel_Informational_01_Cover_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Informational_Carousel,PNG,v01,In review,Export: Slide 1: cover
+HARY_IG_Carousel_Informational_01_Cover_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Informational_Carousel,SVG,v01,In review,Editable source: Slide 1: cover (1080×1350)
+HARY_IG_Carousel_Informational_02_List_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Informational_Carousel,PNG,v01,In review,Export: Middle slides: a short list
+HARY_IG_Carousel_Informational_02_List_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Informational_Carousel,SVG,v01,In review,Editable source: Middle slides: a short list (1080×1350)
+HARY_IG_Carousel_Informational_03_Close_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Informational_Carousel,PNG,v01,In review,Export: Last slide: call to action
+HARY_IG_Carousel_Informational_03_Close_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Informational_Carousel,SVG,v01,In review,Editable source: Last slide: call to action (1080×1350)
+HARY_IG_Carousel_Promotional_01_Cover_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Promotional_Carousel,PNG,v01,In review,Export: Slide 1: cover
+HARY_IG_Carousel_Promotional_01_Cover_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Promotional_Carousel,SVG,v01,In review,Editable source: Slide 1: cover (1080×1350)
+HARY_IG_Carousel_Promotional_02_Benefit_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Promotional_Carousel,PNG,v01,In review,Export: Middle slides: one benefit each
+HARY_IG_Carousel_Promotional_02_Benefit_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Promotional_Carousel,SVG,v01,In review,Editable source: Middle slides: one benefit each (1080×1350)
+HARY_IG_Carousel_Promotional_03_Close_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Promotional_Carousel,PNG,v01,In review,Export: Last slide: offer and link
+HARY_IG_Carousel_Promotional_03_Close_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Promotional_Carousel,SVG,v01,In review,Editable source: Last slide: offer and link (1080×1350)
+HARY_IG_Carousel_Storytelling_01_Cover_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Storytelling_Carousel,PNG,v01,In review,Export: Slide 1: cover
+HARY_IG_Carousel_Storytelling_01_Cover_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Storytelling_Carousel,SVG,v01,In review,Editable source: Slide 1: cover (1080×1350)
+HARY_IG_Carousel_Storytelling_02_Chapter_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Storytelling_Carousel,PNG,v01,In review,Export: Middle slides: one chapter each
+HARY_IG_Carousel_Storytelling_02_Chapter_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Storytelling_Carousel,SVG,v01,In review,Editable source: Middle slides: one chapter each (1080×1350)
+HARY_IG_Carousel_Storytelling_03_Close_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Storytelling_Carousel,PNG,v01,In review,Export: Last slide: result and call to action
+HARY_IG_Carousel_Storytelling_03_Close_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/02_CAROUSELS/Storytelling_Carousel,SVG,v01,In review,Editable source: Last slide: result and call to action (1080×1350)
+HARY_IG_Story_Announcement_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/Announcements,PNG,v01,In review,Export: Story: announcement
+HARY_IG_Story_Announcement_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/Announcements,SVG,v01,In review,Editable source: Story: announcement (1080×1920)
+HARY_IG_Story_General_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/General_Stories,PNG,v01,In review,Export: Story: photo and headline
+HARY_IG_Story_General_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/General_Stories,SVG,v01,In review,Editable source: Story: photo and headline (1080×1920)
+HARY_IG_Story_Promotion_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/Promotions,PNG,v01,In review,Export: Story: promotion with link
+HARY_IG_Story_Promotion_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/Promotions,SVG,v01,In review,Editable source: Story: promotion with link (1080×1920)
+HARY_IG_Story_Question_Poll_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/Questions_and_Polls,PNG,v01,In review,Export: Story: leave the lower half for a poll or question sticker
+HARY_IG_Story_Question_Poll_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/Questions_and_Polls,SVG,v01,In review,Editable source: Story: leave the lower half for a poll or question sticker (1080×1920)
+HARY_IG_Story_Testimonial_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/Testimonials,PNG,v01,In review,Export: Story: client quote
+HARY_IG_Story_Testimonial_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/03_STORIES/Testimonials,SVG,v01,In review,Editable source: Story: client quote (1080×1920)
+HARY_IG_Reel_End_Screen_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/04_REELS/End_Screens,PNG,v01,In review,Export: Last 2–3 seconds of a reel
+HARY_IG_Reel_End_Screen_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/04_REELS/End_Screens,SVG,v01,In review,Editable source: Last 2–3 seconds of a reel (1080×1920)
+HARY_IG_Reel_Cover_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/04_REELS/Reel_Covers,PNG,v01,In review,Export: Reel cover; content kept inside the 3:4 grid crop
+HARY_IG_Reel_Cover_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/04_REELS/Reel_Covers,SVG,v01,In review,Editable source: Reel cover; content kept inside the 3:4 grid crop (1080×1920)
+HARY_IG_Reel_Overlay_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/04_REELS/Video_Overlays,PNG,v01,In review,Export: Transparent overlay: watermark and caption bar
+HARY_IG_Reel_Overlay_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/04_REELS/Video_Overlays,SVG,v01,In review,Editable source: Transparent overlay: watermark and caption bar (1080×1920)
+HARY_IG_Highlight_About_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,PNG,v01,In review,Export: Highlight cover: About
+HARY_IG_Highlight_About_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,SVG,v01,In review,Editable source: Highlight cover: About (1080×1920)
+HARY_IG_Highlight_Contact_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,PNG,v01,In review,Export: Highlight cover: Contact
+HARY_IG_Highlight_Contact_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,SVG,v01,In review,Editable source: Highlight cover: Contact (1080×1920)
+HARY_IG_Highlight_FAQ_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,PNG,v01,In review,Export: Highlight cover: FAQ
+HARY_IG_Highlight_FAQ_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,SVG,v01,In review,Editable source: Highlight cover: FAQ (1080×1920)
+HARY_IG_Highlight_Guides_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,PNG,v01,In review,Export: Highlight cover: Guides
+HARY_IG_Highlight_Guides_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,SVG,v01,In review,Editable source: Highlight cover: Guides (1080×1920)
+HARY_IG_Highlight_Results_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,PNG,v01,In review,Export: Highlight cover: Results
+HARY_IG_Highlight_Results_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,SVG,v01,In review,Editable source: Highlight cover: Results (1080×1920)
+HARY_IG_Highlight_Services_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,PNG,v01,In review,Export: Highlight cover: Services
+HARY_IG_Highlight_Services_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Covers,SVG,v01,In review,Editable source: Highlight cover: Services (1080×1920)
+HARY_IG_Highlight_Icon_About_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,PNG,v01,In review,"Export: Ivory icon, transparent: About"
+HARY_IG_Highlight_Icon_About_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,SVG,v01,In review,"Editable source: Ivory icon, transparent: About (1080×1080)"
+HARY_IG_Highlight_Icon_Contact_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,PNG,v01,In review,"Export: Ivory icon, transparent: Contact"
+HARY_IG_Highlight_Icon_Contact_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,SVG,v01,In review,"Editable source: Ivory icon, transparent: Contact (1080×1080)"
+HARY_IG_Highlight_Icon_FAQ_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,PNG,v01,In review,"Export: Ivory icon, transparent: FAQ"
+HARY_IG_Highlight_Icon_FAQ_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,SVG,v01,In review,"Editable source: Ivory icon, transparent: FAQ (1080×1080)"
+HARY_IG_Highlight_Icon_Guides_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,PNG,v01,In review,"Export: Ivory icon, transparent: Guides"
+HARY_IG_Highlight_Icon_Guides_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,SVG,v01,In review,"Editable source: Ivory icon, transparent: Guides (1080×1080)"
+HARY_IG_Highlight_Icon_Results_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,PNG,v01,In review,"Export: Ivory icon, transparent: Results"
+HARY_IG_Highlight_Icon_Results_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,SVG,v01,In review,"Editable source: Ivory icon, transparent: Results (1080×1080)"
+HARY_IG_Highlight_Icon_Services_v01.png,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,PNG,v01,In review,"Export: Ivory icon, transparent: Services"
+HARY_IG_Highlight_Icon_Services_v01.svg,06_SOCIAL_MEDIA_ASSETS/01_INSTAGRAM/05_HIGHLIGHTS/Highlight_Icon_Set,SVG,v01,In review,"Editable source: Ivory icon, transparent: Services (1080×1080)"
+HARY_FB_Page_Cover_1702x630_v01.png,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Cover_Banners,PNG,v01,In review,Export: Page cover at 2× 851 × 315; profile picture carries the symbol
+HARY_FB_Page_Cover_1702x630_v01.svg,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Cover_Banners,SVG,v01,In review,Editable source: Page cover at 2× 851 × 315; profile picture carries the symbol (1702×630)
+HARY_FB_Feed_Link_1200x630_v01.png,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Feed_Posts,PNG,v01,In review,Export: Link preview image
+HARY_FB_Feed_Link_1200x630_v01.svg,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Feed_Posts,SVG,v01,In review,Editable source: Link preview image (1200×630)
+HARY_FB_Feed_Portrait_Statement_v01.png,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Feed_Posts,PNG,v01,In review,Export: Feed post 4:5
+HARY_FB_Feed_Portrait_Statement_v01.svg,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Feed_Posts,SVG,v01,In review,Editable source: Feed post 4:5 (1080×1350)
+HARY_FB_Promo_Offer_v01.png,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Promotional_Graphics,PNG,v01,In review,Export: Promotion graphic
+HARY_FB_Promo_Offer_v01.svg,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Promotional_Graphics,SVG,v01,In review,Editable source: Promotion graphic (1080×1080)
+HARY_FB_Story_General_v01.png,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Stories,PNG,v01,In review,Export: Story
+HARY_FB_Story_General_v01.svg,06_SOCIAL_MEDIA_ASSETS/02_FACEBOOK/Stories,SVG,v01,In review,Editable source: Story (1080×1920)
+HARY_LI_Company_Banner_1128x191_v01.png,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Company_Banner,PNG,v01,In review,Export: Company page cover; left side stays clear for the page logo
+HARY_LI_Company_Banner_1128x191_v01.svg,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Company_Banner,SVG,v01,In review,Editable source: Company page cover; left side stays clear for the page logo (1128×191)
+HARY_LI_Post_Link_1200x627_v01.png,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Company_Posts,PNG,v01,In review,Export: Link preview image
+HARY_LI_Post_Link_1200x627_v01.svg,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Company_Posts,SVG,v01,In review,Editable source: Link preview image (1200×627)
+HARY_LI_Post_Portrait_Statement_v01.png,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Company_Posts,PNG,v01,In review,Export: Company post 4:5
+HARY_LI_Post_Portrait_Statement_v01.svg,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Company_Posts,SVG,v01,In review,Editable source: Company post 4:5 (1080×1350)
+HARY_LI_Announcement_1200x627_v01.png,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Corporate_Announcements,PNG,v01,In review,Export: Company announcement
+HARY_LI_Announcement_1200x627_v01.svg,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Corporate_Announcements,SVG,v01,In review,Editable source: Company announcement (1200×627)
+HARY_LI_Carousel_01_Cover_v01.png,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Professional_Carousels,PNG,v01,In review,Export: Document carousel: cover (export the set as PDF)
+HARY_LI_Carousel_01_Cover_v01.svg,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Professional_Carousels,SVG,v01,In review,Editable source: Document carousel: cover (export the set as PDF) (1080×1350)
+HARY_LI_Carousel_02_Finding_v01.png,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Professional_Carousels,PNG,v01,In review,Export: Document carousel: one finding per page
+HARY_LI_Carousel_02_Finding_v01.svg,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Professional_Carousels,SVG,v01,In review,Editable source: Document carousel: one finding per page (1080×1350)
+HARY_LI_Carousel_03_Close_v01.png,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Professional_Carousels,PNG,v01,In review,Export: Document carousel: close
+HARY_LI_Carousel_03_Close_v01.svg,06_SOCIAL_MEDIA_ASSETS/03_LINKEDIN/Professional_Carousels,SVG,v01,In review,Editable source: Document carousel: close (1080×1350)
+HARY_TT_End_Screen_v01.png,06_SOCIAL_MEDIA_ASSETS/04_TIKTOK/Branded_End_Screens,PNG,v01,In review,Export: Last 2–3 seconds of a video
+HARY_TT_End_Screen_v01.svg,06_SOCIAL_MEDIA_ASSETS/04_TIKTOK/Branded_End_Screens,SVG,v01,In review,Editable source: Last 2–3 seconds of a video (1080×1920)
+HARY_TT_Video_Cover_v01.png,06_SOCIAL_MEDIA_ASSETS/04_TIKTOK/Video_Covers,PNG,v01,In review,Export: Video cover; right side kept clear of TikTok controls
+HARY_TT_Video_Cover_v01.svg,06_SOCIAL_MEDIA_ASSETS/04_TIKTOK/Video_Covers,SVG,v01,In review,Editable source: Video cover; right side kept clear of TikTok controls (1080×1920)
+HARY_TT_Video_Overlay_v01.png,06_SOCIAL_MEDIA_ASSETS/04_TIKTOK/Video_Overlays,PNG,v01,In review,Export: Transparent overlay
+HARY_TT_Video_Overlay_v01.svg,06_SOCIAL_MEDIA_ASSETS/04_TIKTOK/Video_Overlays,SVG,v01,In review,Editable source: Transparent overlay (1080×1920)
+HARY_YT_Channel_Banner_2560x1440_v01.png,06_SOCIAL_MEDIA_ASSETS/05_YOUTUBE/Channel_Banner,PNG,v01,In review,Export: Channel banner; logo and text inside the 1546 × 423 safe area
+HARY_YT_Channel_Banner_2560x1440_v01.svg,06_SOCIAL_MEDIA_ASSETS/05_YOUTUBE/Channel_Banner,SVG,v01,In review,Editable source: Channel banner; logo and text inside the 1546 × 423 safe area (2560×1440)
+HARY_YT_End_Screen_1920x1080_v01.png,06_SOCIAL_MEDIA_ASSETS/05_YOUTUBE/Video_End_Screens,PNG,v01,In review,Export: End screen; zones sit under YouTube video and subscribe elements
+HARY_YT_End_Screen_1920x1080_v01.svg,06_SOCIAL_MEDIA_ASSETS/05_YOUTUBE/Video_End_Screens,SVG,v01,In review,Editable source: End screen; zones sit under YouTube video and subscribe elements (1920×1080)
+HARY_YT_Thumbnail_Image_v01.png,06_SOCIAL_MEDIA_ASSETS/05_YOUTUBE/Video_Thumbnails,PNG,v01,In review,Export: Thumbnail: photo and headline
+HARY_YT_Thumbnail_Image_v01.svg,06_SOCIAL_MEDIA_ASSETS/05_YOUTUBE/Video_Thumbnails,SVG,v01,In review,Editable source: Thumbnail: photo and headline (1280×720)
+HARY_YT_Thumbnail_Statement_v01.png,06_SOCIAL_MEDIA_ASSETS/05_YOUTUBE/Video_Thumbnails,PNG,v01,In review,Export: Thumbnail: dark statement
+HARY_YT_Thumbnail_Statement_v01.svg,06_SOCIAL_MEDIA_ASSETS/05_YOUTUBE/Video_Thumbnails,SVG,v01,In review,Editable source: Thumbnail: dark statement (1280×720)
+HARY_GEN_Announcement_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Announcements,PNG,v01,In review,Export: Announcement
+HARY_GEN_Announcement_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Announcements,SVG,v01,In review,Editable source: Announcement (1080×1350)
+HARY_GEN_Brand_Introduction_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Brand_Introduction,PNG,v01,In review,Export: Introduce Hary
+HARY_GEN_Brand_Introduction_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Brand_Introduction,SVG,v01,In review,Editable source: Introduce Hary (1080×1350)
+HARY_GEN_Milestone_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Company_Milestones,PNG,v01,In review,Export: Company milestone
+HARY_GEN_Milestone_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Company_Milestones,SVG,v01,In review,Editable source: Company milestone (1080×1350)
+HARY_GEN_Review_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Customer_Reviews,PNG,v01,In review,Export: Public review
+HARY_GEN_Review_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Customer_Reviews,SVG,v01,In review,Editable source: Public review (1080×1350)
+HARY_GEN_Testimonial_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Customer_Testimonials,PNG,v01,In review,Export: Client quote with portrait
+HARY_GEN_Testimonial_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Customer_Testimonials,SVG,v01,In review,Editable source: Client quote with portrait (1080×1350)
+HARY_GEN_Educational_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Educational_Content,PNG,v01,In review,Export: Teach one thing
+HARY_GEN_Educational_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Educational_Content,SVG,v01,In review,Editable source: Teach one thing (1080×1350)
+HARY_GEN_Event_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Events,PNG,v01,In review,Export: Event or webinar
+HARY_GEN_Event_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Events,SVG,v01,In review,Editable source: Event or webinar (1080×1350)
+HARY_GEN_FAQ_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/FAQs,PNG,v01,In review,"Export: One question, one answer"
+HARY_GEN_FAQ_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/FAQs,SVG,v01,In review,"Editable source: One question, one answer (1080×1350)"
+HARY_GEN_Service_Promotion_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Product_and_Service_Promotion,PNG,v01,In review,Export: Promote one service
+HARY_GEN_Service_Promotion_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Product_and_Service_Promotion,SVG,v01,In review,Editable source: Promote one service (1080×1350)
+HARY_GEN_Quote_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Quotes_and_Inspiration,PNG,v01,In review,Export: A principle or short quote
+HARY_GEN_Quote_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Quotes_and_Inspiration,SVG,v01,In review,Editable source: A principle or short quote (1080×1350)
+HARY_GEN_Special_Offer_v01.png,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Special_Offers,PNG,v01,In review,Export: Time-limited offer
+HARY_GEN_Special_Offer_v01.svg,06_SOCIAL_MEDIA_ASSETS/06_GENERAL_SOCIAL_TEMPLATES/Special_Offers,SVG,v01,In review,Editable source: Time-limited offer (1080×1350)
+HARY_Social_Media_Guidelines.dc.html,06_SOCIAL_MEDIA_ASSETS/07_SOCIAL_MEDIA_GUIDELINES,TEMPLATE,v01,In review,"Social brand guide, dimension guide and template instructions, 7 pp"
+README.md,06_SOCIAL_MEDIA_ASSETS/07_SOCIAL_MEDIA_GUIDELINES,MD,v01,In review,Which pages are which guide
+README.md,06_SOCIAL_MEDIA_ASSETS,MD,v01,In review,Social library overview
+android-chrome-192.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon,PNG,v01,In review,Android/PWA 192px
+android-chrome-512.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon,PNG,v01,In review,Android/PWA 512px
+apple-touch-icon.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon,PNG,v01,In review,iOS home screen 180px
+favicon-16.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon,PNG,v01,In review,Favicon 16px fallback
+favicon-32.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon,PNG,v01,In review,Favicon 32px fallback
+favicon-48.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon,PNG,v01,In review,Favicon 48px fallback
+favicon.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Favicon,SVG,v01,In review,Favicon; switches to ivory in dark browser UI
+HARY_Logo_Footer_Charcoal_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Footer_Logo,SVG,v01,In review,"Footer logo, light footers"
+HARY_Logo_Footer_Ivory_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Footer_Logo,SVG,v01,In review,"Footer logo, Charcoal footers"
+HARY_Symbol_Footer_Ivory_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Footer_Logo,SVG,v01,In review,Compact footer symbol
+HARY_Logo_Website_Charcoal_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Header_Logo,SVG,v01,In review,"Website header logo, display height 24–28 px"
+HARY_Logo_Website_Ivory_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Header_Logo,SVG,v01,In review,Website logo on dark sections
+README.md,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS,MD,v01,In review,Website asset rules and favicon code
+Section_Graphics,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS,FOLDER,v01,In review,Ground Line and Symbol Frame copies
+HARY_Web_Background_Crop_Dark_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Backgrounds,PNG,v01,In review,Export: Section background with the Crop; text goes left
+HARY_Web_Background_Crop_Dark_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Backgrounds,SVG,v01,In review,Editable source: Section background with the Crop; text goes left (1920×1080)
+HARY_Web_Background_Crop_Light_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Backgrounds,PNG,v01,In review,Export: Light section background with a quiet Crop
+HARY_Web_Background_Crop_Light_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Backgrounds,SVG,v01,In review,Editable source: Light section background with a quiet Crop (1920×1080)
+HARY_Web_Hero_Dark_1920x800_v01.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Banners,PNG,v01,In review,Export: Hero banner image for site builders that need one; prefer live HTML text
+HARY_Web_Hero_Dark_1920x800_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Banners,SVG,v01,In review,Editable source: Hero banner image for site builders that need one; prefer live HTML text (1920×800)
+HARY_Web_Hero_Light_1920x800_v01.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Banners,PNG,v01,In review,"Export: Hero banner, light"
+HARY_Web_Hero_Light_1920x800_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Banners,SVG,v01,In review,"Editable source: Hero banner, light (1920×800)"
+HARY_Web_Share_Image_1200x630_v01.png,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Banners,PNG,v01,In review,Export: Default Open Graph / social share image
+HARY_Web_Share_Image_1200x630_v01.svg,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Banners,SVG,v01,In review,Editable source: Default Open Graph / social share image (1200×630)
+Website_Icons,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS,FOLDER,v01,In review,Copy of the 20 brand icons and sprite
+README.md,07_DIGITAL_BRAND_ASSETS/01_WEBSITE_ASSETS/Website_Illustrations,MD,FINAL,Final,"Not used, by design"
+HARY_Email_Banner_Announcement_1200x600_v01.png,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Banner_Assets,PNG,v01,In review,"Export: Email banner, displays at 600 × 300"
+HARY_Email_Banner_Announcement_1200x600_v01.svg,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Banner_Assets,SVG,v01,In review,"Editable source: Email banner, displays at 600 × 300 (1200×600)"
+HARY_Email_Banner_Guide_1200x600_v01.png,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Banner_Assets,PNG,v01,In review,"Export: Email banner, light"
+HARY_Email_Banner_Guide_1200x600_v01.svg,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Banner_Assets,SVG,v01,In review,"Editable source: Email banner, light (1200×600)"
+HARY_Email_Footer_v01.html,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Footers,HTML,v01,In review,Email footer block
+HARY_Logo_Email_Ivory_320x80_v01.png,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Footers,PNG,v01,In review,Ivory email logo for footers
+HARY_Email_Header_1200x240_v01.png,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Headers,PNG,v01,In review,"Export: Email header image, displays at 600 × 120"
+HARY_Email_Header_1200x240_v01.svg,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Headers,SVG,v01,In review,"Editable source: Email header image, displays at 600 × 120 (1200×240)"
+HARY_Email_Signature_v01.html,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Signatures,HTML,v01,In review,Email signature
+HARY_Logo_Email_Charcoal_320x80_v01.png,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Email_Signatures,PNG,v01,In review,"Email header/signature, display at 160×40"
+HARY_Newsletter_Template_v01.html,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING/Newsletter_Templates,HTML,v01,In review,"Newsletter template, 600 px, responsive"
+README.md,07_DIGITAL_BRAND_ASSETS/02_EMAIL_BRANDING,MD,v01,In review,Email rules
+README.md,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Google_Slides_Theme,MD,v01,In review,How to use the theme in Google Slides
+HARY_Presentation_Template.dc.html,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS,TEMPLATE,v01,In review,"6-slide presentation template, 1920×1080"
+HARY_Presentation_Theme_v01.pptx,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/PowerPoint_Theme,PPTX,v01,In review,"PowerPoint theme: 5 masters, brand colours and fonts"
+HARY_Slide_Background_Charcoal_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Backgrounds,PNG,v01,In review,Export: Statement slide background
+HARY_Slide_Background_Charcoal_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Backgrounds,SVG,v01,In review,Editable source: Statement slide background (1920×1080)
+HARY_Slide_Background_Crop_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Backgrounds,PNG,v01,In review,Export: Title or section slide background
+HARY_Slide_Background_Crop_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Backgrounds,SVG,v01,In review,Editable source: Title or section slide background (1920×1080)
+HARY_Slide_Background_Ivory_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Backgrounds,PNG,v01,In review,Export: Content slide background
+HARY_Slide_Background_Ivory_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Backgrounds,SVG,v01,In review,Editable source: Content slide background (1920×1080)
+HARY_Slide_Background_White_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Backgrounds,PNG,v01,In review,Export: Content slide background
+HARY_Slide_Background_White_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Backgrounds,SVG,v01,In review,Editable source: Content slide background (1920×1080)
+HARY_Slide_Cover_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Cover,PNG,v01,In review,Export: Cover slide image
+HARY_Slide_Cover_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Cover,SVG,v01,In review,Editable source: Cover slide image (1920×1080)
+HARY_Slide_Chart_Style_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Graphics,PNG,v01,In review,"Export: Chart style: Charcoal bars, one Slate highlight"
+HARY_Slide_Chart_Style_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Graphics,SVG,v01,In review,"Editable source: Chart style: Charcoal bars, one Slate highlight (1920×1080)"
+HARY_Slide_Process_3Step_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Graphics,PNG,v01,In review,Export: Three-step process diagram
+HARY_Slide_Process_3Step_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS/Presentation_Graphics,SVG,v01,In review,Editable source: Three-step process diagram (1920×1080)
+README.md,07_DIGITAL_BRAND_ASSETS/03_PRESENTATION_ASSETS,MD,v01,In review,Presentation rules
+HARY_App_Store_Feature_1024x500_v01.png,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Branding,PNG,v01,In review,Export: Google Play feature graphic
+HARY_App_Store_Feature_1024x500_v01.svg,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Branding,SVG,v01,In review,Editable source: Google Play feature graphic (1024×500)
+HARY_Colour_Tokens_v01.css,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Branding,CSS,v01,In review,Colour and font tokens
+HARY_AppIcon_Charcoal_1024_v01.svg,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Icons,SVG,v01,In review,App icon master; OS applies the corner mask
+HARY_AppIcon_Charcoal_1024px_v01.png,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Icons,PNG,v01,In review,App icon 1024px
+HARY_AppIcon_Charcoal_180px_v01.png,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Icons,PNG,v01,In review,App icon 180px
+HARY_AppIcon_Charcoal_512px_v01.png,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Icons,PNG,v01,In review,App icon 512px
+HARY_AppIcon_Ivory_1024_v01.svg,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/App_Icons,SVG,v01,In review,"App icon, light alternative"
+HARY_Icon_Sprite_v01.svg,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/Interface_Icons,SVG,v01,In review,Interface icon sprite
+README.md,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS,MD,v01,In review,App asset rules
+HARY_App_Splash_1080x2400_v01.png,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/Splash_Screens,PNG,v01,In review,"Export: Splash, Android portrait"
+HARY_App_Splash_1080x2400_v01.svg,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/Splash_Screens,SVG,v01,In review,"Editable source: Splash, Android portrait (1080×2400)"
+HARY_App_Splash_1290x2796_v01.png,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/Splash_Screens,PNG,v01,In review,"Export: Splash, iOS portrait"
+HARY_App_Splash_1290x2796_v01.svg,07_DIGITAL_BRAND_ASSETS/04_APPLICATION_ASSETS/Splash_Screens,SVG,v01,In review,"Editable source: Splash, iOS portrait (1290×2796)"
+HARY_Campaign_Key_Visual_1920x1080_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Campaign_Graphics,PNG,v01,In review,Export: Campaign key visual
+HARY_Campaign_Key_Visual_1920x1080_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Campaign_Graphics,SVG,v01,In review,Editable source: Campaign key visual (1920×1080)
+HARY_Campaign_Landscape_1200x628_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Campaign_Graphics,PNG,v01,In review,Export: Campaign landscape for social and display
+HARY_Campaign_Landscape_1200x628_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Campaign_Graphics,SVG,v01,In review,Editable source: Campaign landscape for social and display (1200×628)
+HARY_Display_HalfPage_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Display_Ads,PNG,v01,In review,Export: IAB half page
+HARY_Display_HalfPage_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Display_Ads,SVG,v01,In review,Editable source: IAB half page (300×600)
+HARY_Display_MediumRectangle_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Display_Ads,PNG,v01,In review,Export: IAB medium rectangle
+HARY_Display_MediumRectangle_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Display_Ads,SVG,v01,In review,Editable source: IAB medium rectangle (300×250)
+HARY_Display_WideSkyscraper_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Display_Ads,PNG,v01,In review,Export: IAB wide skyscraper
+HARY_Display_WideSkyscraper_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Display_Ads,SVG,v01,In review,Editable source: IAB wide skyscraper (160×600)
+HARY_Promo_HalfPage_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Promotional_Ads,PNG,v01,In review,"Export: Promotion, half page"
+HARY_Promo_HalfPage_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Promotional_Ads,SVG,v01,In review,"Editable source: Promotion, half page (300×600)"
+HARY_Promo_MediumRectangle_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Promotional_Ads,PNG,v01,In review,"Export: Promotion, medium rectangle"
+HARY_Promo_MediumRectangle_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Promotional_Ads,SVG,v01,In review,"Editable source: Promotion, medium rectangle (300×250)"
+HARY_Promo_Square_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Promotional_Ads,PNG,v01,In review,Export: Promotion for social and display networks
+HARY_Promo_Square_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Promotional_Ads,SVG,v01,In review,Editable source: Promotion for social and display networks (1080×1080)
+README.md,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING,MD,v01,In review,Advertising rules
+HARY_Banner_Billboard_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Web_Banners,PNG,v01,In review,Export: IAB billboard
+HARY_Banner_Billboard_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Web_Banners,SVG,v01,In review,Editable source: IAB billboard (970×250)
+HARY_Banner_Leaderboard_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Web_Banners,PNG,v01,In review,Export: IAB leaderboard
+HARY_Banner_Leaderboard_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Web_Banners,SVG,v01,In review,Editable source: IAB leaderboard (728×90)
+HARY_Banner_Mobile_v01.png,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Web_Banners,PNG,v01,In review,Export: IAB mobile banner
+HARY_Banner_Mobile_v01.svg,07_DIGITAL_BRAND_ASSETS/05_DIGITAL_ADVERTISING/Web_Banners,SVG,v01,In review,Editable source: IAB mobile banner (320×50)
+HARY_Digital_Brand_Application_Guide.dc.html,07_DIGITAL_BRAND_ASSETS/06_DIGITAL_ASSET_GUIDELINES,TEMPLATE,v01,In review,"Digital brand application guide, 8 pp"
+README.md,07_DIGITAL_BRAND_ASSETS/06_DIGITAL_ASSET_GUIDELINES,MD,v01,In review,Guide location
+README.md,07_DIGITAL_BRAND_ASSETS,MD,v01,In review,Digital assets overview
+HARY_Business_Card_Back_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/01_BUSINESS_CARDS/Back_Design,PNG,v01,In review,Preview for screens only: Business card back
+HARY_Business_Card_Back_v01.svg,08_PRINT_AND_STATIONERY/01_BUSINESS_CARDS/Editable_Source,SVG,v01,In review,"Editable source: Business card back (85 × 55 mm, 3 mm bleed)"
+HARY_Business_Card_Front_v01.svg,08_PRINT_AND_STATIONERY/01_BUSINESS_CARDS/Editable_Source,SVG,v01,In review,"Editable source: Business card front (85 × 55 mm, 3 mm bleed)"
+README.md,08_PRINT_AND_STATIONERY/01_BUSINESS_CARDS/Editable_Source,MD,v01,In review,How to edit the card
+HARY_Business_Card_Front_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/01_BUSINESS_CARDS/Front_Design,PNG,v01,In review,Preview for screens only: Business card front
+HARY_Business_Card_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/01_BUSINESS_CARDS/Print_Ready_PDF,PDF,v01,In review,Print-ready vector PDF (2 pages): Business card front
+HARY_Continuation_Sheet_A4_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/02_LETTERHEADS/Continuation_Sheet,PDF,v01,In review,Print-ready vector PDF: Pre-printed continuation sheet
+HARY_Continuation_Sheet_A4_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/02_LETTERHEADS/Continuation_Sheet,PNG,v01,In review,Preview for screens only: Pre-printed continuation sheet
+HARY_Continuation_Sheet_A4_v01.svg,08_PRINT_AND_STATIONERY/02_LETTERHEADS/Continuation_Sheet,SVG,v01,In review,"Editable source: Pre-printed continuation sheet (210 × 297 mm, 3 mm bleed)"
+README.md,08_PRINT_AND_STATIONERY/02_LETTERHEADS/Editable_Template,MD,v01,In review,Where the typing template lives
+HARY_Letterhead_A4_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/02_LETTERHEADS/Official_Letterhead,PDF,v01,In review,Print-ready vector PDF: Pre-printed letterhead
+HARY_Letterhead_A4_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/02_LETTERHEADS/Official_Letterhead,PNG,v01,In review,"Preview for screens only: Pre-printed letterhead, first page"
+HARY_Letterhead_A4_v01.svg,08_PRINT_AND_STATIONERY/02_LETTERHEADS/Official_Letterhead,SVG,v01,In review,"Editable source: Pre-printed letterhead, first page (210 × 297 mm, 3 mm bleed)"
+HARY_Envelope_C4_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/03_ENVELOPES/C4_Envelope,PDF,v01,In review,Print-ready vector PDF: C4 envelope front
+HARY_Envelope_C4_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/03_ENVELOPES/C4_Envelope,PNG,v01,In review,"Preview for screens only: C4 envelope front, for A4 unfolded"
+HARY_Envelope_C4_v01.svg,08_PRINT_AND_STATIONERY/03_ENVELOPES/C4_Envelope,SVG,v01,In review,"Editable source: C4 envelope front, for A4 unfolded (324 × 229 mm, 0 mm bleed)"
+HARY_Envelope_C5_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/03_ENVELOPES/C5_Envelope,PDF,v01,In review,Print-ready vector PDF: C5 envelope front
+HARY_Envelope_C5_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/03_ENVELOPES/C5_Envelope,PNG,v01,In review,"Preview for screens only: C5 envelope front, for A4 folded once"
+HARY_Envelope_C5_v01.svg,08_PRINT_AND_STATIONERY/03_ENVELOPES/C5_Envelope,SVG,v01,In review,"Editable source: C5 envelope front, for A4 folded once (229 × 162 mm, 0 mm bleed)"
+HARY_Envelope_DL_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/03_ENVELOPES/DL_Envelope,PDF,v01,In review,Print-ready vector PDF: DL envelope front
+HARY_Envelope_DL_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/03_ENVELOPES/DL_Envelope,PNG,v01,In review,"Preview for screens only: DL envelope front, for A4 folded in three"
+HARY_Envelope_DL_v01.svg,08_PRINT_AND_STATIONERY/03_ENVELOPES/DL_Envelope,SVG,v01,In review,"Editable source: DL envelope front, for A4 folded in three (220 × 110 mm, 0 mm bleed)"
+HARY_Document_Cover_A4_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Document_Covers,PDF,v01,In review,Print-ready vector PDF: Report or document cover
+HARY_Document_Cover_A4_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Document_Covers,PNG,v01,In review,"Preview for screens only: Report or document cover, A4"
+HARY_Document_Cover_A4_v01.svg,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Document_Covers,SVG,v01,In review,"Editable source: Report or document cover, A4 (210 × 297 mm, 3 mm bleed)"
+HARY_Presentation_Folder_Outer_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Folders,PDF,v01,In review,Print-ready vector PDF: A4 presentation folder
+HARY_Presentation_Folder_Outer_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Folders,PNG,v01,In review,"Preview for screens only: A4 presentation folder, outer spread (back · spine · front). Pockets follow the printer die-line"
+HARY_Presentation_Folder_Outer_v01.svg,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Folders,SVG,v01,In review,"Editable source: A4 presentation folder, outer spread (back · spine · front). Pockets follow the printer die-line (445 × 310 mm, 3 mm bleed)"
+HARY_Memo_Pad_A6_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Memo_Pads,PDF,v01,In review,Print-ready vector PDF: Memo pad sheet
+HARY_Memo_Pad_A6_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Memo_Pads,PNG,v01,In review,"Preview for screens only: Memo pad sheet, A6"
+HARY_Memo_Pad_A6_v01.svg,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Memo_Pads,SVG,v01,In review,"Editable source: Memo pad sheet, A6 (105 × 148 mm, 3 mm bleed)"
+HARY_Notepad_A5_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Notepads,PDF,v01,In review,Print-ready vector PDF: Notepad sheet
+HARY_Notepad_A5_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Notepads,PNG,v01,In review,"Preview for screens only: Notepad sheet, A5, glued pad"
+HARY_Notepad_A5_v01.svg,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Notepads,SVG,v01,In review,"Editable source: Notepad sheet, A5, glued pad (148 × 210 mm, 3 mm bleed)"
+HARY_Sticky_Note_76_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Sticky_Notes,PDF,v01,In review,Print-ready vector PDF: Sticky note
+HARY_Sticky_Note_76_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Sticky_Notes,PNG,v01,In review,"Preview for screens only: Sticky note, 76 × 76 mm, adhesive strip at top"
+HARY_Sticky_Note_76_v01.svg,08_PRINT_AND_STATIONERY/04_OFFICE_STATIONERY/Sticky_Notes,SVG,v01,In review,"Editable source: Sticky note, 76 × 76 mm, adhesive strip at top (76 × 76 mm, 0 mm bleed)"
+HARY_Access_Card_Back_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Access_Cards,PNG,v01,In review,Preview for screens only: Access card back; keep stripe or chip zones clear if used
+HARY_Access_Card_Back_v01.svg,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Access_Cards,SVG,v01,In review,"Editable source: Access card back; keep stripe or chip zones clear if used (86 × 54 mm, 2 mm bleed)"
+HARY_Access_Card_Front_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Access_Cards,PNG,v01,In review,"Preview for screens only: Access card front, CR80 landscape"
+HARY_Access_Card_Front_v01.svg,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Access_Cards,SVG,v01,In review,"Editable source: Access card front, CR80 landscape (86 × 54 mm, 2 mm bleed)"
+HARY_Access_Card_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Access_Cards,PDF,v01,In review,Print-ready vector PDF (2 pages): Access card front
+HARY_Name_Badge_90x55_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Name_Badges,PDF,v01,In review,Print-ready vector PDF: Reusable name badge insert
+HARY_Name_Badge_90x55_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Name_Badges,PNG,v01,In review,Preview for screens only: Reusable name badge insert
+HARY_Name_Badge_90x55_v01.svg,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Name_Badges,SVG,v01,In review,"Editable source: Reusable name badge insert (90 × 55 mm, 2 mm bleed)"
+HARY_Staff_ID_Back_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Staff_ID_Cards,PNG,v01,In review,Preview for screens only: Staff ID back
+HARY_Staff_ID_Back_v01.svg,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Staff_ID_Cards,SVG,v01,In review,"Editable source: Staff ID back (54 × 86 mm, 2 mm bleed)"
+HARY_Staff_ID_Front_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Staff_ID_Cards,PNG,v01,In review,"Preview for screens only: Staff ID front, CR80 portrait"
+HARY_Staff_ID_Front_v01.svg,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Staff_ID_Cards,SVG,v01,In review,"Editable source: Staff ID front, CR80 portrait (54 × 86 mm, 2 mm bleed)"
+HARY_Staff_ID_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/05_IDENTIFICATION/Staff_ID_Cards,PDF,v01,In review,Print-ready vector PDF (2 pages): Staff ID front
+HARY_Banner_2000x1000_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Banners,PDF,v01,In review,Print-ready vector PDF: PVC/mesh banner 2 × 1 m with eyelets
+HARY_Banner_2000x1000_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Banners,PNG,v01,In review,Preview for screens only: PVC/mesh banner 2 × 1 m with eyelets
+HARY_Banner_2000x1000_v01.svg,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Banners,SVG,v01,In review,"Editable source: PVC/mesh banner 2 × 1 m with eyelets (2000 × 1000 mm, 10 mm bleed)"
+HARY_Brochure_Trifold_Inside_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Brochures,PNG,v01,In review,"Preview for screens only: Tri-fold brochure, inside"
+HARY_Brochure_Trifold_Inside_v01.svg,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Brochures,SVG,v01,In review,"Editable source: Tri-fold brochure, inside (297 × 210 mm, 3 mm bleed)"
+HARY_Brochure_Trifold_Outside_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Brochures,PNG,v01,In review,"Preview for screens only: Tri-fold brochure, A4, outside (flap · back · cover)"
+HARY_Brochure_Trifold_Outside_v01.svg,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Brochures,SVG,v01,In review,"Editable source: Tri-fold brochure, A4, outside (flap · back · cover) (297 × 210 mm, 3 mm bleed)"
+HARY_Brochure_Trifold_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Brochures,PDF,v01,In review,Print-ready vector PDF (2 pages): Tri-fold brochure
+HARY_Backdrop_3000x2250_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Event_Backdrops,PDF,v01,In review,Print-ready vector PDF: Event backdrop 3 × 2.25 m; logo at head height for photos
+HARY_Backdrop_3000x2250_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Event_Backdrops,PNG,v01,In review,Preview for screens only: Event backdrop 3 × 2.25 m; logo at head height for photos
+HARY_Backdrop_3000x2250_v01.svg,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Event_Backdrops,SVG,v01,In review,"Editable source: Event backdrop 3 × 2.25 m; logo at head height for photos (3000 × 2250 mm, 10 mm bleed)"
+HARY_Flyer_A5_Back_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Flyers,PNG,v01,In review,"Preview for screens only: Flyer back, A5"
+HARY_Flyer_A5_Back_v01.svg,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Flyers,SVG,v01,In review,"Editable source: Flyer back, A5 (148 × 210 mm, 3 mm bleed)"
+HARY_Flyer_A5_Front_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Flyers,PNG,v01,In review,"Preview for screens only: Flyer front, A5"
+HARY_Flyer_A5_Front_v01.svg,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Flyers,SVG,v01,In review,"Editable source: Flyer front, A5 (148 × 210 mm, 3 mm bleed)"
+HARY_Flyer_A5_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Flyers,PDF,v01,In review,Print-ready vector PDF (2 pages): Flyer front
+HARY_Poster_A2_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Posters,PDF,v01,In review,Print-ready vector PDF: Poster
+HARY_Poster_A2_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Posters,PNG,v01,In review,"Preview for screens only: Poster, A2 (scales to A3/A1 in proportion)"
+HARY_Poster_A2_v01.svg,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Posters,SVG,v01,In review,"Editable source: Poster, A2 (scales to A3/A1 in proportion) (420 × 594 mm, 3 mm bleed)"
+HARY_Rollup_850x2000_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Roll_Up_Banners,PDF,v01,In review,Print-ready vector PDF: Roll-up banner 850 × 2000 mm; bottom 150 mm sits in the base
+HARY_Rollup_850x2000_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Roll_Up_Banners,PNG,v01,In review,Preview for screens only: Roll-up banner 850 × 2000 mm; bottom 150 mm sits in the base
+HARY_Rollup_850x2000_v01.svg,08_PRINT_AND_STATIONERY/06_PRINT_PROMOTIONAL_ITEMS/Roll_Up_Banners,SVG,v01,In review,"Editable source: Roll-up banner 850 × 2000 mm; bottom 150 mm sits in the base (850 × 2000 mm, 10 mm bleed)"
+README.md,08_PRINT_AND_STATIONERY/07_PACKAGING,MD,FINAL,Final,Packaging scope: stickers only
+HARY_Sticker_Logo_80x30_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/07_PACKAGING/Stickers,PDF,v01,In review,Print-ready vector PDF: Rectangular logo sticker 80 × 30 mm
+HARY_Sticker_Logo_80x30_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/07_PACKAGING/Stickers,PNG,v01,In review,Preview for screens only: Rectangular logo sticker 80 × 30 mm
+HARY_Sticker_Logo_80x30_v01.svg,08_PRINT_AND_STATIONERY/07_PACKAGING/Stickers,SVG,v01,In review,"Editable source: Rectangular logo sticker 80 × 30 mm (80 × 30 mm, 2 mm bleed)"
+HARY_Sticker_Round_50_PRINT_v01.pdf,08_PRINT_AND_STATIONERY/07_PACKAGING/Stickers,PDF,v01,In review,Print-ready vector PDF: Round sticker Ø 50 mm
+HARY_Sticker_Round_50_v01_PREVIEW.png,08_PRINT_AND_STATIONERY/07_PACKAGING/Stickers,PNG,v01,In review,"Preview for screens only: Round sticker Ø 50 mm, die-cut"
+HARY_Sticker_Round_50_v01.svg,08_PRINT_AND_STATIONERY/07_PACKAGING/Stickers,SVG,v01,In review,"Editable source: Round sticker Ø 50 mm, die-cut (50 × 50 mm, 2 mm bleed)"
+HARY_Print_Production_Guide.dc.html,08_PRINT_AND_STATIONERY/08_PRINT_PRODUCTION,TEMPLATE,v01,In review,"Bleed and trim, colour production, quality checklist, 5 pp"
+README.md,08_PRINT_AND_STATIONERY/08_PRINT_PRODUCTION/Print_Ready_Files,MD,v01,In review,How to store files sent to press
+README.md,08_PRINT_AND_STATIONERY/08_PRINT_PRODUCTION,MD,v01,In review,Which pages are which guide
+README.md,08_PRINT_AND_STATIONERY,MD,v01,In review,Print library overview
+HARY_Company_Profile_01_Cover_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Company_Profile_Cover,PNG,v01,In review,Preview for screens only: Company profile cover
+HARY_Company_Profile_Layout_Grid_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Company_Profile_Layout,PDF,v01,In review,Print-ready vector PDF: Page grid and type spec for new profile pages
+HARY_Company_Profile_Layout_Grid_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Company_Profile_Layout,PNG,v01,In review,Preview for screens only: Page grid and type spec for new profile pages
+HARY_Company_Profile_Layout_Grid_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Company_Profile_Layout,SVG,v01,In review,"Editable source: Page grid and type spec for new profile pages (210 × 297 mm, 3 mm bleed)"
+HARY_Company_Profile_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Company_Profile_PDF,PDF,v01,In review,Print-ready vector PDF (7 pages): Company profile cover
+HARY_Company_Profile_01_Cover_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,SVG,v01,In review,"Editable source: Company profile cover (210 × 297 mm, 3 mm bleed)"
+HARY_Company_Profile_02_Who_We_Are_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,PNG,v01,In review,Preview for screens only: Company profile page 2
+HARY_Company_Profile_02_Who_We_Are_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,SVG,v01,In review,"Editable source: Company profile page 2 (210 × 297 mm, 3 mm bleed)"
+HARY_Company_Profile_03_How_We_Work_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,PNG,v01,In review,Preview for screens only: Company profile page 3
+HARY_Company_Profile_03_How_We_Work_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,SVG,v01,In review,"Editable source: Company profile page 3 (210 × 297 mm, 3 mm bleed)"
+HARY_Company_Profile_04_What_We_Help_With_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,PNG,v01,In review,Preview for screens only: Company profile page 4
+HARY_Company_Profile_04_What_We_Help_With_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,SVG,v01,In review,"Editable source: Company profile page 4 (210 × 297 mm, 3 mm bleed)"
+HARY_Company_Profile_05_Why_Hary_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,PNG,v01,In review,Preview for screens only: Company profile page 5
+HARY_Company_Profile_05_Why_Hary_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,SVG,v01,In review,"Editable source: Company profile page 5 (210 × 297 mm, 3 mm bleed)"
+HARY_Company_Profile_06_Results_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,PNG,v01,In review,Preview for screens only: Company profile page 6
+HARY_Company_Profile_06_Results_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,SVG,v01,In review,"Editable source: Company profile page 6 (210 × 297 mm, 3 mm bleed)"
+HARY_Company_Profile_07_Contact_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,PNG,v01,In review,Preview for screens only: Company profile back page
+HARY_Company_Profile_07_Contact_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE/Editable_Company_Profile,SVG,v01,In review,"Editable source: Company profile back page (210 × 297 mm, 3 mm bleed)"
+README.md,09_MARKETING_AND_PROMOTIONAL_MATERIALS/01_COMPANY_PROFILE,MD,v01,In review,Company profile files and print spec
+README.md,09_MARKETING_AND_PROMOTIONAL_MATERIALS/02_PRODUCT_AND_SERVICE_PROMOTION,MD,v01,In review,Service promotion scope
+HARY_Service_Brochure_Inside_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/02_PRODUCT_AND_SERVICE_PROMOTION/Service_Brochure,PNG,v01,In review,"Preview for screens only: Service brochure, inside"
+HARY_Service_Brochure_Inside_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/02_PRODUCT_AND_SERVICE_PROMOTION/Service_Brochure,SVG,v01,In review,"Editable source: Service brochure, inside (297 × 210 mm, 3 mm bleed)"
+HARY_Service_Brochure_Outside_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/02_PRODUCT_AND_SERVICE_PROMOTION/Service_Brochure,PNG,v01,In review,"Preview for screens only: Service brochure, tri-fold A4, outside"
+HARY_Service_Brochure_Outside_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/02_PRODUCT_AND_SERVICE_PROMOTION/Service_Brochure,SVG,v01,In review,"Editable source: Service brochure, tri-fold A4, outside (297 × 210 mm, 3 mm bleed)"
+HARY_Service_Brochure_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/02_PRODUCT_AND_SERVICE_PROMOTION/Service_Brochure,PDF,v01,In review,Print-ready vector PDF (2 pages): Service brochure
+HARY_Service_Presentation_v01.pptx,09_MARKETING_AND_PROMOTIONAL_MATERIALS/02_PRODUCT_AND_SERVICE_PROMOTION/Service_Presentation,PPTX,v01,In review,"Service presentation, 6 slides, brand theme"
+HARY_Campaign_Concept_Board_A3_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS/Campaign_Concepts,PDF,v01,In review,Print-ready vector PDF: Campaign concept board template with a worked example
+HARY_Campaign_Concept_Board_A3_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS/Campaign_Concepts,PNG,v01,In review,Preview for screens only: Campaign concept board template with a worked example
+HARY_Campaign_Concept_Board_A3_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS/Campaign_Concepts,SVG,v01,In review,"Editable source: Campaign concept board template with a worked example (420 × 297 mm, 3 mm bleed)"
+HARY_Print_Ad_A4_Full_Page_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS/Print_Advertising,PDF,v01,In review,Print-ready vector PDF: Full-page magazine ad
+HARY_Print_Ad_A4_Full_Page_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS/Print_Advertising,PNG,v01,In review,"Preview for screens only: Full-page magazine ad, A4"
+HARY_Print_Ad_A4_Full_Page_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS/Print_Advertising,SVG,v01,In review,"Editable source: Full-page magazine ad, A4 (210 × 297 mm, 3 mm bleed)"
+HARY_Print_Ad_Half_Page_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS/Print_Advertising,PDF,v01,In review,Print-ready vector PDF: Half-page horizontal ad
+HARY_Print_Ad_Half_Page_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS/Print_Advertising,PNG,v01,In review,"Preview for screens only: Half-page horizontal ad, A5 landscape"
+HARY_Print_Ad_Half_Page_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS/Print_Advertising,SVG,v01,In review,"Editable source: Half-page horizontal ad, A5 landscape (210 × 148.5 mm, 3 mm bleed)"
+README.md,09_MARKETING_AND_PROMOTIONAL_MATERIALS/03_ADVERTISING_CAMPAIGNS,MD,v01,In review,Campaign file rules
+HARY_Client_Information_Sheet_A4_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Customer_Information_Materials,PDF,v01,In review,Print-ready vector PDF: Client information sheet
+HARY_Client_Information_Sheet_A4_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Customer_Information_Materials,PNG,v01,In review,"Preview for screens only: Client information sheet, A4"
+HARY_Client_Information_Sheet_A4_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Customer_Information_Materials,SVG,v01,In review,"Editable source: Client information sheet, A4 (210 × 297 mm, 3 mm bleed)"
+HARY_Promo_Card_Back_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Promotional_Cards,PNG,v01,In review,Preview for screens only: Promotional card back
+HARY_Promo_Card_Back_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Promotional_Cards,SVG,v01,In review,"Editable source: Promotional card back (148 × 105 mm, 3 mm bleed)"
+HARY_Promo_Card_Front_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Promotional_Cards,PNG,v01,In review,"Preview for screens only: Promotional card front, A6"
+HARY_Promo_Card_Front_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Promotional_Cards,SVG,v01,In review,"Editable source: Promotional card front, A6 (148 × 105 mm, 3 mm bleed)"
+HARY_Promo_Card_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Promotional_Cards,PDF,v01,In review,Print-ready vector PDF (2 pages): Promotional card front
+HARY_Thank_You_Card_Back_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Thank_You_Cards,PNG,v01,In review,"Preview for screens only: Thank-you card back, for a handwritten note"
+HARY_Thank_You_Card_Back_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Thank_You_Cards,SVG,v01,In review,"Editable source: Thank-you card back, for a handwritten note (148 × 105 mm, 3 mm bleed)"
+HARY_Thank_You_Card_Front_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Thank_You_Cards,PNG,v01,In review,"Preview for screens only: Thank-you card front, A6"
+HARY_Thank_You_Card_Front_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Thank_You_Cards,SVG,v01,In review,"Editable source: Thank-you card front, A6 (148 × 105 mm, 3 mm bleed)"
+HARY_Thank_You_Card_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Thank_You_Cards,PDF,v01,In review,Print-ready vector PDF (2 pages): Thank-you card front
+HARY_Welcome_Card_Back_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Welcome_Cards,PNG,v01,In review,Preview for screens only: Welcome card back
+HARY_Welcome_Card_Back_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Welcome_Cards,SVG,v01,In review,"Editable source: Welcome card back (148 × 105 mm, 3 mm bleed)"
+HARY_Welcome_Card_Front_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Welcome_Cards,PNG,v01,In review,"Preview for screens only: Welcome card front, A6"
+HARY_Welcome_Card_Front_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Welcome_Cards,SVG,v01,In review,"Editable source: Welcome card front, A6 (148 × 105 mm, 3 mm bleed)"
+HARY_Welcome_Card_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/04_CUSTOMER_COMMUNICATION/Welcome_Cards,PDF,v01,In review,Print-ready vector PDF (2 pages): Welcome card front
+HARY_Event_Rollup_850x2000_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Banners,PDF,v01,In review,Print-ready vector PDF: Event roll-up banner
+HARY_Event_Rollup_850x2000_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Banners,PNG,v01,In review,Preview for screens only: Event roll-up banner
+HARY_Event_Rollup_850x2000_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Banners,SVG,v01,In review,"Editable source: Event roll-up banner (850 × 2000 mm, 10 mm bleed)"
+HARY_Event_Invitation_Back_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Invitations,PNG,v01,In review,Preview for screens only: Event invitation back
+HARY_Event_Invitation_Back_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Invitations,SVG,v01,In review,"Editable source: Event invitation back (148 × 105 mm, 3 mm bleed)"
+HARY_Event_Invitation_Front_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Invitations,PNG,v01,In review,"Preview for screens only: Event invitation front, A6"
+HARY_Event_Invitation_Front_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Invitations,SVG,v01,In review,"Editable source: Event invitation front, A6 (148 × 105 mm, 3 mm bleed)"
+HARY_Event_Invitation_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Invitations,PDF,v01,In review,Print-ready vector PDF (2 pages): Event invitation front
+HARY_Event_Agenda_A5_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Stationery,PDF,v01,In review,Print-ready vector PDF: Event agenda
+HARY_Event_Agenda_A5_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Stationery,PNG,v01,In review,"Preview for screens only: Event agenda, A5"
+HARY_Event_Agenda_A5_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Stationery,SVG,v01,In review,"Editable source: Event agenda, A5 (148 × 210 mm, 3 mm bleed)"
+HARY_Event_Badge_A6_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Stationery,PDF,v01,In review,Print-ready vector PDF: Lanyard badge
+HARY_Event_Badge_A6_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Stationery,PNG,v01,In review,"Preview for screens only: Lanyard badge, A6 portrait"
+HARY_Event_Badge_A6_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Event_Stationery,SVG,v01,In review,"Editable source: Lanyard badge, A6 portrait (105 × 148 mm, 3 mm bleed)"
+HARY_Exhibition_Counter_1000x900_PRINT_v01.pdf,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Exhibition_Graphics,PDF,v01,In review,Print-ready vector PDF: Exhibition counter front panel
+HARY_Exhibition_Counter_1000x900_v01_PREVIEW.png,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Exhibition_Graphics,PNG,v01,In review,Preview for screens only: Exhibition counter front panel
+HARY_Exhibition_Counter_1000x900_v01.svg,09_MARKETING_AND_PROMOTIONAL_MATERIALS/05_EVENTS_AND_EXHIBITIONS/Exhibition_Graphics,SVG,v01,In review,"Editable source: Exhibition counter front panel (1000 × 900 mm, 10 mm bleed)"
+HARY_Partnership_Presentation_v01.pptx,09_MARKETING_AND_PROMOTIONAL_MATERIALS/06_MARKETING_PRESENTATIONS/Partnership_Presentation,PPTX,v01,In review,"Partnership presentation, 6 slides, brand theme"
+README.md,09_MARKETING_AND_PROMOTIONAL_MATERIALS/06_MARKETING_PRESENTATIONS/Proposal_Design_Template,MD,v01,In review,Points to the proposal template in 11
+README.md,09_MARKETING_AND_PROMOTIONAL_MATERIALS/06_MARKETING_PRESENTATIONS,MD,v01,In review,Presentation files
+HARY_Sales_Presentation_v01.pptx,09_MARKETING_AND_PROMOTIONAL_MATERIALS/06_MARKETING_PRESENTATIONS/Sales_Presentation,PPTX,v01,In review,"Sales presentation, 8 slides, brand theme"
+README.md,09_MARKETING_AND_PROMOTIONAL_MATERIALS,MD,v01,In review,Marketing library overview
+HARY_MOCKUP_App_Icon_Avatar_Tab_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/01_LOGO_MOCKUPS/Logo_Application,PNG,v01,In review,"MOCKUP, presentation only: App icon, circular avatar and browser tab"
+HARY_MOCKUP_Symbol_Blind_Emboss_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/01_LOGO_MOCKUPS/Logo_Embossed,PNG,v01,In review,"MOCKUP, presentation only: Symbol blind-embossed on uncoated card"
+HARY_MOCKUP_Logo_Dark_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/01_LOGO_MOCKUPS/Logo_On_Dark_Background,PNG,v01,In review,"MOCKUP, presentation only: Logo on Charcoal"
+HARY_MOCKUP_Logo_Light_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/01_LOGO_MOCKUPS/Logo_On_Light_Background,PNG,v01,In review,"MOCKUP, presentation only: Logo on Ivory"
+HARY_MOCKUP_Business_Cards_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/02_STATIONERY_MOCKUPS/Business_Cards,PNG,v01,In review,"MOCKUP, presentation only: Business cards, front and back"
+HARY_MOCKUP_Envelopes_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/02_STATIONERY_MOCKUPS/Envelopes,PNG,v01,In review,"MOCKUP, presentation only: DL and C5 envelopes with business card"
+HARY_MOCKUP_Letterhead_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/02_STATIONERY_MOCKUPS/Letterheads,PNG,v01,In review,"MOCKUP, presentation only: Letterhead and continuation sheet"
+HARY_MOCKUP_Office_Stationery_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/02_STATIONERY_MOCKUPS/Office_Stationery,PNG,v01,In review,"MOCKUP, presentation only: Document cover, notepad, memo pad, sticky note"
+README.md,10_BRAND_MOCKUPS_AND_PRESENTATION/03_PACKAGING_MOCKUPS,MD,FINAL,Final,Packaging mockups not applicable
+HARY_MOCKUP_Stickers_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/03_PACKAGING_MOCKUPS/Stickers,PNG,v01,In review,"MOCKUP, presentation only: Round and logo stickers on a document cover"
+HARY_MOCKUP_Newsletter_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/04_DIGITAL_MOCKUPS/Email,PNG,v01,In review,"MOCKUP, presentation only: Newsletter in an email client"
+HARY_MOCKUP_Mobile_App_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/04_DIGITAL_MOCKUPS/Mobile,PNG,v01,In review,"MOCKUP, presentation only: Splash screen, post on mobile, app icon"
+HARY_MOCKUP_Instagram_Grid_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/04_DIGITAL_MOCKUPS/Social_Media,PNG,v01,In review,"MOCKUP, presentation only: Instagram profile grid, nine posts"
+HARY_MOCKUP_Website_Desktop_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/04_DIGITAL_MOCKUPS/Website,PNG,v01,In review,"MOCKUP, presentation only: Website in a desktop browser"
+HARY_MOCKUP_Notebook_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/05_PHYSICAL_BRANDING/Merchandise,PNG,v01,In review,"MOCKUP, presentation only: Branded notebook with elastic band"
+HARY_MOCKUP_Reception_Wall_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/05_PHYSICAL_BRANDING/Office_Signage,PNG,v01,In review,"MOCKUP, presentation only: Reception wall panel"
+HARY_MOCKUP_Fascia_Sign_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/05_PHYSICAL_BRANDING/Storefront_Signage,PNG,v01,In review,"MOCKUP, presentation only: Fascia sign above an office entrance"
+HARY_MOCKUP_Staff_ID_and_Badge_v01.png,10_BRAND_MOCKUPS_AND_PRESENTATION/05_PHYSICAL_BRANDING/Uniforms,PNG,v01,In review,"MOCKUP, presentation only: Staff ID on lanyard and name badge"
+HARY_Brand_Presentation.dc.html,10_BRAND_MOCKUPS_AND_PRESENTATION/06_BRAND_PRESENTATION,TEMPLATE,v01,In review,"Overview, portfolio, showcase and mockup collection, 13 pp"
+README.md,10_BRAND_MOCKUPS_AND_PRESENTATION/06_BRAND_PRESENTATION,MD,v01,In review,Which pages are which document
+hary-mockup-generator.js,10_BRAND_MOCKUPS_AND_PRESENTATION/07_MOCKUP_SOURCE_FILES,JS,v01,In review,Mockup scene generator
+README.md,10_BRAND_MOCKUPS_AND_PRESENTATION/07_MOCKUP_SOURCE_FILES,MD,v01,In review,How mockups are made
+README.md,10_BRAND_MOCKUPS_AND_PRESENTATION,MD,v01,In review,Mockup policy and contents
+HARY_Invoice_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/01_FINANCIAL_DOCUMENTS/Invoice_Template,DOCX,v01,In review,Editable Word template: Invoice
+HARY_Payment_Confirmation_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/01_FINANCIAL_DOCUMENTS/Payment_Confirmation_Template,DOCX,v01,In review,Editable Word template: Payment confirmation
+HARY_Purchase_Order_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/01_FINANCIAL_DOCUMENTS/Purchase_Order_Template,DOCX,v01,In review,Editable Word template: Purchase order
+HARY_Quotation_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/01_FINANCIAL_DOCUMENTS/Quotation_Template,DOCX,v01,In review,Editable Word template: Quotation
+HARY_Receipt_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/01_FINANCIAL_DOCUMENTS/Receipt_Template,DOCX,v01,In review,Editable Word template: Receipt
+HARY_Announcement_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/02_OFFICIAL_CORRESPONDENCE/Announcement_Template,DOCX,v01,In review,Editable Word template: Announcement
+HARY_Memo_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/02_OFFICIAL_CORRESPONDENCE/Memo_Template,DOCX,v01,In review,Editable Word template: Internal memo
+HARY_Notice_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/02_OFFICIAL_CORRESPONDENCE/Notice_Template,DOCX,v01,In review,Editable Word template: Formal notice
+HARY_Official_Letter_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/02_OFFICIAL_CORRESPONDENCE/Official_Letter_Template,DOCX,v01,In review,Editable Word template: Official letter
+HARY_Business_Proposal_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/03_BUSINESS_PROPOSALS/Business_Proposal_Template,DOCX,v01,In review,Editable Word template: Business proposal
+HARY_Partnership_Proposal_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/03_BUSINESS_PROPOSALS/Partnership_Proposal_Template,DOCX,v01,In review,Editable Word template: Partnership proposal
+HARY_Project_Proposal_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/03_BUSINESS_PROPOSALS/Project_Proposal_Template,DOCX,v01,In review,Editable Word template: Project proposal
+HARY_Service_Proposal_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/03_BUSINESS_PROPOSALS/Service_Proposal_Template,DOCX,v01,In review,Editable Word template: Service proposal
+HARY_Agenda_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/04_INTERNAL_BUSINESS_DOCUMENTS/Agenda_Template,DOCX,v01,In review,Editable Word template: Meeting agenda
+HARY_Company_Form_General_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/04_INTERNAL_BUSINESS_DOCUMENTS/Company_Forms,DOCX,v01,In review,"Editable Word template: General company form (expense, leave, request)"
+HARY_Meeting_Minutes_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/04_INTERNAL_BUSINESS_DOCUMENTS/Meeting_Minutes_Template,DOCX,v01,In review,Editable Word template: Meeting minutes
+HARY_Report_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/04_INTERNAL_BUSINESS_DOCUMENTS/Report_Template,DOCX,v01,In review,Editable Word template: Report
+HARY_Customer_Feedback_Form_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/05_CUSTOMER_DOCUMENTS/Customer_Feedback_Form,DOCX,v01,In review,Editable Word template: Client feedback form
+HARY_Customer_Onboarding_Checklist_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/05_CUSTOMER_DOCUMENTS/Customer_Onboarding,DOCX,v01,In review,Editable Word template: Client onboarding checklist
+HARY_Service_Information_Sheet_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/05_CUSTOMER_DOCUMENTS/Service_Information,DOCX,v01,In review,Editable Word template: Service information sheet
+HARY_Welcome_Document_v01.docx,11_BUSINESS_DOCUMENT_TEMPLATES/05_CUSTOMER_DOCUMENTS/Welcome_Document,DOCX,v01,In review,Editable Word template: Welcome document
+HARY_Official_Document_Formatting_Guide.dc.html,11_BUSINESS_DOCUMENT_TEMPLATES/06_DOCUMENT_DESIGN_GUIDELINES,TEMPLATE,v01,In review,"Official document formatting guide, 5 pp"
+README.md,11_BUSINESS_DOCUMENT_TEMPLATES/06_DOCUMENT_DESIGN_GUIDELINES,MD,v01,In review,Guide location
+HARY_Business_Documents.dc.html,11_BUSINESS_DOCUMENT_TEMPLATES,TEMPLATE,v01,In review,"Invoice (→ quotation/receipt/PO), proposal cover, report page"
+README.md,11_BUSINESS_DOCUMENT_TEMPLATES,MD,v01,In review,Document template overview
+HARY_Brand_Identity_Ownership_Schedule_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/01_LOGO_AND_BRAND_OWNERSHIP/Brand_Identity_Ownership,DOCX,v01,In review,Template: ownership schedule
+HARY_Intellectual_Property_Assignment_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/01_LOGO_AND_BRAND_OWNERSHIP/Intellectual_Property_Assignment,DOCX,v01,In review,"Template: IP assignment, awaiting legal review"
+HARY_Logo_Ownership_Declaration_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/01_LOGO_AND_BRAND_OWNERSHIP/Logo_Ownership_Declaration,DOCX,v01,In review,Template: logo ownership declaration
+HARY_Brand_Identity_Design_Agreement_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/02_DESIGN_AGREEMENTS/Brand_Identity_Design_Agreement,DOCX,v01,In review,Template: design agreement
+HARY_Design_Handover_Agreement_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/02_DESIGN_AGREEMENTS/Design_Handover_Agreement,DOCX,v01,In review,Template: handover sign-off
+HARY_Designer_Service_Agreement_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/02_DESIGN_AGREEMENTS/Designer_Service_Agreement,DOCX,v01,In review,Template: ongoing designer services
+HARY_Font_Usage_Record_v01.xlsx,12_LICENCES_AND_LEGAL_DOCUMENTATION/03_FONT_LICENCES/Font_Usage_Records,XLSX,v01,In review,Real font usage record
+HARY_Font_Usage_v01.md,12_LICENCES_AND_LEGAL_DOCUMENTATION/03_FONT_LICENCES/Font_Usage_Records,MD,v01,In review,Font licence pointer
+README.md,12_LICENCES_AND_LEGAL_DOCUMENTATION/03_FONT_LICENCES/Font_Usage_Records,MD,v01,In review,Folder notes
+Instrument_Sans_OFL.txt,12_LICENCES_AND_LEGAL_DOCUMENTATION/03_FONT_LICENCES/Primary_Font_Licence,TXT,v01,In review,Real licence text: SIL OFL 1.1
+JetBrains_Mono_OFL.txt,12_LICENCES_AND_LEGAL_DOCUMENTATION/03_FONT_LICENCES/Secondary_Font_Licence,TXT,v01,In review,Real licence text: SIL OFL 1.1
+README.md,12_LICENCES_AND_LEGAL_DOCUMENTATION/04_IMAGE_AND_GRAPHIC_LICENCES/Graphic_Asset_Licences,MD,v01,In review,Folder notes
+HARY_Licence_Register_v01.xlsx,12_LICENCES_AND_LEGAL_DOCUMENTATION/04_IMAGE_AND_GRAPHIC_LICENCES,XLSX,v01,In review,Licence register template (no third-party assets in use)
+README.md,12_LICENCES_AND_LEGAL_DOCUMENTATION/04_IMAGE_AND_GRAPHIC_LICENCES/Illustration_Licences,MD,v01,In review,Folder notes
+README.md,12_LICENCES_AND_LEGAL_DOCUMENTATION/04_IMAGE_AND_GRAPHIC_LICENCES/Stock_Image_Licences,MD,v01,In review,Folder notes
+README.md,12_LICENCES_AND_LEGAL_DOCUMENTATION/04_IMAGE_AND_GRAPHIC_LICENCES/Third_Party_Asset_Permissions,MD,v01,In review,Folder notes
+HARY_Trademark_Application_Checklist_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/05_TRADEMARK_DOCUMENTATION/Trademark_Application,DOCX,v01,In review,Checklist; not filed
+README.md,12_LICENCES_AND_LEGAL_DOCUMENTATION/05_TRADEMARK_DOCUMENTATION/Trademark_Registration,MD,v01,In review,Folder notes
+HARY_Trademark_Search_Brief_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/05_TRADEMARK_DOCUMENTATION/Trademark_Search,DOCX,v01,In review,Search brief; no search done yet
+HARY_Brand_Asset_Usage_Policy_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/06_USAGE_PERMISSIONS/Brand_Asset_Usage_Policy,DOCX,v01,In review,Draft policy
+HARY_Commercial_Usage_Rights_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/06_USAGE_PERMISSIONS/Commercial_Usage_Rights,DOCX,v01,In review,Template: usage rights statement
+HARY_Third_Party_Permission_Form_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/06_USAGE_PERMISSIONS/Third_Party_Usage_Permissions,DOCX,v01,In review,Template: third-party permission
+HARY_Legal_Documentation_Index_v01.docx,12_LICENCES_AND_LEGAL_DOCUMENTATION/07_LEGAL_REFERENCE,DOCX,v01,In review,Index of legal documents and status
+README.md,12_LICENCES_AND_LEGAL_DOCUMENTATION,MD,v01,In review,Folder notes
+HARY_Logo_Geometry_v01.json,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/01_LOGO_SOURCE_FILES,JSON,v01,In review,Construction values for rebuilding the logo
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/02_BRAND_GUIDELINE_SOURCE_FILES,MD,v01,In review,Folder notes
+hary-social-export.js,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/03_SOCIAL_MEDIA_SOURCE_FILES,JS,v01,In review,PNG export helper
+hary-social-templates.js,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/03_SOCIAL_MEDIA_SOURCE_FILES,JS,v01,In review,Generator for all social templates
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/03_SOCIAL_MEDIA_SOURCE_FILES,MD,v01,In review,Folder notes
+hary-print-templates.js,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/04_PRINT_DESIGN_SOURCE_FILES,JS,v01,In review,Generator for print and marketing templates
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/04_PRINT_DESIGN_SOURCE_FILES,MD,v01,In review,Folder notes
+hary-digital-templates.js,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/05_DIGITAL_DESIGN_SOURCE_FILES,JS,v01,In review,Generator for the digital templates
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/05_DIGITAL_DESIGN_SOURCE_FILES,MD,v01,In review,Folder notes
+HARY_Logo_Document_Header_v01.png,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/06_PRESENTATION_SOURCE_FILES,PNG,v01,In review,Logo cropped for Word headers
+hary-docx-builder.js,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/06_PRESENTATION_SOURCE_FILES,JS,v01,In review,Word template builder
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/06_PRESENTATION_SOURCE_FILES,MD,v01,In review,Folder notes
+hary-mockup-generator.js,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/07_MOCKUP_SOURCE_FILES,JS,v01,In review,Mockup generator (master copy)
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/07_MOCKUP_SOURCE_FILES,MD,v01,In review,Folder notes
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/08_SHARED_RESOURCES/Design_References,MD,v01,In review,Folder notes
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/08_SHARED_RESOURCES/Font_References,MD,v01,In review,Folder notes
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/08_SHARED_RESOURCES/Linked_Images,MD,v01,In review,Folder notes
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/08_SHARED_RESOURCES,MD,v01,In review,Folder notes
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS/08_SHARED_RESOURCES/Supporting_Assets,MD,v01,In review,Folder notes
+README.md,13_SOURCE_FILES_AND_WORKING_DOCUMENTS,MD,v01,In review,Folder notes
+README.md,14_EXPORTS_AND_FINAL_DELIVERABLES/01_LOGO_EXPORTS/EPS,MD,FINAL,Final,Folder notes
+HARY_Logo_Primary_Charcoal_FINAL.pdf,14_EXPORTS_AND_FINAL_DELIVERABLES/01_LOGO_EXPORTS/PDF,PDF,FINAL,Final,Approved vector PDF with clear space
+HARY_Logo_Stacked_Charcoal_FINAL.pdf,14_EXPORTS_AND_FINAL_DELIVERABLES/01_LOGO_EXPORTS/PDF,PDF,FINAL,Final,Approved vector PDF with clear space
+HARY_Symbol_Charcoal_FINAL.pdf,14_EXPORTS_AND_FINAL_DELIVERABLES/01_LOGO_EXPORTS/PDF,PDF,FINAL,Final,Approved vector PDF with clear space
+HARY_Logo_Primary_Charcoal_Transparent_2400px_FINAL.png,14_EXPORTS_AND_FINAL_DELIVERABLES/01_LOGO_EXPORTS/PNG,PNG,FINAL,Final,Approved handover export
+HARY_Symbol_Charcoal_Transparent_1600px_FINAL.png,14_EXPORTS_AND_FINAL_DELIVERABLES/01_LOGO_EXPORTS/PNG,PNG,FINAL,Final,Approved handover export
+HARY_Logo_Primary_Charcoal_FINAL.svg,14_EXPORTS_AND_FINAL_DELIVERABLES/01_LOGO_EXPORTS/SVG,SVG,FINAL,Final,"Primary logo, Charcoal"
+HARY_Logo_Stacked_Charcoal_FINAL.svg,14_EXPORTS_AND_FINAL_DELIVERABLES/01_LOGO_EXPORTS/SVG,SVG,FINAL,Final,Approved handover export
+HARY_Symbol_Charcoal_FINAL.svg,14_EXPORTS_AND_FINAL_DELIVERABLES/01_LOGO_EXPORTS/SVG,SVG,FINAL,Final,Approved handover export
+README.md,14_EXPORTS_AND_FINAL_DELIVERABLES/02_DOCUMENT_EXPORTS,MD,FINAL,Final,Folder notes
+README.md,14_EXPORTS_AND_FINAL_DELIVERABLES/03_SOCIAL_MEDIA_EXPORTS,MD,FINAL,Final,Folder notes
+README.md,14_EXPORTS_AND_FINAL_DELIVERABLES/04_PRINT_EXPORTS,MD,FINAL,Final,Folder notes
+README.md,14_EXPORTS_AND_FINAL_DELIVERABLES/05_DIGITAL_EXPORTS,MD,FINAL,Final,Folder notes
+README.md,14_EXPORTS_AND_FINAL_DELIVERABLES/06_FINAL_HANDOVER/Approved_Asset_Collection,MD,FINAL,Final,Folder notes
+HARY_Final_Asset_Index_v01.xlsx,14_EXPORTS_AND_FINAL_DELIVERABLES/06_FINAL_HANDOVER,XLSX,FINAL,Final,Index of approved files only
+HARY_Project_Handover_Document_v01.docx,14_EXPORTS_AND_FINAL_DELIVERABLES/06_FINAL_HANDOVER,DOCX,FINAL,Final,Project handover document
+README.md,14_EXPORTS_AND_FINAL_DELIVERABLES,MD,FINAL,Final,Folder notes
+HARY_How_To_Use_Logo_Files_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/01_LOGO_USAGE,DOCX,v01,In review,Logo file guide
+HARY_Logo_Background_Selection_Guide_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/01_LOGO_USAGE,DOCX,v01,In review,Background guide
+HARY_Document_Template_Guide_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/02_TEMPLATE_USAGE,DOCX,v01,In review,Document guide
+HARY_Presentation_Template_Guide_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/02_TEMPLATE_USAGE,DOCX,v01,In review,Presentation guide
+HARY_Social_Media_Template_Guide_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/02_TEMPLATE_USAGE,DOCX,v01,In review,Social template guide
+HARY_Editable_File_Guide_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/03_FILE_FORMAT_GUIDE,DOCX,v01,In review,Editable files
+HARY_Print_vs_Digital_Exports_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/03_FILE_FORMAT_GUIDE,DOCX,v01,In review,Print vs digital
+HARY_SVG_vs_PNG_vs_PDF_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/03_FILE_FORMAT_GUIDE,DOCX,v01,In review,Format decision table
+HARY_Digital_Export_Instructions_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/04_PRODUCTION_GUIDES,DOCX,v01,In review,Digital export steps
+HARY_Image_Resolution_Guide_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/04_PRODUCTION_GUIDES,DOCX,v01,In review,Resolution table
+HARY_Print_Export_Instructions_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/04_PRODUCTION_GUIDES,DOCX,v01,In review,Print export steps
+HARY_Asset_Update_Procedure_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/05_BRAND_MAINTENANCE,DOCX,v01,In review,Update procedure
+HARY_Brand_Approval_Procedure_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/05_BRAND_MAINTENANCE,DOCX,v01,In review,Approval procedure
+HARY_Brand_Maintenance_Checklist_v01.docx,15_BRAND_ASSET_USAGE_GUIDES/05_BRAND_MAINTENANCE,DOCX,v01,In review,Maintenance checklist
+README.md,15_BRAND_ASSET_USAGE_GUIDES,MD,v01,In review,Folder notes
+README.md,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS,MD,v01,In review,Folder notes
+hary-app-icon_SUPERSEDED.svg,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS/Round3_Keystone,SVG,SUPERSEDED,Archived,"Round 3 Keystone file, superseded"
+hary-convergence_SUPERSEDED.svg,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS/Round3_Keystone,SVG,SUPERSEDED,Archived,"Round 3 Keystone file, superseded"
+hary-convergence-small_SUPERSEDED.svg,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS/Round3_Keystone,SVG,SUPERSEDED,Archived,"Round 3 Keystone file, superseded"
+hary-horizontal_SUPERSEDED.svg,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS/Round3_Keystone,SVG,SUPERSEDED,Archived,"Round 3 Keystone file, superseded"
+hary-stacked_SUPERSEDED.svg,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS/Round3_Keystone,SVG,SUPERSEDED,Archived,"Round 3 Keystone file, superseded"
+hary-symbol_SUPERSEDED.svg,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS/Round3_Keystone,SVG,SUPERSEDED,Archived,"Round 3 Keystone file, superseded"
+hary-symbol-reverse_SUPERSEDED.svg,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS/Round3_Keystone,SVG,SUPERSEDED,Archived,"Round 3 Keystone file, superseded"
+hary-symbol-small_SUPERSEDED.svg,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS/Round3_Keystone,SVG,SUPERSEDED,Archived,"Round 3 Keystone file, superseded"
+Round4_A1_Grounded_concept-sketch.svg,16_ARCHIVE_AND_VERSION_HISTORY/01_PREVIOUS_LOGO_CONCEPTS,SVG,v01,Archived,Round 4 concept sketch of the approved mark
+Round4_B2_SquareCircle.svg,16_ARCHIVE_AND_VERSION_HISTORY/02_REJECTED_LOGO_DESIGNS,SVG,v01,Archived,"Round 4 finalist, not chosen"
+Round4_C1_ClearLine.svg,16_ARCHIVE_AND_VERSION_HISTORY/02_REJECTED_LOGO_DESIGNS,SVG,v01,Archived,"Round 4 finalist, not chosen"
+HARY_Asset_Usage_Guide_v01_SUPERSEDED.md,16_ARCHIVE_AND_VERSION_HISTORY/03_OLD_BRAND_GUIDELINES,MD,v01,Archived,How to use the files
+README.md,16_ARCHIVE_AND_VERSION_HISTORY/04_SUPERSEDED_COLOUR_PALETTES,MD,SUPERSEDED,In review,Folder notes
+README.md,16_ARCHIVE_AND_VERSION_HISTORY/05_OLD_TYPOGRAPHY_SYSTEMS,MD,v01,In review,Folder notes
+HARY_Social_Templates_SUPERSEDED.dc.html,16_ARCHIVE_AND_VERSION_HISTORY/06_PREVIOUS_SOCIAL_MEDIA_TEMPLATES,TEMPLATE,SUPERSEDED,Archived,"First social template sheet, replaced by the 70-template library"
+HARY_Stationery_SUPERSEDED.dc.html,16_ARCHIVE_AND_VERSION_HISTORY/07_SUPERSEDED_PRINT_MATERIALS,TEMPLATE,SUPERSEDED,Archived,"First stationery sheet, replaced by the print library"
+README.md,16_ARCHIVE_AND_VERSION_HISTORY/08_OLD_DIGITAL_ASSETS,MD,v01,In review,Folder notes
+README.md,16_ARCHIVE_AND_VERSION_HISTORY/09_PREVIOUS_EXPORTS,MD,v01,In review,Folder notes
+HARY_Asset_Revision_Log_v01.xlsx,16_ARCHIVE_AND_VERSION_HISTORY/10_VERSION_DOCUMENTATION,XLSX,v01,In review,Asset revision log
+HARY_Brand_Version_History_v01_SUPERSEDED.md,16_ARCHIVE_AND_VERSION_HISTORY/10_VERSION_DOCUMENTATION,MD,v01,Archived,Version log
+HARY_Brand_Version_History_v01.xlsx,16_ARCHIVE_AND_VERSION_HISTORY/10_VERSION_DOCUMENTATION,XLSX,v01,In review,Identity version history
+HARY_Superseded_Asset_Register_v01.xlsx,16_ARCHIVE_AND_VERSION_HISTORY/10_VERSION_DOCUMENTATION,XLSX,v01,In review,Register of superseded assets
+README.md,16_ARCHIVE_AND_VERSION_HISTORY,MD,v01,In review,Folder notes
+HARY_Brand_Hub.dc.html,(library root),TEMPLATE,v01,In review,Brand hub app: start here
+HARY_Brand_Studio.dc.html,(library root),TEMPLATE,v01,In review,Brand Studio: edit and export the 152 templates
+HARY_Work_Plan_12-16.md,(library root),MD,v01,In review,Work plan for folders 12–16 (completed)

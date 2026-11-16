@@ -1,0 +1,14 @@
+HARY — PRIMARY COLOURS
+
+CHARCOAL  (logo, type, primary dark ground)
+HEX  #171A19
+RGB  23 26 25
+CMYK screen conversion 12 0 4 90  — proof on press before approving; a rich black build may be needed for large solid areas
+
+IVORY  (primary light ground)
+HEX  #F3F1EB
+RGB  243 241 235
+CMYK screen conversion 0 1 3 5  — on uncoated stock, consider printing no ink (paper white) and choosing a warm-white paper
+
+WHITE  (documents, UI)
+HEX  #FFFFFF

@@ -1,0 +1,1 @@
+hary-mockup-generator.js holds the scene helpers (surface, shadow, MOCKUP label) used to compose every mockup from the production previews in 08, 07 and 06. To update a mockup, update the production file first, then re-run the composition.

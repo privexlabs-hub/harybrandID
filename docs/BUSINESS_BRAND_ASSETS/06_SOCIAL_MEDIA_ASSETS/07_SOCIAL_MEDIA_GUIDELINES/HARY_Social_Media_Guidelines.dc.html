@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hary social media guidelines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="./doc-page.js"></script>
+<style>
+doc-page:not(:defined){visibility:hidden}
+body{margin:0;font-family:'Instrument Sans',system-ui,sans-serif;color:#171A19;-webkit-font-smoothing:antialiased}
+a{color:#171A19;text-decoration:underline;text-underline-offset:2px}
+a:hover{color:#5F6E6A}
+*{box-sizing:border-box}
+</style>
+</helmet>
+
+<doc-page size="a4" orientation="landscape">
+
+<section class="page" data-screen-label="01 Cover" style="background:#171A19;color:#F3F1EB;display:flex;flex-direction:column;justify-content:space-between;padding:16mm 18mm;position:relative;overflow:hidden">
+  <svg viewBox="0 0 100 89.31" style="position:absolute;right:-34mm;top:-26mm;width:190mm;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#5F6E6A"></path></svg>
+  <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:9pt;letter-spacing:.06em;text-transform:uppercase;color:#B9BCB8;position:relative"><span>06 Social media assets</span><span>Version 1.0 · November 2026</span></div>
+  <div style="display:flex;flex-direction:column;gap:7mm;position:relative">
+    <span style="font-size:40pt;font-weight:600;letter-spacing:-.04em;line-height:.95">Social media<br>guidelines</span>
+    <div style="height:3pt;width:62mm;background:#F3F1EB"></div>
+    <div style="display:flex;flex-direction:column;gap:1.5mm;font-size:11.5pt;color:#E4E1DA"><span>A · Social media brand guide (pages 02–04)</span><span>B · Platform dimension guide (page 05)</span><span>C · Template instructions (pages 06–07)</span></div>
+  </div>
+  <img src="../../02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="Hary" style="height:9mm;width:auto;align-self:flex-start;position:relative">
+</section>
+
+<section class="page" data-screen-label="02 Brand guide: principles" style="background:#F3F1EB;display:grid;grid-template-columns:1fr 1.35fr;gap:14mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;justify-content:space-between">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">A · Social media brand guide</span>
+    <div style="display:flex;flex-direction:column;gap:5mm">
+      <span style="font-size:28pt;font-weight:500;letter-spacing:-.03em;line-height:1.05">One useful idea per post, said plainly.</span>
+      <span style="font-size:10.5pt;line-height:1.55;color:#3D413F">Hary's social channels should do what Hary does for clients: cut through noise. Every post gives one clear point a business owner can use, and nothing decorative competes with it.</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3mm">
+      <img src="../01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080/HARY_IG_Square_Statement_v01.png" alt="" style="width:100%;height:auto;display:block">
+      <img src="../01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080/HARY_IG_Square_Crop_v01.png" alt="" style="width:100%;height:auto;display:block">
+      <img src="../01_INSTAGRAM/01_FEED_POSTS/Square_Post_1080x1080/HARY_IG_Square_Proof_v01.png" alt="" style="width:100%;height:auto;display:block">
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+    <sc-for list="{{ principles }}" as="p" hint-placeholder-count="6">
+      <div style="display:grid;grid-template-columns:44mm 1fr;gap:5mm;padding:3.6mm 0;border-bottom:.5pt solid #D9D6CE;font-size:10.5pt;line-height:1.45"><span style="font-weight:600">{{ p.t }}</span><span style="color:#2B2F2D">{{ p.d }}</span></div>
+    </sc-for>
+  </div>
+</section>
+
+<section class="page" data-screen-label="03 Brand guide: layout system" style="background:#FFFFFF;display:grid;grid-template-columns:1fr 1.2fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:grid;place-items:center;background:#F3F1EB">
+    <svg viewBox="-60 -40 1200 1430" style="width:92mm;height:auto">
+      <rect width="1080" height="1350" fill="#FFFFFF" stroke="#D9D6CE" stroke-width="2"></rect>
+      <rect x="96" y="96" width="888" height="1158" fill="none" stroke="#5F6E6A" stroke-width="3" stroke-dasharray="14 10"></rect>
+      <rect x="96" y="96" width="300" height="24" fill="#B9BCB8"></rect>
+      <rect x="96" y="760" width="760" height="86" fill="#171A19"></rect><rect x="96" y="866" width="640" height="86" fill="#171A19"></rect>
+      <rect x="96" y="986" width="460" height="6" fill="#171A19"></rect>
+      <rect x="96" y="1040" width="680" height="30" fill="#B9BCB8"></rect>
+      <rect x="96" y="1196" width="230" height="58" fill="#171A19"></rect>
+      <text x="1000" y="80" font-family="JetBrains Mono" font-size="30" fill="#5F6E6A" text-anchor="end">96 px margin</text>
+      <text x="420" y="118" font-family="JetBrains Mono" font-size="30" fill="#3D413F">A label</text>
+      <text x="880" y="820" font-family="JetBrains Mono" font-size="30" fill="#3D413F">B headline</text>
+      <text x="580" y="998" font-family="JetBrains Mono" font-size="30" fill="#3D413F">C ground line</text>
+      <text x="800" y="1064" font-family="JetBrains Mono" font-size="30" fill="#3D413F">D body</text>
+      <text x="350" y="1236" font-family="JetBrains Mono" font-size="30" fill="#3D413F">E logo</text>
+    </svg>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">A · Layout system (1080 px base)</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">The same five parts in the same places, on every format.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.4">
+      <div style="display:grid;grid-template-columns:10mm 30mm 1fr 34mm;gap:3mm;padding:2.2mm 0;border-bottom:.5pt solid #D9D6CE;font-family:'JetBrains Mono',monospace;font-size:7pt;text-transform:uppercase;color:#5E625F"><span></span><span>Part</span><span>Spec</span><span>Size at 1080</span></div>
+      <sc-for list="{{ parts }}" as="p" hint-placeholder-count="5"><div style="display:grid;grid-template-columns:10mm 30mm 1fr 34mm;gap:3mm;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE"><span style="font-family:'JetBrains Mono',monospace;font-weight:500">{{ p.k }}</span><span style="font-weight:600">{{ p.n }}</span><span style="color:#3D413F">{{ p.d }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt">{{ p.s }}</span></div></sc-for>
+    </div>
+    <span style="font-size:9pt;line-height:1.5;color:#5E625F">Other widths scale from 1080 (for example 1200 px link images use ×1.11). Headline weight 600, tracking −4%; body 400; labels in JetBrains Mono, caps, +6%.</span>
+  </div>
+</section>
+
+<section class="page" data-screen-label="04 Brand guide: content rules" style="background:#F3F1EB;display:grid;grid-template-columns:1fr 1fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;gap:5mm">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">A · Writing and imagery</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Lead with the useful thing.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE;font-family:'JetBrains Mono',monospace;font-size:7pt;text-transform:uppercase;color:#5E625F"><span>We post</span><span>We don't post</span></div>
+      <sc-for list="{{ say }}" as="s" hint-placeholder-count="5"><div style="display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:3mm 0;border-bottom:.5pt solid #D9D6CE;font-size:10pt;line-height:1.4"><span>{{ s.y }}</span><span style="color:#5E625F">{{ s.n }}</span></div></sc-for>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Rules that keep the feed consistent</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+      <sc-for list="{{ rules }}" as="r" hint-placeholder-count="8"><div style="display:grid;grid-template-columns:8mm 1fr;gap:3mm;padding:2.8mm 0;border-bottom:.5pt solid #D9D6CE;font-size:10pt;line-height:1.45"><span style="font-family:'JetBrains Mono',monospace;font-size:8pt;color:#5E625F">{{ r.n }}</span><span>{{ r.t }}</span></div></sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="05 Platform dimension guide" style="background:#FFFFFF;display:flex;flex-direction:column;gap:4mm;padding:13mm 16mm">
+  <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:16pt;font-weight:500;letter-spacing:-.02em">B · Platform dimension guide</span><span style="font-family:'JetBrains Mono',monospace;font-size:7.5pt;color:#5E625F">Checked November 2026 · platforms change sizes, so re-check each platform's help pages before a campaign</span></div>
+  <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:8.2pt;line-height:1.3">
+    <div style="display:grid;grid-template-columns:24mm 44mm 28mm 14mm 1fr 52mm;gap:3mm;padding:1.8mm 0;border-bottom:.5pt solid #D9D6CE;font-family:'JetBrains Mono',monospace;font-size:6.5pt;text-transform:uppercase;color:#5E625F"><span>Platform</span><span>Format</span><span>Size (px)</span><span>Ratio</span><span>Safe zone / note</span><span>Folder</span></div>
+    <sc-for list="{{ dims }}" as="d" hint-placeholder-count="20"><div style="display:grid;grid-template-columns:24mm 44mm 28mm 14mm 1fr 52mm;gap:3mm;padding:1.55mm 0;border-bottom:.5pt solid #ECE9E2;align-items:baseline"><span style="font-weight:600">{{ d.p }}</span><span>{{ d.f }}</span><span style="font-family:'JetBrains Mono',monospace">{{ d.s }}</span><span style="font-family:'JetBrains Mono',monospace">{{ d.r }}</span><span style="color:#3D413F">{{ d.n }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:6.8pt;color:#5E625F">{{ d.dir }}</span></div></sc-for>
+  </div>
+</section>
+
+<section class="page" data-screen-label="06 Template instructions" style="background:#F3F1EB;display:grid;grid-template-columns:1.2fr 1fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;gap:5mm">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">C · Template instructions</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Edit the SVG, export the PNG.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+      <sc-for list="{{ steps }}" as="s" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:9mm 1fr;gap:3mm;padding:2.8mm 0;border-bottom:.5pt solid #D9D6CE;font-size:10pt;line-height:1.45"><span style="font-family:'JetBrains Mono',monospace;font-weight:500">{{ s.n }}</span><span><strong style="font-weight:600">{{ s.t }}</strong> {{ s.d }}</span></div></sc-for>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Named layers in every file</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+      <sc-for list="{{ layers }}" as="l" hint-placeholder-count="8"><div style="display:grid;grid-template-columns:44mm 1fr;gap:3mm;padding:2.2mm 0;border-bottom:.5pt solid #D9D6CE;font-size:9pt;line-height:1.4"><span style="font-family:'JetBrains Mono',monospace;font-size:8pt">{{ l.k }}</span><span style="color:#3D413F">{{ l.v }}</span></div></sc-for>
+    </div>
+    <div style="background:#171A19;color:#F3F1EB;padding:4.5mm 5mm;font-size:9.5pt;line-height:1.45"><strong style="font-weight:600">Before posting:</strong> text is inside the safe zone · the logo hasn't been moved or resized · the image placeholder is replaced · no square brackets are left · the file is exported at 1× as PNG, named with _v01 → _FINAL when approved.</div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="07 Template overview" style="background:#FFFFFF;display:flex;flex-direction:column;gap:4mm;padding:13mm 16mm">
+  <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:16pt;font-weight:500;letter-spacing:-.02em">C · Template overview</span><span style="font-family:'JetBrains Mono',monospace;font-size:7.5pt;color:#5E625F">70 templates · every one as editable SVG plus PNG export</span></div>
+  <div style="flex:1;display:grid;grid-template-columns:repeat(8,1fr);gap:3mm;align-items:end">
+    <sc-for list="{{ thumbs }}" as="t" hint-placeholder-count="16"><div style="display:flex;flex-direction:column;gap:1.4mm"><img src="{{ t.src }}" alt="" style="width:100%;height:auto;display:block;border:.5pt solid #D9D6CE"><span style="font-family:'JetBrains Mono',monospace;font-size:5.8pt;color:#3D413F;line-height:1.3">{{ t.n }}</span></div></sc-for>
+  </div>
+</section>
+
+</doc-page>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const done = () => { const d = document.querySelector('doc-page'); const s = d && d.shadowRoot && d.shadowRoot.querySelector('.sheet'); return s && s.classList.contains('paginated'); };
+    const kick = () => { const d = document.querySelector('doc-page'); if (d && d._measure) d._measure(); };
+    const start = Date.now();
+    this.pg = setInterval(() => { kick(); if (done() || Date.now() - start > 15000) clearInterval(this.pg); }, 250);
+    this.onLoad = () => kick();
+    window.addEventListener('load', this.onLoad);
+  }
+  componentWillUnmount() { clearInterval(this.pg); window.removeEventListener('load', this.onLoad); }
+  renderVals() {
+    const IG = '../01_INSTAGRAM/';
+    return {
+      principles: [
+        ['One idea per post','A single point the reader can act on. If it needs two, make a carousel.'],
+        ['Lead with the answer','The headline states the point, not the topic.'],
+        ['Same five parts','Label, headline, Ground Line, body and logo, always in the same positions.'],
+        ['Logo bottom-left','Charcoal on light, Ivory on dark. Never moved, never resized within a format.'],
+        ['One device per post','Ground Line, Crop or Symbol Frame, never two together.'],
+        ['Brand colours only','Ivory, White and Charcoal for most posts; Slate only as the Crop colour.'],
+        ['Real photography','People and businesses from the brief, never stock clichés.']
+      ].map(p => ({ t:p[0], d:p[1] })),
+      parts: [
+        ['A','Label','Mono, caps, top-left at the margin. Topic, step or page count.','24 px'],
+        ['B','Headline','Instrument Sans 600, −4%, leading 0.96. Stacked from the bottom up.','64–112 px'],
+        ['C','Ground Line','0.618 of the headline width, 6% of the headline size thick.','e.g. 6 px'],
+        ['D','Body','Instrument Sans 400, leading 1.4. Optional, one or two sentences.','36 px'],
+        ['E','Logo','Horizontal lockup, bottom-left on the margin. Symbol alone on middle carousel slides.','58 px high']
+      ].map(p => ({ k:p[0], n:p[1], d:p[2], s:p[3] })),
+      say: [
+        ['“You probably need two tools, not five.”','“Unlock a comprehensive suite of solutions!”'],
+        ['A real client result, with permission','Vague claims without a number or a name'],
+        ['A question your audience is asking','Trending formats that don\u2019t fit the brand'],
+        ['Plain sentence case','ALL CAPS, emoji strings, exclamation marks'],
+        ['One clear call to action','Three links and a discount code']
+      ].map(s => ({ y:s[0], n:s[1] })),
+      rules: ['Keep the 96 px margin; nothing but backgrounds and the Crop goes outside it.','Use the Crop at least 60% of the short side, with the arc and flat both visible.','Never place text over a photograph; use the image layouts.','Write alt text for every image post; describe the point, not the design.','Body text at least 32 px at 1080 so it stays readable on phones.','Hashtags: three at most, at the end of the caption, never in the image.','Video: burn-in captions with the overlay template; keep them inside the safe zone.','Mark advertising or partnerships as each platform requires.'].map((t, i) => ({ n:String(i + 1).padStart(2, '0'), t })),
+      dims: [
+        ['Instagram','Feed post: square','1080 × 1080','1:1','Grid preview crops to 3:4','01_INSTAGRAM/01_FEED_POSTS'],
+        ['','Feed post: portrait','1080 × 1350','4:5','Recommended feed format','01_INSTAGRAM/01_FEED_POSTS'],
+        ['','Carousel slide','1080 × 1350','4:5','All slides share one ratio','01_INSTAGRAM/02_CAROUSELS'],
+        ['','Story','1080 × 1920','9:16','Keep 250 top / 340 bottom clear','01_INSTAGRAM/03_STORIES'],
+        ['','Reel cover','1080 × 1920','9:16','Content inside the central 1080 × 1440','01_INSTAGRAM/04_REELS'],
+        ['','Highlight cover','1080 × 1920','9:16','Shown as a small circle; icon centred','01_INSTAGRAM/05_HIGHLIGHTS'],
+        ['Facebook','Feed post','1080 × 1350','4:5','Square 1080 × 1080 also works','02_FACEBOOK/Feed_Posts'],
+        ['','Link image','1200 × 630','1.91:1','','02_FACEBOOK/Feed_Posts'],
+        ['','Page cover','851 × 315 (2×)','2.7:1','Supplied at 1702 × 630 for sharpness; mobile crops the sides','02_FACEBOOK/Cover_Banners'],
+        ['','Story','1080 × 1920','9:16','Same safe zone as Instagram','02_FACEBOOK/Stories'],
+        ['LinkedIn','Post image','1080 × 1350','4:5','Square also works','03_LINKEDIN/Company_Posts'],
+        ['','Link image','1200 × 627','1.91:1','','03_LINKEDIN/Company_Posts'],
+        ['','Company page cover','1128 × 191','5.9:1','Left side sits behind the page logo','03_LINKEDIN/Company_Banner'],
+        ['','Document carousel','1080 × 1350','4:5','Upload the set as one PDF','03_LINKEDIN/Professional_Carousels'],
+        ['TikTok','Video cover / overlay','1080 × 1920','9:16','Keep the right 120–140 px clear of controls','04_TIKTOK'],
+        ['YouTube','Channel banner','2560 × 1440','16:9','All text and logo inside the central 1546 × 423','05_YOUTUBE/Channel_Banner'],
+        ['','Thumbnail','1280 × 720','16:9','Read at small size; bottom-right is covered by the timestamp','05_YOUTUBE/Video_Thumbnails'],
+        ['','End screen','1920 × 1080','16:9','Zones sit under YouTube\u2019s video and subscribe elements','05_YOUTUBE/Video_End_Screens'],
+        ['All','Profile picture','1080 × 1080','1:1','Circular crop; uses the symbol','00_PROFILE_ICONS']
+      ].map(d => ({ p:d[0], f:d[1], s:d[2], r:d[3], n:d[4], dir:d[5] })),
+      steps: [
+        ['01','Install the fonts.','Instrument Sans (400, 500, 600) and JetBrains Mono (400), free from Google Fonts.'],
+        ['02','Open the SVG','in Figma, Illustrator, Affinity or Inkscape. Every element is a named layer.'],
+        ['03','Replace the text.','Square brackets mark placeholder text. Keep the sizes; shorten the copy instead.'],
+        ['04','Replace the image.','Put the photograph in place of IMAGE_PLACEHOLDER, cropped to the same box, or clip it to the Symbol Frame.'],
+        ['05','Check the safe zone.','Show GUIDES_HIDDEN on stories, reels, TikTok and YouTube, then hide it again.'],
+        ['06','Export','at 1× as PNG (or JPG at 90% for photo-heavy posts), at the size in the file name.'],
+        ['07','Save the copy','as a new file: HARY_[Platform]_[Template]_[Topic]_v01. Keep the original template untouched.']
+      ].map(s => ({ n:s[0], t:s[1], d:s[2] })),
+      layers: [['BACKGROUND','Brand colour fill'],['LABEL','Topic, step or page count'],['HEADLINE · QUOTE · NUMBER','The main message'],['GROUND_LINE','Resize with the headline: 0.618 of its width'],['BODY · ATTRIBUTION · TERMS','Supporting text'],['IMAGE_PLACEHOLDER','Replace with a photograph'],['CROP · SYMBOL_FRAME_IMAGE','The brand device'],['LOGO','Never edit, move or recolour'],['GUIDES_HIDDEN','Safe zones; hidden by default']].map(l => ({ k:l[0], v:l[1] })),
+      thumbs: [
+        [IG + '01_FEED_POSTS/Square_Post_1080x1080/HARY_IG_Square_Statement_v01.png','IG square'],[IG + '01_FEED_POSTS/Portrait_Post_1080x1350/HARY_IG_Portrait_Image_v01.png','IG portrait'],[IG + '01_FEED_POSTS/Portrait_Post_1080x1350/HARY_IG_Portrait_Frame_v01.png','IG frame'],[IG + '02_CAROUSELS/Educational_Carousel/HARY_IG_Carousel_Educational_02_Step_v01.png','Carousel step'],
+        [IG + '02_CAROUSELS/Informational_Carousel/HARY_IG_Carousel_Informational_02_List_v01.png','Carousel list'],[IG + '03_STORIES/Promotions/HARY_IG_Story_Promotion_v01.png','Story'],[IG + '04_REELS/Reel_Covers/HARY_IG_Reel_Cover_v01.png','Reel cover'],[IG + '05_HIGHLIGHTS/Highlight_Covers/HARY_IG_Highlight_Services_v01.png','Highlight'],
+        ['../06_GENERAL_SOCIAL_TEMPLATES/Events/HARY_GEN_Event_v01.png','Event'],['../06_GENERAL_SOCIAL_TEMPLATES/Special_Offers/HARY_GEN_Special_Offer_v01.png','Offer'],['../06_GENERAL_SOCIAL_TEMPLATES/Customer_Testimonials/HARY_GEN_Testimonial_v01.png','Testimonial'],['../06_GENERAL_SOCIAL_TEMPLATES/FAQs/HARY_GEN_FAQ_v01.png','FAQ'],
+        ['../06_GENERAL_SOCIAL_TEMPLATES/Company_Milestones/HARY_GEN_Milestone_v01.png','Milestone'],['../06_GENERAL_SOCIAL_TEMPLATES/Educational_Content/HARY_GEN_Educational_v01.png','Educational'],['../03_LINKEDIN/Professional_Carousels/HARY_LI_Carousel_01_Cover_v01.png','LinkedIn doc'],['../04_TIKTOK/Video_Covers/HARY_TT_Video_Cover_v01.png','TikTok cover']
+      ].map(t => ({ src:t[0], n:t[1] }))
+    };
+  }
+}
+</script>
+</body>
+</html>

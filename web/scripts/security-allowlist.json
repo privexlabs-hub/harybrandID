@@ -1,0 +1,15 @@
+{
+  "note": "Exact code signatures inside third-party dependency chunks that were reviewed and accepted. Anything else matching the dynamic-code or CDN patterns fails the check. The exported pages' CSP has no 'unsafe-eval' and only allows 'self' scripts, so none of these can execute or fetch remote code at runtime.",
+  "signatures": [
+    {
+      "text": "Function(\"return this\")()",
+      "source": "core-js / Babel globalThis fallback (via jspdf, svg2pdf.js and Next polyfills)",
+      "why": "Last-resort branch after globalThis/window/self checks; never reached in supported browsers, and blocked by CSP."
+    },
+    {
+      "text": "https://cdnjs.cloudflare.com/ajax/libs/pdfobject/2.1.1/pdfobject.min.js",
+      "source": "jspdf output('pdfobjectnewwindow')",
+      "why": "Output mode the Studio never calls (it uses output('blob')); the script URL would also be blocked by CSP script-src 'self'."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Hary is a service business with no physical products, so Product_Packaging, Shopping_Bags and Labels have no production artwork to mock up (see 08_PRINT_AND_STATIONERY/07_PACKAGING). Stickers are shown in Stickers. If products or retail are introduced, design the production files first, then add mockups here.

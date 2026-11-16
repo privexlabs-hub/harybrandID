@@ -1,0 +1,38 @@
+{
+ "symbol": {
+  "path": "M19.1 89.31A50 50 0 1 1 80.9 89.31Z",
+  "viewBox": "0 0 100 89.31",
+  "circle": "diameter 100, centre (50,50)",
+  "flat": "width 61.8 (0.618 of diameter), 39.31 below centre",
+  "heightToWidth": 0.8931
+ },
+ "horizontal": {
+  "viewBox": [
+   307.68,
+   95.5
+  ],
+  "wordmarkSize": 100,
+  "hAscender": 72,
+  "symbolHeight": 75,
+  "note": "symbol is 75/72 of the h ascender — optical overshoot so the curve does not look smaller than the straight h; symbol base sits on the baseline",
+  "gap": 27
+ },
+ "stacked": {
+  "viewBox": [
+   196.7,
+   216.34
+  ],
+  "symbolHeight": 95.04,
+  "gap": 28.8
+ },
+ "wordmark": {
+  "font": "Instrument Sans SemiBold 600 (SIL OFL 1.1)",
+  "spacing": "h–a −30, a–r −28, r–y 0 (units of 1/1000 em)",
+  "outlined": true
+ },
+ "clearSpace": "X = half the symbol height, all sides",
+ "minimumSize": {
+  "symbol": "12 px / 4 mm wide",
+  "horizontal": "72 px / 20 mm wide"
+ }
+}

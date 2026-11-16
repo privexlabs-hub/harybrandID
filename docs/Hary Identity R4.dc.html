@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600&family=Red+Hat+Display:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3F1EB;color:#171A19;font-family:'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#171A19;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:#5C6B58}
+*{box-sizing:border-box}
+</style>
+</helmet>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)">
+
+<section data-screen-label="00 Cover" style="min-height:84vh;display:grid;grid-template-rows:auto 1fr auto;padding:40px 0 48px;border-bottom:1px solid #D9D6CE">
+  <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">
+    <span>Hary — Round 4 · Intelligence, discernment &amp; capability</span><span>Nov 2026 · <a href="Hary%20Identity.dc.html">Rounds 1–3</a></span>
+  </div>
+  <div style="display:flex;flex-direction:column;justify-content:center;gap:40px;padding:56px 0">
+    <div style="display:flex;align-items:center;gap:clamp(18px,3vw,34px)">
+      <svg viewBox="0 0 100 100" style="width:clamp(80px,11vw,140px);height:auto;display:block"><path d="{{ win.d }}" fill="#171A19"></path></svg>
+      <span style="font-weight:600;font-size:clamp(96px,14vw,176px);letter-spacing:-.045em;line-height:.8">hary</span>
+    </div>
+    <p style="margin:0;max-width:32ch;font-size:clamp(22px,2.4vw,30px);line-height:1.25;letter-spacing:-.01em;text-wrap:pretty">A complete form with one decision made: the ideal, made practical. Nothing else is added.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;font-size:14px;color:#5E625F">
+    <span>01 Insight</span><span>02 Research</span><span>03 Territories</span><span>04 Twelve concepts</span><span>05 Evaluation</span><span>06 Finalists</span><span>07 Wordmark &amp; colour</span><span>08 Decision</span>
+  </div>
+</section>
+
+<section data-screen-label="01 Insight" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px">
+  <div style="display:flex;flex-direction:column;gap:18px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">01 — The insight</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(34px,4.4vw,56px);letter-spacing:-.03em;line-height:1.02">Anyone can know that solutions exist. Hary knows which ones fit, and how to make them work.</h2>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:0;border-top:1px solid #171A19">
+    <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.55"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F;padding-top:3px">Threshold, redefined</span><span style="text-wrap:pretty">Not a doorway. The moment a set of possibilities becomes a decision, when what matters separates from what doesn't.</span></div>
+    <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.55"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F;padding-top:3px">Intelligence</span><span style="text-wrap:pretty">Discernment: seeing exactly where to act, and acting only there.</span></div>
+    <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.55"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F;padding-top:3px">Capability</span><span style="text-wrap:pretty">Making the right idea usable: stable, grounded and able to bear weight.</span></div>
+    <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.55"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F;padding-top:3px">Ruled out</span><span style="text-wrap:pretty">The letter H, arches, keystones, buildings, arrows, Y-forms, eyes, targets, checkmarks, puzzles, networks. No earlier geometry is reused.</span></div>
+  </div>
+</section>
+
+<section data-screen-label="02 Research" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:32px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:780px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">02 — Research</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">The decisions behind the marks, not the marks.</h2>
+    <p style="margin:0;font-size:16px;line-height:1.55;color:#3D413F;text-wrap:pretty">Each card separates what the sources say (<strong style="font-weight:600">Record</strong>) from my own conclusion for Hary (<strong style="font-weight:600">Reading</strong>). Where a source is secondary, it says so.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+    <sc-for list="{{ research }}" as="r" hint-placeholder-count="6">
+      <div style="background:#FFFFFF;padding:24px;display:flex;flex-direction:column;gap:14px">
+        <span style="font-size:19px;font-weight:500;letter-spacing:-.01em">{{ r.title }}</span>
+        <div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F">Record</span><span style="font-size:14px;line-height:1.55;color:#2B2F2D;text-wrap:pretty">{{ r.fact }}</span></div>
+        <div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F">Reading for Hary</span><span style="font-size:14px;line-height:1.55;color:#2B2F2D;text-wrap:pretty">{{ r.read }}</span></div>
+        <div style="display:flex;flex-direction:column;gap:4px;margin-top:auto;padding-top:10px;border-top:1px solid #ECE9E2">
+          <sc-for list="{{ r.links }}" as="l" hint-placeholder-count="2"><a href="{{ l.u }}" target="_blank" style="font-size:12px;line-height:1.5;word-break:break-word">{{ l.t }}</a></sc-for>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<section data-screen-label="03-04 Concepts" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:56px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:780px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">03 · 04 — Territories and twelve concepts</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Three territories, four constructions each.</h2>
+    <p style="margin:0;font-size:16px;line-height:1.55;color:#3D413F;text-wrap:pretty">All twelve are drawn on the same 100-unit grid as single solid fills, shown at 96 px and 16 px. Each concept lists its likely misreadings alongside its argument.</p>
+  </div>
+  <sc-for list="{{ dirs }}" as="g" hint-placeholder-count="3">
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid #171A19;padding-bottom:12px">
+        <span style="font-size:28px;font-weight:500;letter-spacing:-.015em">{{ g.letter }} — {{ g.name }}</span>
+        <span style="font-size:16px;color:#3D413F">{{ g.idea }}</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+        <sc-for list="{{ g.items }}" as="c" hint-placeholder-count="4">
+          <div style="background:#FFFFFF;display:flex;flex-direction:column">
+            <div style="height:220px;display:grid;place-items:center;position:relative">
+              <span style="position:absolute;top:14px;left:14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500">{{ c.id }}</span>
+              <svg viewBox="0 0 100 100" width="16" height="16" style="position:absolute;bottom:14px;right:14px"><path d="{{ c.d }}" fill="#000000"></path></svg>
+              <svg viewBox="0 0 100 100" width="96" height="96" style="display:block"><path d="{{ c.d }}" fill="#000000"></path></svg>
+            </div>
+            <div style="padding:0 18px 20px;display:flex;flex-direction:column;gap:8px">
+              <span style="font-size:18px;font-weight:500">{{ c.name }}</span>
+              <span style="font-size:14px;line-height:1.5;color:#2B2F2D;text-wrap:pretty">{{ c.idea }}</span>
+              <div style="display:flex;flex-direction:column;gap:6px;border-top:1px solid #ECE9E2;padding-top:8px;font-size:13px;line-height:1.5;color:#3D413F">
+                <span style="text-wrap:pretty"><span style="font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;color:#5E625F">Principle · </span>{{ c.principle }}</span>
+                <span style="text-wrap:pretty"><span style="font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;color:#5E625F">Geometry · </span>{{ c.geo }}</span>
+                <span style="text-wrap:pretty"><span style="font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;color:#5E625F">For Hary · </span>{{ c.rel }}</span>
+                <span style="text-wrap:pretty;color:#171A19"><span style="font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;color:#5E625F">Risks · </span>{{ c.risk }}</span>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </sc-for>
+</section>
+
+<section data-screen-label="05 Evaluation" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:28px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:820px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">05 — Evaluation</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Judgement and measurement, kept separate.</h2>
+    <p style="margin:0;font-size:15px;line-height:1.6;color:#3D413F;text-wrap:pretty"><strong style="font-weight:600">Judgement (8 criteria):</strong> three levels: ●●● strong, ●●○ adequate, ●○○ weak. These are my professional opinions, not measurements, so there are no totals or decimals. <strong style="font-weight:600">Measured:</strong> the smallest gap in each mark, in grid units, and the icon size at which that gap reaches 1 physical pixel (100 ÷ gap). Below that size, the gap disappears.</p>
+  </div>
+  <div style="overflow-x:auto;border:1px solid #D9D6CE;background:#FFFFFF">
+    <div style="min-width:1080px">
+      <div style="display:grid;grid-template-columns:44px minmax(150px,1.3fr) repeat(8,minmax(0,.8fr)) minmax(0,.8fr) minmax(0,.9fr);font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.03em;color:#5E625F;border-bottom:1px solid #D9D6CE">
+        <span style="padding:12px 8px"></span><span style="padding:12px 8px">Concept</span>
+        <span style="padding:12px 6px">Appropriate</span><span style="padding:12px 6px">Distinct</span><span style="padding:12px 6px">Simple</span><span style="padding:12px 6px">Concept</span><span style="padding:12px 6px">Timeless</span><span style="padding:12px 6px">Versatile</span><span style="padding:12px 6px">Industry-free</span><span style="padding:12px 6px">Craft</span>
+        <span style="padding:12px 6px;background:#F3F1EB">Min gap</span><span style="padding:12px 6px;background:#F3F1EB">Gap ≥1px from</span>
+      </div>
+      <sc-for list="{{ all }}" as="e" hint-placeholder-count="12">
+        <div style="display:grid;grid-template-columns:44px minmax(150px,1.3fr) repeat(8,minmax(0,.8fr)) minmax(0,.8fr) minmax(0,.9fr);align-items:center;border-bottom:1px solid #ECE9E2;font-size:14px;background:{{ e.bg }}">
+          <span style="padding:8px"><svg viewBox="0 0 100 100" width="22" height="22" style="display:block"><path d="{{ e.d }}" fill="#000000"></path></svg></span>
+          <span style="padding:8px;display:flex;gap:8px;align-items:baseline"><span style="font-family:'JetBrains Mono',monospace;font-size:12px">{{ e.id }}</span><span>{{ e.name }}</span></span>
+          <sc-for list="{{ e.dots }}" as="v" hint-placeholder-count="8"><span style="padding:8px 6px;letter-spacing:1px;font-size:12px">{{ v }}</span></sc-for>
+          <span style="padding:8px 6px;font-family:'JetBrains Mono',monospace;font-size:12px;background:#F7F6F2">{{ e.gap }}</span><span style="padding:8px 6px;font-family:'JetBrains Mono',monospace;font-size:12px;background:#F7F6F2">{{ e.px }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;font-size:15px;line-height:1.6;color:#2B2F2D">
+    <div style="display:flex;flex-direction:column;gap:6px"><span style="font-weight:600">Through to refinement: A1, C1, B2</span><span style="text-wrap:pretty">These are the only three where the idea and the construction are the same thing, and where no misreading takes over at first glance. I picked one per territory on the merits; I didn't force a winner from each.</span></div>
+    <div style="display:flex;flex-direction:column;gap:6px"><span style="font-weight:600">Rejected for the wrong associations</span><span style="text-wrap:pretty">A2 reads as a speech bubble or a leaf, A4 as a document or label, and B3 as a crop tool. C2 is a bar chart or a menu icon, and owes a debt to IBM's stripes. C3 reads as a sunset.</span></div>
+    <div style="display:flex;flex-direction:column;gap:6px"><span style="font-weight:600">Rejected for a weak idea</span><span style="text-wrap:pretty">B1 and B4 put elements side by side without resolving them, which is the "collection of shapes" trap. A3 and C4 have movement but no point of decision.</span></div>
+  </div>
+</section>
+
+<section data-screen-label="06 Finalists" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:80px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:780px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">06 — Refined finalists</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Three refined finalists, each tested at real sizes.</h2>
+  </div>
+  <sc-for list="{{ finalists }}" as="f" hint-placeholder-count="3">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid #171A19;padding-bottom:12px">
+        <span style="font-size:30px;font-weight:500;letter-spacing:-.015em">{{ f.id }} — {{ f.name }}</span>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">{{ f.verdict }}</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <sc-for list="{{ f.notes }}" as="t" hint-placeholder-count="3"><span style="font-size:14px;line-height:1.55;color:#2B2F2D;border-top:1px solid #D9D6CE;padding-top:8px;text-wrap:pretty">{{ t }}</span></sc-for>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F">Black on white</span>
+          <svg viewBox="-12 -12 124 124" width="58%" style="display:block"><path d="{{ f.d }}" fill="#000000"></path><sc-if value="{{ showConstruction }}" hint-placeholder-val="{{ true }}"><path d="{{ f.guides }}" fill="none" stroke="#7D8B78" stroke-width=".6"></path></sc-if></svg></div>
+        <div style="background:#000000;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#B9BCB8">White on black</span><svg viewBox="0 0 100 100" width="46%"><path d="{{ f.d }}" fill="#FFFFFF"></path></svg></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:12px">
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;min-height:220px;display:grid;place-items:center;position:relative;padding:48px 24px"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F">Horizontal</span>
+          <div style="display:flex;align-items:center;gap:18px"><svg viewBox="0 0 100 100" width="50" height="50"><path d="{{ f.d }}" fill="#000000"></path></svg><span style="font-weight:600;font-size:68px;letter-spacing:-.045em;line-height:.8;color:#000000">hary</span></div></div>
+        <div style="background:#000000;min-height:220px;display:grid;place-items:center;position:relative;padding:48px 24px"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#B9BCB8">Stacked · reverse</span>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:16px"><svg viewBox="0 0 100 100" width="58" height="58"><path d="{{ f.d }}" fill="#FFFFFF"></path></svg><span style="font-weight:600;font-size:44px;letter-spacing:-.045em;line-height:.8;color:#FFFFFF">hary</span></div></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px">
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:16px 14px;display:flex;flex-direction:column;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F">48 / 32 / 24 / 16 px</span>
+          <div style="display:flex;align-items:flex-end;gap:20px"><svg viewBox="0 0 100 100" width="48" height="48"><path d="{{ f.d }}" fill="#000000"></path></svg><svg viewBox="0 0 100 100" width="32" height="32"><path d="{{ f.d }}" fill="#000000"></path></svg><svg viewBox="0 0 100 100" width="24" height="24"><path d="{{ f.d }}" fill="#000000"></path></svg><svg viewBox="0 0 100 100" width="16" height="16"><path d="{{ f.d }}" fill="#000000"></path></svg></div>
+          <div style="display:flex;align-items:flex-end;gap:20px;background:#000000;padding:10px"><svg viewBox="0 0 100 100" width="48" height="48"><path d="{{ f.d }}" fill="#FFFFFF"></path></svg><svg viewBox="0 0 100 100" width="32" height="32"><path d="{{ f.d }}" fill="#FFFFFF"></path></svg><svg viewBox="0 0 100 100" width="24" height="24"><path d="{{ f.d }}" fill="#FFFFFF"></path></svg><svg viewBox="0 0 100 100" width="16" height="16"><path d="{{ f.d }}" fill="#FFFFFF"></path></svg></div>
+          <span style="font-size:13px;line-height:1.5;color:#3D413F;text-wrap:pretty">{{ f.small }}</span>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;flex-direction:column;overflow:hidden"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F;padding:12px 14px">Website header</span>
+          <div style="margin:0 14px 14px;border:1px solid #ECE9E2;background:#F3F1EB;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px">
+            <div style="display:flex;align-items:center;gap:8px"><svg viewBox="0 0 100 100" width="19" height="19"><path d="{{ f.d }}" fill="#171A19"></path></svg><span style="font-weight:600;font-size:25px;letter-spacing:-.045em;line-height:.8">hary</span></div>
+            <div style="display:flex;gap:14px;font-size:12px;color:#171A19"><span>Needs</span><span>How it works</span><span>About</span></div>
+          </div>
+          <div style="margin:0 14px 14px;font-size:20px;font-weight:500;letter-spacing:-.02em;line-height:1.1">Have a business problem? Talk to Hary.</div>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:12px 14px;display:flex;flex-direction:column;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F">App icon</span>
+          <div style="display:flex;align-items:center;gap:14px;flex:1"><div style="width:84px;height:84px;border-radius:20px;background:#171A19;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="44" height="44"><path d="{{ f.d }}" fill="#F3F1EB"></path></svg></div><div style="width:84px;height:84px;border-radius:20px;background:#F3F1EB;border:1px solid #D9D6CE;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="44" height="44"><path d="{{ f.d }}" fill="#171A19"></path></svg></div><div style="width:44px;height:44px;border-radius:10px;background:#171A19;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="22" height="22"><path d="{{ f.d }}" fill="#F3F1EB"></path></svg></div></div>
+        </div>
+      </div>
+    </div>
+  </sc-for>
+</section>
+
+<section data-screen-label="07 Wordmark and colour" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:40px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:780px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">07 — Wordmark and colour</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Three typographic voices for "hary".</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+    <div style="background:#FFFFFF;padding:28px 24px;display:flex;flex-direction:column;gap:16px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F">Neo-grotesk · Instrument Sans 600 · recommended</span>
+      <div style="display:flex;align-items:center;gap:14px"><svg viewBox="0 0 100 100" width="44" height="44"><path d="{{ win.d }}" fill="#171A19"></path></svg><span style="font-family:'Instrument Sans';font-weight:600;font-size:64px;letter-spacing:-.045em;line-height:.8">hary</span></div>
+      <span style="font-size:14px;line-height:1.55;color:#3D413F;text-wrap:pretty">Double-storey a, compact r, and an h shoulder whose curve echoes the circle in A1. It's warm without being soft. For production: outline it, tighten r–y by −20 units, and set the a's bowl slightly larger than the r terminal's reach.</span>
+    </div>
+    <div style="background:#FFFFFF;padding:28px 24px;display:flex;flex-direction:column;gap:16px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F">Grotesk · Schibsted Grotesk 600</span>
+      <div style="display:flex;align-items:center;gap:14px"><svg viewBox="0 0 100 100" width="44" height="44"><path d="{{ win.d }}" fill="#171A19"></path></svg><span style="font-family:'Schibsted Grotesk';font-weight:600;font-size:64px;letter-spacing:-.04em;line-height:.8">hary</span></div>
+      <span style="font-size:14px;line-height:1.55;color:#3D413F;text-wrap:pretty">More editorial and more authoritative, with tighter apertures. Its strength fits a publisher better than an enabler. Close second.</span>
+    </div>
+    <div style="background:#FFFFFF;padding:28px 24px;display:flex;flex-direction:column;gap:16px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F">Humanist-geometric · Red Hat Display 600</span>
+      <div style="display:flex;align-items:center;gap:14px"><svg viewBox="0 0 100 100" width="44" height="44"><path d="{{ win.d }}" fill="#171A19"></path></svg><span style="font-family:'Red Hat Display';font-weight:600;font-size:64px;letter-spacing:-.035em;line-height:.8">hary</span></div>
+      <span style="font-size:14px;line-height:1.55;color:#3D413F;text-wrap:pretty">The friendliest of the three, but the round a and y drift toward consumer tech. It also doubles the circle motif, which makes the symbol feel less singular.</span>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px">
+    <sc-for list="{{ colours }}" as="c" hint-placeholder-count="4">
+      <div style="border:1px solid #D9D6CE;background:#FFFFFF;display:flex;flex-direction:column">
+        <div style="height:110px;background:{{ c.hex }};display:grid;place-items:center"><svg viewBox="0 0 100 100" width="40" height="40"><path d="{{ win.d }}" fill="{{ c.on }}"></path></svg></div>
+        <div style="padding:14px;display:flex;flex-direction:column;gap:3px;font-size:13px"><span style="font-weight:600;font-size:15px">{{ c.name }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">{{ c.hex }} · RGB {{ c.rgb }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">CMYK {{ c.cmyk }}</span><span style="color:#3D413F;margin-top:4px">{{ c.use }}</span></div>
+      </div>
+    </sc-for>
+  </div>
+  <span style="font-size:14px;line-height:1.55;color:#3D413F;max-width:80ch;text-wrap:pretty">Colour only came in after the black-and-white tests. Charcoal and ivory carry the identity on their own. Slate (a muted grey-green, replacing the earlier sage) is a background colour for marketing, never logo ink. No gold, no gradients.</span>
+</section>
+
+<section data-screen-label="08 Decision" style="padding:96px 0 120px;display:flex;flex-direction:column;gap:48px">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:center">
+    <div style="background:#171A19;aspect-ratio:1;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="44%"><path d="{{ win.d }}" fill="#F3F1EB"></path></svg></div>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">08 — Recommendation</span>
+      <h2 style="margin:0;font-weight:500;font-size:clamp(34px,4.4vw,56px);letter-spacing:-.03em;line-height:1.02">A1, the Grounded Circle.</h2>
+      <p style="margin:0;font-size:18px;line-height:1.55;color:#2B2F2D;text-wrap:pretty">A circle is every possibility, but it can't stand still. One straight cut, exactly where it's needed, and it can. That's the difference between knowing a solution exists and making it work. It's intelligence made practical, with nothing added.</p>
+      <p style="margin:0;font-size:15px;line-height:1.55;color:#5E625F;text-wrap:pretty">This is the least clever of the three finalists, and I'm recommending it deliberately. The research points the same way: Rand says meaning comes from the company over time, and Chase showed a plain form could become a corporate identity. Its main risk is that it's so simple that similar marks may already exist. A trademark search comes before anything else. I'm not claiming it's available.</p>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+    <sc-for list="{{ decision }}" as="q" hint-placeholder-count="6">
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) 90px minmax(0,1.6fr);gap:20px;padding:14px 0;border-bottom:1px solid #D9D6CE;font-size:15px;line-height:1.5">
+        <span>{{ q.q }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500;padding-top:2px">{{ q.a }}</span><span style="color:#3D413F;text-wrap:pretty">{{ q.why }}</span>
+      </div>
+    </sc-for>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;font-size:15px;line-height:1.6;color:#2B2F2D">
+    <div style="display:flex;flex-direction:column;gap:6px"><span style="font-weight:600">Why C1 Clear Line is weaker</span><span style="text-wrap:pretty">It's the most incisive and the most distinctive of the three, and it's a real alternative. But split-square marks are common in software and finance, and the diagonal can read as a sail or a slash. It also depends on an 8-unit gap that only reaches 1 px from 12.5 px up. It shows a decision without the capability that follows.</span></div>
+    <div style="display:flex;flex-direction:column;gap:6px"><span style="font-weight:600">Why B2 Square &amp; Circle is weaker</span><span style="text-wrap:pretty">Its idea, rigour joined to insight, is clean. But the silhouette reads as a D, so next to the wordmark it risks looking like "Dhary", the same letter problem as the Y in Round 3. It also looks like a pause/play control in interfaces.</span></div>
+  </div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showConstruction&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Finalists&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const P = {
+      A1: 'M19.1 94.66A50 50 0 1 1 80.9 94.66Z',
+      A2: 'M50 0H100V50A50 50 0 0 1 50 100A50 50 0 0 1 0 50A50 50 0 0 1 50 0Z',
+      A3: 'M14 0H100V38H86V100H0V38H14Z',
+      A4: 'M0 0H70L100 30V100H0Z',
+      B1: 'M0 0A46 50 0 0 1 0 100Z M100 0A46 50 0 0 0 100 100Z',
+      B2: 'M0 0H42V100H0Z M50 0A50 50 0 0 1 50 100Z',
+      B3: 'M0 0H62V30H30V100H0Z M100 100H38V70H70V0H100Z',
+      B4: 'M0 50A24 24 0 1 0 48 50A24 24 0 1 0 0 50Z M52 26H100V74H52Z',
+      C1: 'M0 0H57.1L0 92.39Z M66.5 0H100V100H4.7Z',
+      C2: 'M24 6H100V30H24Z M12 38H88V62H12Z M0 70H76V94H0Z',
+      C3: 'M0.64 58A50 50 0 1 1 99.36 58Z M2.63 66H97.37A50 50 0 0 1 2.63 66Z',
+      C4: 'M0 47A35 35 0 0 1 70 47Z M30 53A35 35 0 0 0 100 53Z'
+    };
+    const C = [
+      { id:'A1', dir:'A', name:'Grounded Circle', r:[3,2,3,3,3,3,3,3], gap:null,
+        idea:'A full circle with one straight cut at its base. It can now stand.',
+        principle:'A complete form plus a single intervention that changes what the form can do.',
+        geo:'The cut makes a flat exactly 61.8% of the diameter: wide enough to read as intentional, small enough that the circle still dominates.',
+        rel:'Possibility made practical. This is the difference between knowing solutions exist and making one work.',
+        risk:'A sun on the horizon if the cut were deeper (it isn\'t). A pebble or a dot. So simple that similar marks may exist.' },
+      { id:'A2', dir:'A', name:'The Corner', r:[2,2,3,2,3,3,1,2], gap:null,
+        idea:'A circle with one quadrant resolved into a precise right angle.',
+        principle:'Openness meeting precision at exactly one point.',
+        geo:'One quadrant replaced by its bounding square. The square corner sits top-right, where the eye lands last.',
+        rel:'Thinking broadly, then landing on something exact.',
+        risk:'A speech bubble (chat apps), a leaf, a drop. The association is strong.' },
+      { id:'A3', dir:'A', name:'The Shift', r:[2,2,3,2,2,3,2,2], gap:null,
+        idea:'A square cut at the golden section, with the upper part moved one decisive step.',
+        principle:'A subtle shift in alignment changes the whole.',
+        geo:'Cut at 38, shifted 14. Any less looks like a mistake; any more becomes a staircase.',
+        rel:'A small, correct adjustment makes a big difference.',
+        risk:'A step, a Z or S form, a Tetris piece. It reads as movement, not judgement.' },
+      { id:'A4', dir:'A', name:'Resolved Corner', r:[1,1,3,1,2,3,1,2], gap:null,
+        idea:'A square with one corner taken off at 45°.',
+        principle:'Removing exactly one unnecessary part.',
+        geo:'The chamfer is 30% of the side, the smallest cut that reads as deliberate at 16 px.',
+        rel:'A direct picture of "without the unnecessary".',
+        risk:'A file or document icon, a price tag, a ticket. Generic.' },
+      { id:'B1', dir:'B', name:'Turned Halves', r:[1,2,2,1,2,2,1,2], gap:8,
+        idea:'A circle\'s two halves turned around so their curves face each other.',
+        principle:'The same parts, rearranged so they relate.',
+        geo:'Elliptical halves (46×50) so the 8-unit waist holds at small sizes.',
+        rel:'Rethinking how existing resources fit together.',
+        risk:'A bow tie, an hourglass, a spool. The idea needs explaining.' },
+      { id:'B2', dir:'B', name:'Square & Circle', r:[2,2,3,3,3,2,2,3], gap:8,
+        idea:'Half square, half circle: rigour and insight joined into one silhouette.',
+        principle:'Two different ways of thinking resolved into one form.',
+        geo:'The square half is 42 wide, so with the 8 gap the semicircle\'s flat edge sits exactly on the centre line.',
+        rel:'Hary\'s method: structured analysis plus judgement.',
+        risk:'Reads as a D, so "Dhary" next to the wordmark. Also a pause/play control.' },
+      { id:'B3', dir:'B', name:'Interlock', r:[2,2,2,2,2,2,1,2], gap:8,
+        idea:'Two identical L-forms that fit together into one square.',
+        principle:'Complementary forms that only make sense together.',
+        geo:'The two Ls are rotated 180° and leave a 40-unit square at the centre.',
+        rel:'Matching the right tool to the right need.',
+        risk:'A crop-tool icon (a strong match), a frame, a square spiral.' },
+      { id:'B4', dir:'B', name:'The Pair', r:[1,1,2,2,2,2,1,2], gap:4,
+        idea:'A circle and a square of equal height, almost touching.',
+        principle:'Two different elements in balance.',
+        geo:'Equal heights, with a 4-unit gap: the closest they can sit without merging.',
+        rel:'Ideas and practice, side by side.',
+        risk:'A collection of shapes, a children\'s shape sorter, payment-network pairings.' },
+      { id:'C1', dir:'C', name:'Clear Line', r:[3,3,3,3,3,2,2,3], gap:8,
+        idea:'A square divided by one straight line from a corner to the golden point of the opposite edge.',
+        principle:'One line, placed correctly, organises the whole.',
+        geo:'The line runs from the bottom-left corner to 61.8 on the top edge, so the two parts are asymmetric and neither is "half".',
+        rel:'Separating what matters from what doesn\'t, decisively.',
+        risk:'Split-square marks are common in software and finance. Could read as a sail or a slash.' },
+      { id:'C2', dir:'C', name:'Settling', r:[1,1,2,1,1,2,1,2], gap:8,
+        idea:'Three bars sliding into order.',
+        principle:'Misaligned parts moving into alignment.',
+        geo:'Each bar is offset 12 units along a consistent diagonal.',
+        rel:'Bringing order to complexity.',
+        risk:'A bar chart, a menu icon, an echo of IBM\'s stripes. Rejected.' },
+      { id:'C3', dir:'C', name:'Horizon', r:[2,2,3,2,2,3,1,2], gap:8,
+        idea:'A circle crossed by one line below its centre: before and after a decision.',
+        principle:'One threshold line inside a whole.',
+        geo:'The line sits at 62, the golden section of the height, so it doesn\'t split the circle evenly.',
+        rel:'The point where understanding becomes action.',
+        risk:'A sunset, the travel and energy sectors, a ball.' },
+      { id:'C4', dir:'C', name:'Aligned Halves', r:[2,2,3,2,2,3,1,2], gap:6,
+        idea:'Two half-discs, offset, sharing one horizontal alignment.',
+        principle:'Different parts meeting a common line.',
+        geo:'r 35, offset by 30 so the halves overlap by exactly 40 across the shared line.',
+        rel:'Bringing different elements onto a common footing.',
+        risk:'An S monogram, a wave or water sign. Reads as movement, not resolution.' }
+    ];
+    const D = ['●○○','●●○','●●●'];
+    const fin = ['A1','C1','B2'];
+    const all = C.map(c => ({ ...c, d:P[c.id], dots:c.r.map(v=>D[v-1]), gap: c.gap ? c.gap+' u' : 'none', px: c.gap ? (Math.round(1000/c.gap)/10)+' px' : 'any size', bg: fin.includes(c.id) ? '#F3F1EB' : '#FFFFFF' }));
+    const dirs = [
+      { letter:'A', name:'The Distinction', idea:'Intelligence is knowing what matters.', items: all.filter(c=>c.dir==='A') },
+      { letter:'B', name:'The Resolution', idea:'Making separate elements work together.', items: all.filter(c=>c.dir==='B') },
+      { letter:'C', name:'The Alignment', idea:'Turning complexity into clarity.', items: all.filter(c=>c.dir==='C') }
+    ];
+    const finalists = [
+      { id:'A1', name:'Grounded Circle', d:P.A1, verdict:'RECOMMENDED',
+        guides:'M-12 55.34H112 M-12 94.66H112 M19.1 -12V112 M80.9 -12V112 M50 -12V112 M100 55.34A50 50 0 0 0 0 55.34A50 50 0 0 0 100 55.34',
+        notes:['Circle Ø100. The flat is 61.8 wide, so the cut sits 0.79 r below the centre. A shallower cut looks like a rendering error; a deeper one turns into a sun on the horizon.','The form is centred optically on its bounding box (89.3 tall), not on the circle\'s centre, so it doesn\'t appear to sink.','Removal test: the cut is the only thing that can be removed, and removing it leaves an anonymous dot. Nothing can be taken away without losing the idea.'],
+        small:'There are no gaps or thin parts, so it needs no small-size version. The flat is still 9.9 px wide at 16 px.' },
+      { id:'C1', name:'Clear Line', d:P.C1, verdict:'FINALIST',
+        guides:'M-12 -12H112 M61.8 -12V112 M0 100L61.8 0 M-12 100H112',
+        notes:['The line runs from the bottom-left corner to 61.8 on the top edge (31.7° from vertical). The two parts relate at roughly 1 : 1.6, and neither reads as a "half".','The gap is 8 units, measured perpendicular to the line rather than horizontally, so it looks the same width along its whole length.','The lower-left to upper-right diagonal suggests progress without becoming an arrow.'],
+        small:'The 8-unit gap is 1.3 px at 16 px. It holds, but only just. A wider small-size cut would be justified if it\'s used as a favicon, though I haven\'t drawn one yet.' },
+      { id:'B2', name:'Square & Circle', d:P.B2, verdict:'FINALIST',
+        guides:'M42 -12V112 M50 -12V112 M-12 50H112 M50 0A50 50 0 0 1 50 100',
+        notes:['The square half is 42 wide plus the 8 gap, so the semicircle\'s flat edge sits exactly on the centre line and the two halves have equal visual weight.','Removal test: without the gap it\'s a D, so the gap does all the conceptual work.','Its letter reading is the problem I can\'t design away.'],
+        small:'The gap is 1.3 px at 16 px, and the silhouette survives because the two halves differ so much in shape.' }
+    ];
+    const research = [
+      { title:'Paul Rand: a logo identifies; it doesn\'t explain', fact:'In his 1991 essay, Rand writes that a logo identifies rather than sells, is rarely a description of a business, and takes its meaning from the quality of what it stands for. He also says it must be reproducible in one colour and at very small sizes.', read:'Hary\'s symbol shouldn\'t try to show what Hary does. One colour and tiny sizes are hard requirements, not preferences.', links:[{t:'Rand, "Logos, Flags, and Escutcheons" (1991), paulrand.design', u:'https://www.paulrand.design/writing/articles/1991-logos-flags-and-escutcheons.html'}] },
+      { title:'IBM: iteration and justified variants', fact:'The striped IBM logo dates from 1972. According to Wikipedia, the stripes were a half-toning technique to make the mark less heavy and more dynamic. There were eight- and thirteen-stripe versions, the finer one for stationery. Rand recalled an executive comparing it to a chain gang.', read:'Variants are fine when they solve a stated problem. That\'s why A1 has none and C1 might need one. A sceptical first reaction is not a verdict.', links:[{t:'Wikipedia: Paul Rand', u:'https://en.wikipedia.org/wiki/Paul_Rand'},{t:'"The Interface", paulrand.design', u:'https://www.paulrand.design/life/books-articles/articles/print/2011-the-interface.html'}] },
+      { title:'Chase: one form replacing many', fact:'According to JPMorganChase\'s own history, the previous logo combined five elements from its heritage banks. The 1960 octagon was one of the first abstract logos in banking. Ivan Chermayeff later refuted the popular "water pipes" story.', read:'Simplifying from many elements to one is the precedent. Invented backstories get attached to marks anyway, so Hary\'s rationale should be short and true.', links:[{t:'JPMorganChase: Our history', u:'https://www.jpmorganchase.com/about/our-history'},{t:'Wikipedia: Chase Bank (logo section)', u:'https://en.wikipedia.org/wiki/Chase_Bank'},{t:'Logo Histories: Chase (secondary)', u:'https://www.logohistories.com/p/chase-manhattan-bank-logo-1960s-chermayeff'}] },
+      { title:'Deloitte: one detail, an uncomfortable start', fact:'The green dot arrived with the 2003 rebrand. A Going Concern report on Deloitte\'s own account says some people thought it too unusual, even silly, and were reluctant to hand out cards with it. Deloitte later said stakeholders see a green dot and think Deloitte.', read:'One ownable detail is enough. A1\'s single cut is that detail. Initial discomfort with simple marks is normal.', links:[{t:'Deloitte: brand makeover', u:'https://www.deloitte.com/an/en/about/story/purpose-values/brand-makeover.html'},{t:'Going Concern on the green dot (secondary)', u:'https://www.goingconcern.com/til-deloitte-almost-didnt-do-the-green-dot-because-it-was-a-bit-silly/'}] },
+      { title:'National Geographic: own a simple device', fact:'CG&H says it built the mark from the magazine\'s existing border, building on equity already established. The rectangle works on its own, without type.', read:'National Geographic had decades of equity in that border; Hary has none. Its device has to be simple enough to build equity through repetition, which favours a plain silhouette.', links:[{t:'CG&H: National Geographic', u:'https://cghnyc.com/work/project/national-geographic'}] },
+      { title:'Sagi Haviv: appropriate, distinctive, simple', fact:'Haviv\'s three criteria are appropriate, distinctive and simple. He describes a logo as identification, not communication, and says colour waits until there\'s a distinctive, ownable silhouette.', read:'This is the method for this round. All work is in black and white first. Each concept is judged on personality and silhouette, not on how much it explains.', links:[{t:'Logo Geek podcast: Sagi Haviv', u:'https://logogeek.uk/podcast/sagi-haviv'},{t:'The Futur: What makes a logo great', u:'https://thefutur.com/content/what-makes-a-logo-great-with-sagi-haviv'}] }
+    ];
+    const decision = [
+      { q:'Strongest relationship with Hary', a:'A1', why:'One cut turns possibility into something that can stand, the move from knowing solutions exist to making them work.' },
+      { q:'Strongest independent silhouette', a:'A1', why:'It can be described in five words and drawn from memory. It has no gaps, so it reads the same from 16 px to signage.' },
+      { q:'Feels most intelligent and capable', a:'C1 / A1', why:'C1 is more incisive; A1 is calmer and more grounded. Hary needs capability as much as cleverness, which tips it to A1.' },
+      { q:'Greatest long-term potential', a:'A1', why:'Plain enough to take on meaning through use (the Chase precedent), and it ties to no sector, technology or letter.' },
+      { q:'Most distinctive today', a:'C1', why:'The asymmetric split is more unusual at first sight. A1\'s distinctiveness depends on its exact proportion and on consistent use.' },
+      { q:'Fewest unintended associations', a:'A1', why:'At worst a pebble or a dot. C1 risks fintech or a sail; B2 risks the letter D.' }
+    ];
+    const colours = [
+      { name:'Charcoal', hex:'#171A19', rgb:'23 26 25', cmyk:'12 0 4 90', use:'Symbol, wordmark, text.', on:'#F3F1EB' },
+      { name:'Ivory', hex:'#F3F1EB', rgb:'243 241 235', cmyk:'0 1 3 5', use:'Primary ground.', on:'#171A19' },
+      { name:'White', hex:'#FFFFFF', rgb:'255 255 255', cmyk:'0 0 0 0', use:'Documents, UI.', on:'#171A19' },
+      { name:'Slate', hex:'#5F6E6A', rgb:'95 110 106', cmyk:'14 0 4 57', use:'Secondary background colour only.', on:'#F3F1EB' }
+    ];
+    return { all, dirs, finalists, research, decision, colours, win:{ d:P.A1 }, showConstruction: this.props.showConstruction ?? true };
+  }
+}
+</script>
+</body>
+</html>

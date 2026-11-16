@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3F1EB;color:#171A19;font-family:'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#171A19;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:#5C6B58}
+*{box-sizing:border-box}
+</style>
+</helmet>
+
+<div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)">
+
+<!-- COVER -->
+<section data-screen-label="00 Cover" style="min-height:88vh;display:grid;grid-template-rows:auto 1fr auto;padding:40px 0 48px;border-bottom:1px solid #D9D6CE">
+  <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">
+    <span>Hary — Brand identity development</span><span>Nov 2026 · Round 3 · direction pending</span>
+  </div>
+  <div style="display:flex;flex-direction:column;justify-content:center;gap:40px;padding:56px 0">
+    <div style="display:flex;align-items:center;gap:clamp(18px,3vw,34px)">
+      <svg viewBox="0 0 100 100" style="width:clamp(72px,10vw,128px);height:auto;display:block"><path d="{{ p.mark }}" fill="#171A19"></path></svg>
+      <span style="font-weight:600;font-size:clamp(96px,14vw,176px);letter-spacing:-.045em;line-height:.8">hary</span>
+    </div>
+    <p style="margin:0;max-width:30ch;font-size:clamp(22px,2.4vw,30px);line-height:1.25;letter-spacing:-.01em;text-wrap:pretty">An arch needs nothing it doesn’t use. The keystone is the piece that makes it hold.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;font-size:14px;color:#5E625F">
+    <span>01 Strategy</span><span>02 Concepts (9)</span><span>03 Evaluation</span><span>04 Refinement</span><span>05 Finalists</span><span>06 Recommendation</span><span>07 Applications</span><span>08 Specifications</span>
+  </div>
+</section>
+
+<!-- ROUND 3 -->
+<section id="round-3" data-screen-label="R3 Keystone reconsidered" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:72px">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px;align-items:end">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Round 3 · Keystone, reconsidered</span>
+      <h2 style="margin:0;font-weight:500;font-size:clamp(44px,6.4vw,88px);letter-spacing:-.04em;line-height:.94">Keep the principle. Lose the building.</h2>
+    </div>
+    <p style="margin:0;font-size:clamp(19px,1.9vw,23px);line-height:1.4;letter-spacing:-.01em;color:#2B2F2D;text-wrap:pretty">Verdict on K1: yes, it's too architectural. Seen cold, it reads as a gate, bridge, vault or museum, which is the wrong industry. The idea underneath is still the strongest we have, though: one precise piece that locks a whole together.</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+    <div style="background:#FFFFFF;padding:24px;display:flex;flex-direction:column;gap:12px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F">What makes K1 architectural</span>
+      <span style="font-size:15px;line-height:1.55;color:#2B2F2D;text-wrap:pretty"><strong style="font-weight:600">1. The semicircular arch.</strong> This is the strongest signal: it means "door" in every culture. <strong style="font-weight:600">2. Pillars on a ground line.</strong> The mark stands up like a building. <strong style="font-weight:600">3. Joints placed exactly as a mason cuts them.</strong> Correct, but too literal.</span>
+    </div>
+    <div style="background:#FFFFFF;padding:24px;display:flex;flex-direction:column;gap:12px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F">What's worth keeping</span>
+      <span style="font-size:15px;line-height:1.55;color:#2B2F2D;text-wrap:pretty">The principle: a tapered central piece holding two sides together, so the whole depends on one well-chosen part. Also the three-piece construction and the precision of the joints. None of these need an arch.</span>
+    </div>
+    <div style="background:#FFFFFF;padding:24px;display:flex;flex-direction:column;gap:12px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F">Geometry I've thrown out</span>
+      <span style="font-size:15px;line-height:1.55;color:#2B2F2D;text-wrap:pretty">The arch radius (22), the 28-unit pillars and the 14° radial joints all came from masonry. Every measurement below is new: angles are set by how they read optically, and joints are 7 units, widening to 11 in the small-size cut.</span>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:20px">
+    <span style="font-size:22px;font-weight:500;letter-spacing:-.01em">Five refinements, with K1 as the baseline</span>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+      <sc-for list="{{ r3 }}" as="c" hint-placeholder-count="6">
+        <div style="background:#F3F1EB;display:flex;flex-direction:column">
+          <div style="display:grid;grid-template-columns:1fr 1fr">
+            <div style="background:#FFFFFF;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;left:12px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500">{{ c.id }}</span><svg viewBox="0 0 100 100" width="46%"><path d="{{ c.d }}" fill="#000000"></path></svg></div>
+            <div style="background:#000000;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;right:12px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#FFFFFF">{{ c.score }}/80</span><svg viewBox="0 0 100 100" width="46%"><path d="{{ c.d }}" fill="#FFFFFF"></path></svg></div>
+          </div>
+          <div style="display:flex;align-items:flex-end;gap:14px;padding:14px 18px;background:#FFFFFF;border-top:1px solid #ECE9E2">
+            <svg viewBox="0 0 100 100" width="32" height="32"><path d="{{ c.d }}" fill="#000000"></path></svg>
+            <svg viewBox="0 0 100 100" width="16" height="16"><path d="{{ c.ds }}" fill="#000000"></path></svg>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F;margin-left:auto">32 / 16 px</span>
+          </div>
+          <div style="padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px">
+            <span style="font-size:17px;font-weight:500">{{ c.name }}</span>
+            <span style="font-size:14px;line-height:1.5;color:#2B2F2D;text-wrap:pretty">{{ c.idea }}</span>
+            <span style="font-size:13px;line-height:1.5;color:#5E625F;text-wrap:pretty"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase">Critique · </span>{{ c.note }}</span>
+            <span style="font-size:13px;line-height:1.5;color:#5E625F;text-wrap:pretty"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase">Could be mistaken for · </span>{{ c.risk }}</span>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:22px;font-weight:500;letter-spacing:-.01em">Objective comparison</span>
+    <div style="overflow-x:auto;border:1px solid #D9D6CE;background:#FFFFFF">
+      <div style="min-width:940px">
+        <div style="display:grid;grid-template-columns:48px minmax(150px,1.4fr) repeat(8,minmax(0,1fr)) 70px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F;border-bottom:1px solid #D9D6CE">
+          <span style="padding:14px 10px"></span><span style="padding:14px 10px">Refinement</span><span style="padding:14px 6px">Intel. & capab.</span><span style="padding:14px 6px">Distinct.</span><span style="padding:14px 6px">Concept</span><span style="padding:14px 6px">Simplicity</span><span style="padding:14px 6px">Premium</span><span style="padding:14px 6px">Timeless</span><span style="padding:14px 6px">Small size</span><span style="padding:14px 6px">Industry safety</span><span style="padding:14px 10px;text-align:right">/80</span>
+        </div>
+        <sc-for list="{{ r3sorted }}" as="e" hint-placeholder-count="6">
+          <div style="display:grid;grid-template-columns:48px minmax(150px,1.4fr) repeat(8,minmax(0,1fr)) 70px;align-items:center;border-bottom:1px solid #ECE9E2;font-size:15px;background:{{ e.bg }}">
+            <span style="padding:10px"><svg viewBox="0 0 100 100" width="24" height="24" style="display:block"><path d="{{ e.d }}" fill="#171A19"></path></svg></span>
+            <span style="padding:10px;display:flex;gap:10px;align-items:baseline"><span style="font-family:'JetBrains Mono',monospace;font-size:12px">{{ e.id }}</span><span>{{ e.name }}</span></span>
+            <sc-for list="{{ e.s }}" as="v" hint-placeholder-count="8"><span style="padding:10px 6px;font-variant-numeric:tabular-nums">{{ v }}</span></sc-for>
+            <span style="padding:10px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums">{{ e.score }}</span>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+    <span style="font-size:13px;color:#5E625F">"Industry safety" is scored inversely: 10 means it's unlikely to be read as belonging to another sector.</span>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;align-items:stretch">
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:12px">R3 · RECOMMENDED</span>
+      <span style="font-size:28px;font-weight:500;letter-spacing:-.015em">Convergence</span>
+      <span style="font-size:15px;line-height:1.55;color:#2B2F2D;border-top:1px solid #D9D6CE;padding-top:8px;text-wrap:pretty">A square made from three pieces. The keystone has become an abstract wedge, set where two sides converge. Below it they continue as one clean line.</span>
+      <span style="font-size:15px;line-height:1.55;color:#2B2F2D;border-top:1px solid #D9D6CE;padding-top:8px;text-wrap:pretty"><strong style="font-weight:600">Read top to bottom, it's Hary's promise:</strong> a wide field of options (the open V), the one piece that makes sense, set precisely (the wedge), and a single clear way forward (the line).</span>
+      <span style="font-size:15px;line-height:1.55;color:#2B2F2D;border-top:1px solid #D9D6CE;padding-top:8px;text-wrap:pretty"><strong style="font-weight:600">The H, found rather than forced:</strong> two independent halves joined by a single piece. That's the structure of an H, and you notice it the second time you look, not the first.</span>
+      <span style="font-size:15px;line-height:1.55;color:#2B2F2D;border-top:1px solid #D9D6CE;padding-top:8px;text-wrap:pretty"><strong style="font-weight:600">Removal test:</strong> without the wedge it's a split square, generic. Without the line it's a notched block with nowhere to go. Remove either joint and nothing is locked. Every part is needed.</span>
+    </div>
+    <div style="border:1px solid #D9D6CE;background:#FFFFFF;display:flex;flex-direction:column">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F;padding:12px 14px">Construction · 100-unit grid</span>
+      <div style="flex:1;display:grid;place-items:center;padding:24px"><svg viewBox="-12 -12 124 124" width="220" height="220" style="display:block"><path d="{{ p.conv }}" fill="#171A19"></path><sc-if value="{{ showConstruction }}" hint-placeholder-val="{{ true }}"><path d="{{ p.convGuides }}" fill="none" stroke="#7D8B78" stroke-width=".6"></path></sc-if></svg></div>
+      <span style="font-size:13px;line-height:1.5;color:#3D413F;padding:0 14px 14px;text-wrap:pretty">Wedge is 36 wide at the top, 12 at the base, and 50 deep (half the square), so its sides run at 13.5°. Joints and line are 7 units. Optically, the line is centred on the wedge, not the square.</span>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div style="background:#FFFFFF;border:1px solid #D9D6CE;flex:1;display:grid;place-items:center;padding:32px;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F">Horizontal</span><div style="display:flex;align-items:center;gap:18px"><svg viewBox="0 0 100 100" width="48" height="48"><path d="{{ p.conv }}" fill="#000000"></path></svg><span style="font-weight:600;font-size:64px;letter-spacing:-.045em;line-height:.8;color:#000000">hary</span></div></div>
+      <div style="background:#000000;flex:1;display:grid;place-items:center;padding:32px;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#B9BCB8">Reverse</span><div style="display:flex;align-items:center;gap:18px"><svg viewBox="0 0 100 100" width="48" height="48"><path d="{{ p.conv }}" fill="#FFFFFF"></path></svg><span style="font-weight:600;font-size:64px;letter-spacing:-.045em;line-height:.8;color:#FFFFFF">hary</span></div></div>
+      <div style="background:#FFFFFF;border:1px solid #D9D6CE;display:flex;align-items:flex-end;gap:18px;padding:16px 14px"><svg viewBox="0 0 100 100" width="48" height="48"><path d="{{ p.conv }}" fill="#000000"></path></svg><svg viewBox="0 0 100 100" width="32" height="32"><path d="{{ p.conv }}" fill="#000000"></path></svg><svg viewBox="0 0 100 100" width="24" height="24"><path d="{{ p.convSmall }}" fill="#000000"></path></svg><svg viewBox="0 0 100 100" width="16" height="16"><path d="{{ p.convSmall }}" fill="#000000"></path></svg><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F;margin-left:auto">Small cut ≤ 24 px</span></div>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px;font-size:15px;line-height:1.6;color:#2B2F2D;border-top:1px solid #171A19;padding-top:20px">
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-weight:600">Why R3 still leads (63/80)</span><span style="text-wrap:pretty">It's the only refinement that keeps the keystone's logic and also adds the brand promise: convergence to clarity. It has no arch, no ground line and no building silhouette, so it reads as a confident abstract square with one exact decision in it.</span></div>
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-weight:600">Weaknesses I'm not hiding</span><span style="text-wrap:pretty">In its normal orientation, the cut reads as a Y. That's a real problem: next to the wordmark, the lockup can read as "Yhary", and Y-in-a-square marks already exist, so it needs a trademark search. I've lowered its distinctiveness and industry-safety scores to 6. It leads by only 4 points. The next step is to reduce the Y reading: a shorter line, or a wider wedge, so the V dominates. The joints also still need a small-size cut, and it should never be used in outline form.</span></div>
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-weight:600">Runner-up: R2 Locked H (58)</span><span style="text-wrap:pretty">This is the clearest H relationship: the keystone is the crossbar. But a positive H shape lands close to hospital and hotel signage, and at 16 px it falls back to a plain H. Keep it as a reference, not the mark.</span></div>
+  </div>
+</section>
+
+<!-- ROUND 2 -->
+<section id="round-2" data-screen-label="R2 Keystone" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:72px">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px;align-items:end">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Round 2 · Intelligent and capable</span>
+      <h2 style="margin:0;font-weight:500;font-size:clamp(48px,7vw,96px);letter-spacing:-.04em;line-height:.92">Intelligence is knowing which piece matters.</h2>
+    </div>
+    <p style="margin:0;font-size:clamp(20px,2vw,24px);line-height:1.35;letter-spacing:-.01em;color:#2B2F2D;text-wrap:pretty">Capability is making it hold. In this round the initial is gone. The threshold stays, and the mark now shows understanding, not the name.</p>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:20px">
+    <span style="font-size:22px;font-weight:500;letter-spacing:-.01em">What the reference marks teach</span>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+      <sc-for list="{{ lessons }}" as="l" hint-placeholder-count="5">
+        <div style="background:#FFFFFF;padding:22px;display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F">{{ l.ref }}</span>
+          <span style="font-size:16px;font-weight:500;line-height:1.3;text-wrap:pretty">{{ l.lesson }}</span>
+          <span style="font-size:13px;line-height:1.5;color:#3D413F;text-wrap:pretty">{{ l.apply }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <span style="font-size:22px;font-weight:500;letter-spacing:-.01em">The idea: the keystone</span>
+      <span style="font-size:15px;line-height:1.6;color:#2B2F2D;text-wrap:pretty">An arch is the most economical structure ever built. It stands through compression alone, with no excess material: a building that literally does without the unnecessary. But it only stands once the keystone is set, the one piece that locks every other piece in place.</span>
+      <span style="font-size:15px;line-height:1.6;color:#2B2F2D;text-wrap:pretty">That's Hary. It understands how a business is put together (the arch), finds the one thing that makes it work (the keystone), and opens a way forward (the passage).</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="background:#FFFFFF;border:1px solid #D9D6CE;aspect-ratio:1;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="56%"><path d="{{ p.solid }}" fill="#171A19"></path></svg></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F">1 · Understand</span><span style="font-size:13px;line-height:1.45;color:#3D413F">The challenge as it stands: solid and closed.</span></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="background:#FFFFFF;border:1px solid #D9D6CE;aspect-ratio:1;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="56%"><path d="{{ p.archBlock }}" fill="#171A19"></path></svg></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F">2 · Find a way</span><span style="font-size:13px;line-height:1.45;color:#3D413F">An opening. On its own it's just any doorway.</span></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><div style="background:#171A19;aspect-ratio:1;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="56%"><path d="{{ p.mark }}" fill="#F3F1EB"></path></svg></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F;color:#171A19">3 · Make it hold</span><span style="font-size:13px;line-height:1.45;color:#171A19">The keystone is set. It's now Hary's.</span></div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:20px">
+    <span style="font-size:22px;font-weight:500;letter-spacing:-.01em">Round 2 concepts: none built on the initial</span>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+      <sc-for list="{{ r2 }}" as="c" hint-placeholder-count="5">
+        <div style="background:{{ c.bg }};display:flex;flex-direction:column">
+          <div style="height:200px;display:grid;place-items:center;position:relative">
+            <span style="position:absolute;top:14px;left:14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500">{{ c.id }}</span>
+            <span style="position:absolute;top:14px;right:14px;font-family:'JetBrains Mono',monospace;font-size:12px">{{ c.total }}</span>
+            <svg viewBox="0 0 100 100" width="84" height="84" style="display:block;overflow:visible"><path d="{{ c.d }}" fill="#171A19"></path></svg>
+          </div>
+          <div style="padding:0 18px 20px;display:flex;flex-direction:column;gap:6px">
+            <span style="font-size:16px;font-weight:500">{{ c.name }}</span>
+            <span style="font-size:13px;line-height:1.5;color:#3D413F;text-wrap:pretty">{{ c.idea }}</span>
+            <span style="font-size:13px;line-height:1.5;color:#5E625F;text-wrap:pretty"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase">Critique · </span>{{ c.note }}</span>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+    <span style="font-size:13px;color:#5E625F">Scores use the same weighted criteria as Round 1 (out of 100).</span>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;align-items:stretch">
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:12px">K1 · REFINED</span>
+      <span style="font-size:26px;font-weight:500;letter-spacing:-.015em">Keystone: construction</span>
+      <span style="font-size:14px;line-height:1.55;color:#2B2F2D;border-top:1px solid #D9D6CE;padding-top:8px;text-wrap:pretty">Arch radius 22, centred at 60, so the crown sits at 38 and the pillars are 28 wide. That gives a 2:3 relationship between the mass above the crown and the opening.</span>
+      <span style="font-size:14px;line-height:1.55;color:#2B2F2D;border-top:1px solid #D9D6CE;padding-top:8px;text-wrap:pretty">The keystone's sides run along radii of the arch, 14° from vertical, exactly as a real voussoir is cut. The geometry comes from the structure, not from style.</span>
+      <span style="font-size:14px;line-height:1.55;color:#2B2F2D;border-top:1px solid #D9D6CE;padding-top:8px;text-wrap:pretty">The joints are 6 units, the thinnest cut that still reads at 32 px. Below that, a dedicated small-size version opens them to 10 units, the same optical correction Rand applied to IBM's stripes.</span>
+    </div>
+    <div style="border:1px solid #D9D6CE;background:#FFFFFF;display:flex;flex-direction:column">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F;padding:12px 14px">Construction</span>
+      <div style="flex:1;display:grid;place-items:center;padding:24px"><svg viewBox="-12 -12 124 124" width="200" height="200" style="display:block"><path d="{{ p.mark }}" fill="#171A19"></path><sc-if value="{{ showConstruction }}" hint-placeholder-val="{{ true }}"><path d="{{ p.keyGuides }}" fill="none" stroke="#7D8B78" stroke-width=".6"></path></sc-if></svg></div>
+    </div>
+    <div style="border:1px solid #D9D6CE;background:#FFFFFF;display:flex;flex-direction:column">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F;padding:12px 14px">Size versions · 64 / 32 / 24 / 16 px</span>
+      <div style="flex:1;display:flex;align-items:flex-end;justify-content:center;gap:22px;padding:24px">
+        <svg viewBox="0 0 100 100" width="64" height="64"><path d="{{ p.mark }}" fill="#171A19"></path></svg>
+        <svg viewBox="0 0 100 100" width="32" height="32"><path d="{{ p.mark }}" fill="#171A19"></path></svg>
+        <svg viewBox="0 0 100 100" width="24" height="24"><path d="{{ p.markSmall }}" fill="#171A19"></path></svg>
+        <svg viewBox="0 0 100 100" width="16" height="16"><path d="{{ p.markSmall }}" fill="#171A19"></path></svg>
+      </div>
+      <span style="font-size:13px;line-height:1.5;color:#3D413F;padding:0 14px 14px">From 24 px down, use the small-size version with wider joints.</span>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:12px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid #171A19;padding-bottom:12px">
+      <span style="font-size:28px;font-weight:500;letter-spacing:-.015em">K1 — Keystone identity</span>
+      <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">RECOMMENDED · 82.0 · SUPERSEDES F1</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px">
+      <div style="background:#FFFFFF;border:1px solid #D9D6CE;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F">Black on white</span><svg viewBox="0 0 100 100" width="40%"><path d="{{ p.mark }}" fill="#000000"></path></svg></div>
+      <div style="background:#000000;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#B9BCB8">White on black</span><svg viewBox="0 0 100 100" width="40%"><path d="{{ p.mark }}" fill="#FFFFFF"></path></svg></div>
+      <div style="background:#7D8B78;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#171A19">Charcoal on sage</span><svg viewBox="0 0 100 100" width="40%"><path d="{{ p.mark }}" fill="#171A19"></path></svg></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:12px">
+      <div style="background:#F3F1EB;border:1px solid #D9D6CE;min-height:240px;display:grid;place-items:center;position:relative;padding:48px 24px"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5E625F">Horizontal · primary</span><div style="display:flex;align-items:center;gap:20px"><svg viewBox="0 0 100 100" width="54" height="54"><path d="{{ p.mark }}" fill="#171A19"></path></svg><span style="font-weight:600;font-size:72px;letter-spacing:-.045em;line-height:.8">hary</span></div></div>
+      <div style="background:#171A19;min-height:240px;display:grid;place-items:center;position:relative;padding:48px 24px"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#B9BCB8">Stacked · reverse</span><div style="display:flex;flex-direction:column;align-items:center;gap:18px"><svg viewBox="0 0 100 100" width="62" height="62"><path d="{{ p.mark }}" fill="#F3F1EB"></path></svg><span style="font-weight:600;font-size:46px;letter-spacing:-.045em;line-height:.8;color:#F3F1EB">hary</span></div></div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;border-top:1px solid #171A19">
+    <span style="font-size:20px;font-weight:500;padding:16px 0">Why it reads as intelligent and capable</span>
+    <sc-for list="{{ k1why }}" as="w" hint-placeholder-count="5">
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px;padding:12px 0;border-top:1px solid #D9D6CE;font-size:15px;line-height:1.5"><span style="font-weight:500">{{ w.k }}</span><span style="color:#3D413F;text-wrap:pretty">{{ w.v }}</span></div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- 01 STRATEGY -->
+<section data-screen-label="01 Strategy" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:48px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">01 — Phase 1 · Conceptual exploration</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">The idea comes from the tagline, not the service list.</h2>
+    <p style="margin:0;font-size:18px;line-height:1.55;color:#3D413F;text-wrap:pretty">Hary's services will change; its stance won't. "Build without the unnecessary" describes a method: start with what's there, take away what doesn't serve, keep what's left. That's subtraction, and subtraction can be drawn. Every concept below is judged on whether its geometry actually does this, or only claims to.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px">
+    <sc-for list="{{ directions }}" as="d" hint-placeholder-count="3">
+      <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:28px;display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+          <span style="font-size:24px;font-weight:500;letter-spacing:-.015em">{{ d.name }}</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">DIR {{ d.letter }}</span>
+        </div>
+        <sc-for list="{{ d.rows }}" as="r" hint-placeholder-count="7">
+          <div style="display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;font-size:14px;line-height:1.5;border-top:1px solid #ECE9E2;padding-top:10px">
+            <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#5E625F;padding-top:2px">{{ r.k }}</span>
+            <span style="color:#2B2F2D;text-wrap:pretty">{{ r.v }}</span>
+          </div>
+        </sc-for>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- 02 CONCEPTS -->
+<section data-screen-label="02 Concepts" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:48px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">02 — Phase 2 · Visual concept generation</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Nine concepts, black on ivory.</h2>
+    <p style="margin:0;font-size:18px;line-height:1.55;color:#3D413F;text-wrap:pretty">All drawn on the same 100-unit square so weight and silhouette compare directly. Every concept is a single flat shape with no strokes. The critique under each one is honest.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1px;background:#D9D6CE;border:1px solid #D9D6CE">
+    <sc-for list="{{ concepts }}" as="c" hint-placeholder-count="9">
+      <div style="background:#F3F1EB;display:flex;flex-direction:column">
+        <div style="height:260px;display:grid;place-items:center;position:relative">
+          <span style="position:absolute;top:16px;left:16px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500">{{ c.id }}</span>
+          <svg viewBox="0 0 100 100" width="104" height="104" style="display:block"><path d="{{ c.d }}" fill="#171A19" fill-rule="evenodd"></path></svg>
+        </div>
+        <div style="padding:0 20px 22px;display:flex;flex-direction:column;gap:6px">
+          <span style="font-size:17px;font-weight:500">{{ c.name }}</span>
+          <span style="font-size:14px;line-height:1.5;color:#3D413F;text-wrap:pretty">{{ c.idea }}</span>
+          <span style="font-size:13px;line-height:1.5;color:#5E625F;text-wrap:pretty"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase">Critique · </span>{{ c.note }}</span>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- 03 EVALUATION -->
+<section data-screen-label="03 Evaluation" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:40px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">03 — Phase 3 · Evaluation</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Weighted scoring, then judgement.</h2>
+  </div>
+  <div style="overflow-x:auto;border:1px solid #D9D6CE;background:#FFFFFF">
+    <div style="min-width:860px">
+      <div style="display:grid;grid-template-columns:56px minmax(180px,1.6fr) repeat(6,minmax(0,1fr)) 90px;gap:0;font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#5E625F;border-bottom:1px solid #D9D6CE">
+        <span style="padding:14px 12px"></span><span style="padding:14px 12px">Concept</span>
+        <span style="padding:14px 8px">Distinct. 20</span><span style="padding:14px 8px">Concept 20</span><span style="padding:14px 8px">Simplicity 15</span><span style="padding:14px 8px">Timeless 15</span><span style="padding:14px 8px">Versatile 15</span><span style="padding:14px 8px">Craft 15</span><span style="padding:14px 12px;text-align:right">/100</span>
+      </div>
+      <sc-for list="{{ evalRows }}" as="e" hint-placeholder-count="9">
+        <div style="display:grid;grid-template-columns:56px minmax(180px,1.6fr) repeat(6,minmax(0,1fr)) 90px;align-items:center;border-bottom:1px solid #ECE9E2;font-size:15px;background:{{ e.bg }}">
+          <span style="padding:10px 12px"><svg viewBox="0 0 100 100" width="26" height="26" style="display:block"><path d="{{ e.d }}" fill="#171A19" fill-rule="evenodd"></path></svg></span>
+          <span style="padding:10px 12px;display:flex;gap:10px;align-items:baseline"><span style="font-family:'JetBrains Mono',monospace;font-size:12px">{{ e.id }}</span><span>{{ e.name }}</span></span>
+          <sc-for list="{{ e.s }}" as="v" hint-placeholder-count="6"><span style="padding:10px 8px;font-variant-numeric:tabular-nums">{{ v }}</span></sc-for>
+          <span style="padding:10px 12px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums">{{ e.total }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px;font-size:15px;line-height:1.6;color:#2B2F2D">
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-weight:600">B2 leads clearly (85).</span><span style="text-wrap:pretty">It's the only concept that does three things at once: it reads as an H, it contains a passage, and it's made by subtraction. The tagline describes the construction method, so the idea doesn't need explaining afterwards.</span></div>
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-weight:600">A3 and B1 rank 3rd and 4th but don't advance.</span><span style="text-wrap:pretty">B2 is literally B1's notch combined with A3's arch. Refining either parent would just be refining B2 a second time. The third finalist slot goes to the strongest idea that's genuinely different: C3.</span></div>
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-weight:600">Rejected outright: C2, B3, A1.</span><span style="text-wrap:pretty">C2 is the overlapping-shapes formula used by countless payments and SaaS brands. B3's 4-unit offset is invisible at favicon size, so its idea disappears exactly where the mark is used most. A1 reads as a pause button.</span></div>
+  </div>
+</section>
+
+<!-- 04 REFINEMENT -->
+<section data-screen-label="04 Refinement" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:48px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">04 — Phase 4 · Refinement</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Proportion, weight, and the removal test.</h2>
+  </div>
+  <sc-for list="{{ finalists }}" as="f" hint-placeholder-count="3">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;align-items:stretch">
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:12px">{{ f.n }} · from {{ f.id }}</span>
+        <span style="font-size:26px;font-weight:500;letter-spacing:-.015em">{{ f.name }}</span>
+        <sc-for list="{{ f.notes }}" as="t" hint-placeholder-count="3"><span style="font-size:14px;line-height:1.55;color:#2B2F2D;border-top:1px solid #D9D6CE;padding-top:8px;text-wrap:pretty">{{ t }}</span></sc-for>
+      </div>
+      <div style="border:1px solid #D9D6CE;display:flex;flex-direction:column">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F;padding:12px 14px">Before</span>
+        <div style="flex:1;display:grid;place-items:center;padding:24px"><svg viewBox="0 0 100 100" width="120" height="120" style="display:block"><path d="{{ f.before }}" fill="#171A19" fill-rule="evenodd" opacity=".35"></path></svg></div>
+      </div>
+      <div style="border:1px solid #D9D6CE;background:#FFFFFF;display:flex;flex-direction:column">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;color:#5E625F;padding:12px 14px">After · construction</span>
+        <div style="flex:1;display:grid;place-items:center;padding:24px">
+          <svg viewBox="-12 -12 124 124" width="168" height="168" style="display:block">
+            <path d="{{ f.d }}" fill="#171A19" fill-rule="evenodd"></path>
+            <sc-if value="{{ showConstruction }}" hint-placeholder-val="{{ true }}"><path d="{{ f.guides }}" fill="none" stroke="#7D8B78" stroke-width=".6"></path></sc-if>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </sc-for>
+  <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:28px;display:flex;flex-direction:column;gap:24px">
+    <span style="font-size:20px;font-weight:500">Removal test: F1</span>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px">
+      <div style="display:flex;flex-direction:column;gap:12px"><svg viewBox="0 0 100 100" width="72" height="72"><path d="{{ p.onlyArch }}" fill="#171A19"></path></svg><span style="font-size:14px;line-height:1.5;color:#3D413F">Remove the notch: a doorway. The passage is there, but there's no H and no name.</span></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><svg viewBox="0 0 100 100" width="72" height="72"><path d="{{ p.onlyNotch }}" fill="#171A19"></path></svg><span style="font-size:14px;line-height:1.5;color:#3D413F">Remove the arch: a notched block. Structure without any way through.</span></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><svg viewBox="0 0 100 100" width="72" height="72"><path d="{{ p.b1 }}" fill="#171A19"></path></svg><span style="font-size:14px;line-height:1.5;color:#3D413F">Square both cuts: a generic H block. This is what most companies would ship.</span></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><svg viewBox="0 0 100 100" width="72" height="72"><path d="{{ p.win }}" fill="#171A19"></path></svg><span style="font-size:14px;line-height:1.5;color:#171A19;font-weight:500">Both cuts, one of each kind: the minimum. Nothing else can be removed.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 FINALISTS -->
+<section data-screen-label="05 Finalists" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:64px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">05 — Phase 5 · Finalist identities</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Three finalists, shown as full systems.</h2>
+  </div>
+  <sc-for list="{{ finalists }}" as="f" hint-placeholder-count="3">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid #171A19;padding-bottom:12px">
+        <span style="font-size:28px;font-weight:500;letter-spacing:-.015em">{{ f.n }} — {{ f.name }}</span>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">{{ f.verdict }}</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px">
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">SYMBOL · BLACK ON WHITE</span><svg viewBox="0 0 100 100" width="40%" style="display:block"><path d="{{ f.d }}" fill="#000000" fill-rule="evenodd"></path></svg></div>
+        <div style="background:#000000;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#B9BCB8">WHITE ON BLACK</span><svg viewBox="0 0 100 100" width="40%" style="display:block"><path d="{{ f.d }}" fill="#FFFFFF" fill-rule="evenodd"></path></svg></div>
+        <div style="background:#7D8B78;aspect-ratio:1;display:grid;place-items:center;position:relative"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#171A19">COLOUR · CHARCOAL ON SAGE</span><svg viewBox="0 0 100 100" width="40%" style="display:block"><path d="{{ f.d }}" fill="#171A19" fill-rule="evenodd"></path></svg></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:12px">
+        <div style="background:#F3F1EB;border:1px solid #D9D6CE;min-height:240px;display:grid;place-items:center;position:relative;padding:48px 24px"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">HORIZONTAL · PRIMARY</span>
+          <div style="display:flex;align-items:center;gap:20px"><svg viewBox="0 0 100 100" width="52" height="52" style="display:block"><path d="{{ f.d }}" fill="#171A19" fill-rule="evenodd"></path></svg><span style="font-weight:600;font-size:72px;letter-spacing:-.045em;line-height:.8">hary</span></div>
+        </div>
+        <div style="background:#171A19;min-height:240px;display:grid;place-items:center;position:relative;padding:48px 24px"><span style="position:absolute;top:12px;left:14px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#B9BCB8">STACKED · REVERSE</span>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:18px"><svg viewBox="0 0 100 100" width="60" height="60" style="display:block"><path d="{{ f.d }}" fill="#F3F1EB" fill-rule="evenodd"></path></svg><span style="font-weight:600;font-size:46px;letter-spacing:-.045em;line-height:.8;color:#F3F1EB">hary</span></div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px">
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:16px 14px;display:flex;flex-direction:column;gap:16px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">FAVICON · 48 / 32 / 24 / 16 PX</span>
+          <div style="display:flex;align-items:flex-end;gap:20px"><svg viewBox="0 0 100 100" width="48" height="48"><path d="{{ f.d }}" fill="#171A19" fill-rule="evenodd"></path></svg><svg viewBox="0 0 100 100" width="32" height="32"><path d="{{ f.d }}" fill="#171A19" fill-rule="evenodd"></path></svg><svg viewBox="0 0 100 100" width="24" height="24"><path d="{{ f.d }}" fill="#171A19" fill-rule="evenodd"></path></svg><svg viewBox="0 0 100 100" width="16" height="16"><path d="{{ f.d }}" fill="#171A19" fill-rule="evenodd"></path></svg></div>
+          <span style="font-size:13px;line-height:1.5;color:#3D413F">{{ f.small }}</span>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:16px 14px;display:flex;flex-direction:column;gap:16px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">APP ICON</span>
+          <div style="display:flex;align-items:center;gap:16px"><div style="width:76px;height:76px;border-radius:18px;background:#171A19;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="40" height="40"><path d="{{ f.d }}" fill="#F3F1EB" fill-rule="evenodd"></path></svg></div><div style="width:76px;height:76px;border-radius:18px;background:#F3F1EB;border:1px solid #D9D6CE;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="40" height="40"><path d="{{ f.d }}" fill="#171A19" fill-rule="evenodd"></path></svg></div></div>
+        </div>
+        <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:16px 14px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">TYPOGRAPHY</span>
+          <span style="font-weight:600;font-size:40px;letter-spacing:-.045em;line-height:1">hary</span>
+          <span style="font-size:13px;line-height:1.5;color:#3D413F">Wordmark: Instrument Sans SemiBold, lowercase, tracking −45. Text: Instrument Sans 400/500. Labels: JetBrains Mono.</span>
+        </div>
+      </div>
+    </div>
+  </sc-for>
+</section>
+
+<!-- 06 RECOMMENDATION -->
+<section data-screen-label="06 Recommendation" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:48px">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:center">
+    <div style="background:#171A19;aspect-ratio:1;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="46%" style="display:block"><path d="{{ p.win }}" fill="#F3F1EB"></path></svg></div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">06 — Recommendation</span>
+      <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Round 1 pick: F1, the Threshold H. Superseded by <a href="#round-2">K1 Keystone</a>.</h2>
+      <p style="margin:0;font-size:18px;line-height:1.55;color:#2B2F2D;text-wrap:pretty">It's the only finalist where the brand idea and the construction are the same thing. You start with a solid block, and only two cuts are made. The square cut forms the H, which is the name. The arched cut forms the passage, which is the promise. It isn't tied to any technology, service category, or trend, so it will still make sense if Hary moves into areas that don't exist yet.</p>
+      <p style="margin:0;font-size:15px;line-height:1.55;color:#5E625F;text-wrap:pretty">F2 is the more striking image, but it says "corner" and "orbit" before it says Hary, and it has no letter to anchor recognition. F3 is well organised but looks like a dashboard icon. It's a good secondary pattern, not a symbol.</p>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:0;border-top:1px solid #171A19">
+    <span style="font-size:20px;font-weight:500;padding:16px 0">Final creative test</span>
+    <sc-for list="{{ tests }}" as="t" hint-placeholder-count="10">
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1.3fr);gap:20px;padding:12px 0;border-top:1px solid #D9D6CE;font-size:15px;line-height:1.5">
+        <span>{{ t.q }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;padding-top:3px">{{ t.a }}</span><span style="color:#3D413F;text-wrap:pretty">{{ t.why }}</span>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<!-- 07 APPLICATIONS -->
+<section data-screen-label="07 Applications" style="padding:96px 0;border-bottom:1px solid #D9D6CE;display:flex;flex-direction:column;gap:40px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">07 — Application testing</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">Flat artwork, everyday contexts.</h2>
+    <p style="margin:0;font-size:16px;line-height:1.55;color:#5E625F">Colour territory shown: {{ t.label }}. You can switch it in Tweaks.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:20px">
+
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">01 WEBSITE HEADER</span>
+      <div style="background:{{ t.ground }};border:1px solid #D9D6CE;aspect-ratio:16/10;display:flex;flex-direction:column;overflow:hidden">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid rgba(23,26,25,.1)">
+          <div style="display:flex;align-items:center;gap:9px"><svg viewBox="0 0 100 100" width="20" height="20"><path d="{{ p.mark }}" fill="{{ t.ink }}"></path></svg><span style="font-weight:600;font-size:26px;letter-spacing:-.045em;line-height:.8;color:{{ t.ink }}">hary</span></div>
+          <div style="display:flex;gap:20px;font-size:13px;color:{{ t.ink }}"><span>Needs</span><span>How it works</span><span>About</span></div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:24px">
+          <span style="font-size:clamp(26px,3.4vw,40px);font-weight:500;letter-spacing:-.025em;line-height:1.05;max-width:16ch;color:{{ t.ink }}">Have a business problem? Talk to Hary.</span>
+          <span style="font-size:14px;color:{{ t.ink }};opacity:.75;max-width:40ch">A smarter way to figure things out, find solutions and move forward.</span>
+          <span style="align-self:flex-start;background:{{ t.ink }};color:{{ t.ground }};font-size:13px;font-weight:500;padding:10px 16px">Start with your problem</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">02 BROWSER FAVICON</span>
+      <div style="background:#E4E2DC;border:1px solid #D9D6CE;aspect-ratio:16/10;display:flex;flex-direction:column;overflow:hidden">
+        <div style="display:flex;align-items:flex-end;gap:2px;padding:10px 10px 0">
+          <div style="background:#FFFFFF;border-radius:8px 8px 0 0;padding:9px 14px;display:flex;align-items:center;gap:8px;font-size:12px;width:230px"><svg viewBox="0 0 100 100" width="16" height="16"><path d="{{ p.markSmall }}" fill="#171A19"></path></svg><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Hary — Build without the unnecessary</span></div>
+          <div style="padding:9px 14px;display:flex;align-items:center;gap:8px;font-size:12px;color:#5E625F;width:180px"><span style="width:16px;height:16px;border-radius:3px;background:#C9C6BE"></span><span>Inbox</span></div>
+        </div>
+        <div style="background:#FFFFFF;padding:10px 14px"><div style="background:#F1F0EC;border-radius:16px;padding:7px 14px;font-size:12px;color:#3D413F">thishary.xyz</div></div>
+        <div style="flex:1;background:#FFFFFF;display:grid;place-items:center;border-top:1px solid #ECE9E2"><div style="display:flex;align-items:flex-end;gap:28px"><svg viewBox="0 0 100 100" width="32" height="32"><path d="{{ p.mark }}" fill="#171A19"></path></svg><svg viewBox="0 0 100 100" width="16" height="16"><path d="{{ p.mark }}" fill="#171A19"></path></svg><svg viewBox="0 0 100 100" width="16" height="16" style="background:#171A19"><path d="{{ p.mark }}" fill="#F3F1EB" transform="translate(15 15) scale(.7)"></path></svg></div></div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">03 MOBILE APP ICON</span>
+      <div style="background:#2B2F2D;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden">
+        <div style="display:grid;grid-template-columns:repeat(4,64px);gap:22px 20px">
+          <div style="width:64px;height:64px;border-radius:15px;background:#4A4E4C"></div><div style="width:64px;height:64px;border-radius:15px;background:#4A4E4C"></div><div style="width:64px;height:64px;border-radius:15px;background:#4A4E4C"></div><div style="width:64px;height:64px;border-radius:15px;background:#4A4E4C"></div>
+          <div style="width:64px;height:64px;border-radius:15px;background:#4A4E4C"></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:64px;height:64px;border-radius:15px;background:{{ t.ink }};display:grid;place-items:center"><svg viewBox="0 0 100 100" width="32" height="32"><path d="{{ p.mark }}" fill="{{ t.ground }}"></path></svg></div></div>
+          <div style="width:64px;height:64px;border-radius:15px;background:#4A4E4C"></div><div style="width:64px;height:64px;border-radius:15px;background:#4A4E4C"></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">04 SOCIAL PROFILE</span>
+      <div style="background:#FFFFFF;border:1px solid #D9D6CE;aspect-ratio:16/10;display:flex;flex-direction:column;overflow:hidden">
+        <div style="height:42%;background:{{ t.accent }};display:flex;align-items:flex-end;justify-content:flex-end;padding:14px 18px"><span style="font-size:14px;font-weight:500;color:#171A19">Build without the unnecessary.</span></div>
+        <div style="padding:0 20px;display:flex;flex-direction:column;gap:10px">
+          <div style="width:88px;height:88px;border-radius:50%;background:{{ t.ink }};border:4px solid #FFFFFF;margin-top:-44px;display:grid;place-items:center"><svg viewBox="0 0 100 100" width="38" height="38"><path d="{{ p.mark }}" fill="{{ t.ground }}"></path></svg></div>
+          <div style="display:flex;flex-direction:column;gap:2px"><span style="font-weight:600;font-size:17px">Hary</span><span style="font-size:13px;color:#5E625F">@thishary · Business problem-solving</span></div>
+          <span style="font-size:14px;color:#2B2F2D;max-width:44ch">Understand the challenge. Find what makes sense. Move forward with confidence.</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">05 BUSINESS PRESENTATION</span>
+      <div style="background:{{ t.ink }};aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:space-between;padding:28px 32px;overflow:hidden">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:{{ t.ground }};opacity:.7">03 / What we help you accomplish</span>
+        <div style="display:flex;flex-direction:column;gap:14px"><span style="font-size:clamp(24px,3vw,36px);font-weight:500;letter-spacing:-.025em;line-height:1.05;color:{{ t.ground }}">Seven needs. Four functions.</span>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;font-size:12px;color:{{ t.ground }}"><span style="border-top:2px solid {{ t.accent }};padding-top:8px">Create value</span><span style="border-top:2px solid {{ t.accent }};padding-top:8px">Reach people</span><span style="border-top:2px solid {{ t.accent }};padding-top:8px">Earn trust</span><span style="border-top:2px solid {{ t.accent }};padding-top:8px">Sustain value</span></div></div>
+        <div style="display:flex;justify-content:space-between;align-items:center"><svg viewBox="0 0 100 100" width="18" height="18"><path d="{{ p.mark }}" fill="{{ t.ground }}"></path></svg><span style="font-size:11px;color:{{ t.ground }};opacity:.7">thishary.xyz</span></div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">06 DOCUMENT HEADER</span>
+      <div style="background:#E4E2DC;aspect-ratio:16/10;display:flex;justify-content:center;padding-top:28px;overflow:hidden">
+        <div style="background:#FFFFFF;width:72%;padding:30px 34px;display:flex;flex-direction:column;gap:18px">
+          <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #171A19;padding-bottom:14px"><div style="display:flex;align-items:center;gap:7px"><svg viewBox="0 0 100 100" width="14" height="14"><path d="{{ p.mark }}" fill="#171A19"></path></svg><span style="font-weight:600;font-size:19px;letter-spacing:-.045em;line-height:.8">hary</span></div><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#5E625F">BUSINESS BRIEF · 2026</span></div>
+          <span style="font-size:22px;font-weight:500;letter-spacing:-.02em">1. Business overview</span>
+          <div style="display:flex;flex-direction:column;gap:7px"><div style="height:6px;background:#E4E2DC;width:100%"></div><div style="height:6px;background:#E4E2DC;width:94%"></div><div style="height:6px;background:#E4E2DC;width:97%"></div><div style="height:6px;background:#E4E2DC;width:60%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">07 STATIONERY · BUSINESS CARD</span>
+      <div style="background:#D9D6CE;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;gap:20px;padding:20px;flex-wrap:wrap;overflow:hidden">
+        <div style="width:220px;aspect-ratio:85/55;background:{{ t.ink }};display:grid;place-items:center"><svg viewBox="0 0 100 100" width="40" height="40"><path d="{{ p.mark }}" fill="{{ t.ground }}"></path></svg></div>
+        <div style="width:220px;aspect-ratio:85/55;background:#FFFFFF;padding:16px;display:flex;flex-direction:column;justify-content:space-between">
+          <div style="display:flex;align-items:center;gap:6px"><svg viewBox="0 0 100 100" width="11" height="11"><path d="{{ p.mark }}" fill="#171A19"></path></svg><span style="font-weight:600;font-size:15px;letter-spacing:-.045em;line-height:.8">hary</span></div>
+          <div style="display:flex;flex-direction:column;gap:2px;font-size:9px;line-height:1.4"><span style="font-weight:600;font-size:10px">Name Surname</span><span style="color:#5E625F">Founder</span><span style="color:#5E625F">hello@thishary.xyz · thishary.xyz</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5E625F">08 DIGITAL MARKETING · 1:1 POST</span>
+      <div style="background:#D9D6CE;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden">
+        <div style="height:86%;aspect-ratio:1;background:{{ t.accent }};padding:22px;display:flex;flex-direction:column;justify-content:space-between">
+          <svg viewBox="0 0 100 100" width="26" height="26"><path d="{{ p.mark }}" fill="#171A19"></path></svg>
+          <span style="font-size:clamp(20px,2.4vw,28px);font-weight:500;letter-spacing:-.025em;line-height:1.05;color:#171A19">Stop paying for tools that don't fix the problem.</span>
+          <span style="font-size:11px;color:#171A19">Talk to Hary · thishary.xyz</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 08 SPECS -->
+<section data-screen-label="08 Specifications" style="padding:96px 0 120px;display:flex;flex-direction:column;gap:48px">
+  <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">08 — Technical specifications</span>
+    <h2 style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);letter-spacing:-.025em;line-height:1.05">How to use the mark.</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:20px">
+    <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:20px">
+      <span style="font-size:18px;font-weight:500">Clear space</span>
+      <div style="display:grid;place-items:center;padding:12px 0">
+        <div style="padding:26px;outline:1px dashed #7D8B78;display:flex;align-items:center;gap:20px;background:rgba(125,139,120,.08)"><svg viewBox="0 0 100 100" width="52" height="52"><path d="{{ p.mark }}" fill="#171A19"></path></svg><span style="font-weight:600;font-size:72px;letter-spacing:-.045em;line-height:.8">hary</span></div>
+      </div>
+      <span style="font-size:14px;line-height:1.55;color:#3D413F">Minimum clear space on every side = <strong>x</strong>, the keystone's top width (24% of symbol height). Gap between symbol and wordmark = 0.38 × symbol height.</span>
+    </div>
+    <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:20px">
+      <span style="font-size:18px;font-weight:500">Minimum sizes</span>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:end">
+        <div style="display:flex;flex-direction:column;gap:10px"><svg viewBox="0 0 100 100" width="16" height="16"><path d="{{ p.mark }}" fill="#171A19"></path></svg><span style="font-size:13px;color:#3D413F">Symbol<br>16 px · 4 mm</span></div>
+        <div style="display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:center;gap:5px"><svg viewBox="0 0 100 100" width="14" height="14"><path d="{{ p.mark }}" fill="#171A19"></path></svg><span style="font-weight:600;font-size:19px;letter-spacing:-.045em;line-height:.8">hary</span></div><span style="font-size:13px;color:#3D413F">Horizontal<br>72 px wide · 18 mm</span></div>
+        <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-start"><div style="display:flex;flex-direction:column;align-items:center;gap:4px"><svg viewBox="0 0 100 100" width="18" height="18"><path d="{{ p.mark }}" fill="#171A19"></path></svg><span style="font-weight:600;font-size:14px;letter-spacing:-.045em;line-height:.8">hary</span></div><span style="font-size:13px;color:#3D413F">Stacked<br>40 px wide · 12 mm</span></div>
+      </div>
+      <span style="font-size:14px;line-height:1.55;color:#3D413F">Below 16 px, use the symbol only. Use the small-size version at 24 px and below. Don't redraw, rotate, add effects, or close the joints.</span>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:18px;font-weight:500">Recommended colour: Charcoal + Sage (Territory 2)</span>
+    <p style="margin:0;max-width:72ch;font-size:15px;line-height:1.55;color:#3D413F;text-wrap:pretty">Charcoal reads as intelligent and serious without the institutional coldness of navy. Ivory keeps it approachable. Sage is a calm, non-tech accent that suggests practicality and growth, without the anxiety of green-for-money or blue-for-SaaS. The logo is always solid charcoal, ivory, black, or white. Sage is only ever used as a ground, never as logo ink.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+      <sc-for list="{{ colours }}" as="c" hint-placeholder-count="4">
+        <div style="border:1px solid #D9D6CE;background:#FFFFFF;display:flex;flex-direction:column">
+          <div style="height:120px;background:{{ c.hex }}"></div>
+          <div style="padding:14px;display:flex;flex-direction:column;gap:4px;font-size:13px"><span style="font-weight:600;font-size:15px">{{ c.name }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">{{ c.hex }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">RGB {{ c.rgb }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5E625F">CMYK {{ c.cmyk }}</span><span style="color:#3D413F;margin-top:4px">{{ c.use }}</span></div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:18px;font-weight:500">Colour territories considered</span>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+      <sc-for list="{{ territories }}" as="t" hint-placeholder-count="4">
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="display:grid;grid-template-columns:2fr 1fr;height:140px;border:1px solid #D9D6CE">
+            <div style="background:{{ t.ink }};display:grid;place-items:center"><svg viewBox="0 0 100 100" width="40" height="40"><path d="{{ p.mark }}" fill="{{ t.ground }}"></path></svg></div>
+            <div style="display:grid;grid-template-rows:1fr 1fr"><div style="background:{{ t.ground }}"></div><div style="background:{{ t.accent }}"></div></div>
+          </div>
+          <span style="font-size:14px;font-weight:500">{{ t.label }}</span><span style="font-size:13px;line-height:1.5;color:#5E625F;text-wrap:pretty">{{ t.note }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px">
+    <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:14px">
+      <span style="font-size:18px;font-weight:500">Typography</span>
+      <span style="font-weight:600;font-size:64px;letter-spacing:-.045em;line-height:.9">hary</span>
+      <span style="font-size:14px;line-height:1.6;color:#3D413F;text-wrap:pretty"><strong>Wordmark:</strong> Instrument Sans SemiBold (OFL), lowercase, tracking −45. Chosen for its double-storey <em>a</em> (more considered than the single-storey a of geometric sans fonts), a compact <em>r</em> whose terminal doesn't reach into the <em>y</em>, and an <em>h</em> shoulder that echoes the arch in the symbol. For production artwork: outline the type, tighten <em>r–y</em> by −20 units, and trim the <em>r</em> terminal by 4% so the four letters sit at even optical intervals.</span>
+      <span style="font-size:14px;line-height:1.6;color:#3D413F"><strong>Text:</strong> Instrument Sans 400 / 500. <strong>Labels and data:</strong> JetBrains Mono 400.</span>
+    </div>
+    <div style="background:#FFFFFF;border:1px solid #D9D6CE;padding:24px;display:flex;flex-direction:column;gap:14px">
+      <span style="font-size:18px;font-weight:500">Vector files</span>
+      <div style="display:flex;flex-direction:column;gap:0;font-size:14px">
+        <a href="hary-symbol.svg" style="padding:10px 0;border-top:1px solid #ECE9E2">hary-symbol.svg: standalone symbol, charcoal</a>
+        <a href="hary-symbol-reverse.svg" style="padding:10px 0;border-top:1px solid #ECE9E2">hary-symbol-reverse.svg: ivory, for dark grounds</a>
+        <a href="hary-app-icon.svg" style="padding:10px 0;border-top:1px solid #ECE9E2">hary-app-icon.svg: favicon / app icon, 512 grid</a>
+        <a href="hary-horizontal.svg" style="padding:10px 0;border-top:1px solid #ECE9E2">hary-horizontal.svg: primary horizontal lockup</a>
+        <a href="hary-stacked.svg" style="padding:10px 0;border-top:1px solid #ECE9E2">hary-stacked.svg: secondary stacked lockup</a>
+      </div>
+      <span style="font-size:13px;line-height:1.5;color:#5E625F">The symbol files are pure path geometry: one closed path on a 100-unit grid. The lockups reference Instrument Sans live, so convert the type to outlines before printing.</span>
+    </div>
+  </div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;territory&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;mono&quot;,&quot;sage&quot;,&quot;navy&quot;,&quot;bronze&quot;],&quot;default&quot;:&quot;sage&quot;,&quot;tsType&quot;:&quot;'mono'|'sage'|'navy'|'bronze'&quot;,&quot;section&quot;:&quot;Applications&quot;},&quot;showConstruction&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Refinement&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const p = {
+      a1: 'M0 0H42V78H0Z M58 22H100V100H58Z',
+      a2: 'M0 0H100V100H0Z M0 54A46 46 0 0 1 46 100L62 100A62 62 0 0 0 0 38Z',
+      a2r: 'M0 0H100V100H0Z M0 60A40 40 0 0 1 40 100L58 100A58 58 0 0 0 0 42Z',
+      a3: 'M0 0H100V100H66V52A16 16 0 0 0 34 52V100H0Z',
+      b1: 'M0 0H40V36H60V0H100V100H60V64H40V100H0Z',
+      b2: 'M0 0H34V34H66V0H100V100H66V82A16 16 0 0 0 34 82V100H0Z',
+      win: 'M0 0H38V38H62V0H100V100H62V73A12 12 0 0 0 38 73V100H0Z',
+      b3: 'M0 0H30V38H48V54H30V100H0Z M70 0H100V100H70V62H52V46H70Z',
+      c1: 'M46 0A42 42 0 0 0 46 84Z M54 16A42 42 0 0 1 54 100Z',
+      c2: 'M0 42H58V100H0Z M100 36A36 36 0 1 1 28 36A36 36 0 1 1 100 36Z',
+      c3: 'M0 0H46V46H0Z M54 0H100V46H54Z M0 54H46V100H0Z M54 54H100A46 46 0 0 1 54 100Z',
+      c3r: 'M0 0H44V44H0Z M56 0H100V44H56Z M0 56H44V100H0Z M56 56H100A44 44 0 0 1 56 100Z',
+      onlyNotch: 'M0 0H38V38H62V0H100V100H0Z',
+
+      mark: 'M38.134 0H61.866L52.361 38.127A22 22 0 0 0 47.639 38.127Z M68.05 0H100V100H72V60A22 22 0 0 0 58.183 39.579Z M0 0H31.95L41.817 39.579A22 22 0 0 0 28 60V100H0Z',
+      markSmall: 'M40.19 0H59.81L50.332 38A22 22 0 0 0 49.668 38Z M70.11 0H100V100H72V60A22 22 0 0 0 60.034 40.422Z M0 0H29.89L39.966 40.422A22 22 0 0 0 28 60V100H0Z',
+      solid: 'M0 0H100V100H0Z',
+      archBlock: 'M0 0H100V100H72V60A22 22 0 0 0 28 60V100H0Z',
+      keyGuides: 'M28 -12V112 M72 -12V112 M-12 60H112 M-12 38H112 M50 60L66.35 -5.6 M50 60L33.65 -5.6 M72 60A22 22 0 0 0 28 60',
+      k2: 'M0 0H70V18A32 32 0 0 0 70 82V100H0Z M48 50A22 22 0 1 0 92 50A22 22 0 1 0 48 50Z',
+      k3: 'M58 0.64A50 50 0 1 0 58 99.36Z M66 2.63A50 50 0 0 1 66 97.37Z',
+      k4: 'M0 0H100V100H0Z M49 38A13 13 0 1 0 75 38A13 13 0 1 0 49 38Z',
+      k5: 'M0 0H46V26.34A24 24 0 0 0 26.34 46H0Z M54 0H100V46H73.66A24 24 0 0 0 54 26.34Z M100 100H54V73.66A24 24 0 0 0 73.66 54H100Z M0 100V54H26.34A24 24 0 0 0 46 73.66V100Z',
+
+      conv: 'M32 0H68L56 50H44Z M0 0H25L38.68 57H46.5V100H0Z M75 0H100V100H53.5V57H61.32Z',
+      convSmall: 'M32 0H68L56 50H44Z M0 0H21L35.64 61H44.5V100H0Z M79 0H100V100H55.5V61H64.36Z',
+      convGuides: 'M-12 50H112 M-12 57H112 M32 -12V112 M68 -12V112 M44 -12V112 M56 -12V112 M50 -12V112 M29.12 -12L59.5 114.6 M70.88 -12L40.5 114.6',
+      wsq: 'M30 0H70L58 100H42Z M0 0H23L35 100H0Z M77 0H100V100H65Z',
+      wsqS: 'M31 0H69L57 100H43Z M0 0H20L32 100H0Z M80 0H100V100H68Z',
+      lockH: 'M0 0H30V38L36 62H30V100H0Z M70 0H100V100H70V62H64L70 38Z M36 38H64L58 62H42Z',
+      heldDisc: 'M0 0H14L50 72L86 0H100V100H0Z M33 20.57A17 17 0 1 0 67 20.57A17 17 0 1 0 33 20.57Z',
+      missing: 'M0 0H32L44 50H56L68 0H100V100H0Z',
+      onlyArch: 'M0 0H100V100H62V73A12 12 0 0 0 38 73V100H0Z',
+      archVoid: 'M38 100V73A12 12 0 0 1 62 73V100Z',
+      notchVoid: 'M38 0H62V38H38Z',
+      pillars: 'M0 0H38V100H0Z M62 0H100V100H62Z'
+    };
+    const concepts = [
+      { id: 'A1', name: 'Staggered Pillars', d: p.a1, idea: 'Two blocks offset by a step; the gap between them is the way through.', note: 'Reads as a pause button. The offset is the only idea, and it\'s not enough.', s: [4,6,9,7,8,6] },
+      { id: 'A2', name: 'Curved Passage', d: p.a2, idea: 'A single curved channel cuts a solid block in two: structure, with movement passing through it.', note: 'A striking silhouette and a genuine passage. But there\'s no letter, and it risks reading as a generic "corner".', s: [7,7,7,8,7,8] },
+      { id: 'A3', name: 'Threshold', d: p.a3, idea: 'A solid block with an arched opening at its base: a doorway into the problem.', note: 'Clear and strong, but too literal on its own. A doorway, nothing more.', s: [5,7,9,8,8,7] },
+      { id: 'B1', name: 'Notched Block', d: p.b1, idea: 'An H made only by subtraction: two identical notches removed from a square.', note: 'Correct but anonymous. Dozens of construction and storage brands already use this.', s: [4,7,10,8,9,6] },
+      { id: 'B2', name: 'Structure & Passage', d: p.b2, idea: 'Subtraction H: the top cut is square (structure), the bottom cut is an arch (a way through).', note: 'The strongest idea. The draft proportions are heavy-handed: counters are too wide and the crossbar sits low.', s: [8,9,8,9,9,8] },
+      { id: 'B3', name: 'Two Halves', d: p.b3, idea: 'Two independent halves whose crossbars almost meet, slightly offset: connected but independent.', note: 'The 4-unit gap and offset disappear below 32 px, so the idea vanishes where the mark is used most.', s: [6,7,7,7,5,6] },
+      { id: 'C1', name: 'Displaced Halves', d: p.c1, idea: 'A circle split and shifted: two halves that make one whole only when read together.', note: 'Too close to yin-yang and countless "balance" marks.', s: [5,6,8,7,8,7] },
+      { id: 'C2', name: 'Union', d: p.c2, idea: 'Square (structure) and circle (knowledge) overlap; their intersection is removed.', note: 'The most generic concept here. Overlapping-shape marks are the default for payments and SaaS brands.', s: [3,5,8,6,7,6] },
+      { id: 'C3', name: 'Four Modules', d: p.c3, idea: 'A 2×2 grid of resources; one module has been resolved into a curve, the solution.', note: 'Well organised, but feels like an app-grid icon. Good as a pattern, weak as a signature.', s: [6,7,6,7,7,7] }
+    ];
+    const w = [20,20,15,15,15,15];
+    const finals = ['B2','A2','C3'];
+    const evalRows = concepts.map(c => {
+      const total = c.s.reduce((a, v, i) => a + v * w[i], 0) / 10;
+      return { ...c, total: total.toFixed(1), bg: finals.includes(c.id) ? '#F3F1EB' : '#FFFFFF', t: total };
+    }).sort((a, b) => b.t - a.t);
+
+    const finalists = [
+      { n: 'F1', id: 'B2', name: 'Threshold H', d: p.mark, before: p.b2, verdict: 'RECOMMENDED · 85.0', small: 'Both counters stay ≥ 3.8 px wide at 16 px, and the arch is still readable at 24 px. Holds up well.',
+        guides: 'M38 -12V112 M62 -12V112 M-12 38H112 M-12 61H112 M-12 73H112 M50 -12V112 M62 73A12 12 0 0 0 38 73A12 12 0 0 0 62 73',
+        notes: ['Counter narrowed from 32 to 24 units, so the two pillars carry the weight and the silhouette stays a solid block.', 'Arch radius = half the counter width (12), making it a true semicircle that sits flush with the counter walls.', 'Crossbar (23) ≈ counter width (24) for optical equality. It sits 0.5 units above centre, at the optical centre rather than the mathematical one.'] },
+      { n: 'F2', id: 'A2', name: 'Curved Passage', d: p.a2r, before: p.a2, verdict: 'FINALIST · 73.0', small: 'The 18-unit channel survives at 16 px, but the quarter-disc fragment gets lost at that size.',
+        guides: 'M0 -12V112 M-12 100H112 M40 100A40 40 0 0 0 0 60 M58 100A58 58 0 0 0 0 42 M-12 42H112 M-12 60H112',
+        notes: ['Channel widened from 16 to 18 units so it doesn\'t close up at favicon sizes.', 'Inner disc radius set to 40 (0.4 of the side) for a clear 2:3 relationship between the parts.', 'Weakness unresolved: without a letter, recognition depends entirely on years of exposure.'] },
+      { n: 'F3', id: 'C3', name: 'Four Modules', d: p.c3r, before: p.c3, verdict: 'FINALIST · 66.5', small: 'The 12-unit gutters hold at 16 px, but the curved module isn\'t distinctive at that size.',
+        guides: 'M44 -12V112 M56 -12V112 M-12 44H112 M-12 56H112 M56 56L100 100',
+        notes: ['Gutter increased from 8 to 12 units so the modules don\'t merge at small sizes.', 'The curved module stays bottom-right, the reading endpoint, so the "resolution" lands last.', 'Removal test: drop any square and the grid logic breaks. It\'s minimal, but generic.'] }
+    ];
+
+    const directions = [
+      { letter: 'A', name: 'The Abstract Pathway', rows: [
+        { k: 'Idea', v: 'There is a way through complexity. The mark is solid mass with a single, deliberate passage.' },
+        { k: 'Relation', v: 'Hary\'s job is finding the route through a crowded field of tools, advice and cost.' },
+        { k: 'Metaphor', v: 'A channel or threshold cut into stone. Architectural, not navigational.' },
+        { k: 'Construction', v: 'Square mass; one void defined by straight lines or concentric arcs.' },
+        { k: 'Negative space', v: 'The void is the subject. The positive shape is just what\'s left around it.' },
+        { k: 'Distinctive', v: 'Avoids arrows entirely. The movement is implied by an opening, not pointed to.' },
+        { k: 'Weakness', v: 'No letter, so recognition has to be earned through exposure. Risk of looking like a "corner" or a doorway.' } ] },
+      { letter: 'B', name: 'The Abstract H', rows: [
+        { k: 'Idea', v: 'The H isn\'t drawn; it\'s what\'s left once the unnecessary is removed from a block.' },
+        { k: 'Relation', v: 'A direct visual expression of "Build without the unnecessary."' },
+        { k: 'Metaphor', v: 'Subtraction. Two supports and a bridge, the most basic structure there is.' },
+        { k: 'Construction', v: 'Square with two cuts. The character of the cuts carries the meaning.' },
+        { k: 'Negative space', v: 'The counters do all the work. The mark has no outline and no added parts.' },
+        { k: 'Distinctive', v: 'Owns the initial, which speeds up recall. Distinctive only if the cuts aren\'t symmetrical.' },
+        { k: 'Weakness', v: 'Notched-block H forms already exist. It needs one clear deviation to be ownable.' } ] },
+      { letter: 'C', name: 'The Unified Form', rows: [
+        { k: 'Idea', v: 'Separate resources (knowledge, tools, people) organised into a single coherent whole.' },
+        { k: 'Relation', v: 'Hary brings scattered options together and makes them make sense.' },
+        { k: 'Metaphor', v: 'Modules, halves, and the resolution of parts into one form.' },
+        { k: 'Construction', v: 'Modular grid or paired primitives, separated by consistent gutters.' },
+        { k: 'Negative space', v: 'The gutters: separation is what makes the parts read as organised.' },
+        { k: 'Distinctive', v: 'Possible through how a single module deviates from the rest.' },
+        { k: 'Weakness', v: 'The most crowded territory. It quickly drifts into SaaS, fintech and app-grid clichés.' } ] }
+    ];
+
+    const tests = [
+      { q: 'Genuinely original?', a: 'YES*', why: 'The notched H on its own is common. Pairing a square cut with an arched cut is what makes it ownable. *Never reproduce the mark without the arch.' },
+      { q: 'Could it belong to hundreds of companies?', a: 'NO', why: 'Its meaning depends on the tagline. A competitor could draw it but couldn\'t explain it.' },
+      { q: 'Silhouette recognisable without colour?', a: 'YES', why: 'It\'s a single solid shape. It has the same read in black, white and one-colour emboss.' },
+      { q: 'Intelligence through construction?', a: 'YES', why: 'The two different cuts are a deliberate decision you can read in the mark. Restraint is what signals competence here.' },
+      { q: 'Simple without generic?', a: 'YES', why: 'One closed path and two cuts. The arch is the single deviation from the generic form.' },
+      { q: 'Real relationship to Hary?', a: 'YES', why: 'The H is the name and the arch is the way forward. Subtraction is the method.' },
+      { q: 'Relevant as Hary evolves?', a: 'YES', why: 'It references no technology, service or sector.' },
+      { q: 'Works at 16–32 px?', a: 'YES', why: 'Counters are 24% of the width, with no thin parts. The arch reads from 24 px; at 16 px it still reads as an H block.' },
+      { q: 'Premium without effects?', a: 'YES', why: 'The quality comes from proportion. It\'s flat, sharp-cornered, and confident in its weight.' },
+      { q: 'Would a studio present it as final?', a: 'YES', why: 'After the wordmark has been outlined and hand-kerned, which is the remaining production step.' }
+    ];
+
+    const colours = [
+      { name: 'Charcoal', hex: '#171A19', rgb: '23 26 25', cmyk: '12 0 4 90', use: 'Logo, primary text, dark grounds.' },
+      { name: 'Ivory', hex: '#F3F1EB', rgb: '243 241 235', cmyk: '0 1 3 5', use: 'Primary ground; reverse logo.' },
+      { name: 'Sage', hex: '#7D8B78', rgb: '125 139 120', cmyk: '10 0 14 45', use: 'Accent grounds only; never logo ink.' },
+      { name: 'White', hex: '#FFFFFF', rgb: '255 255 255', cmyk: '0 0 0 0', use: 'Documents, UI surfaces.' }
+    ];
+    const territories = [
+      { key: 'mono', label: '1 · Monochrome', ink: '#171A19', ground: '#F3F1EB', accent: '#FFFFFF', note: 'The purest option, but cold over a long period, with no accent for marketing.' },
+      { key: 'sage', label: '2 · Charcoal + Sage (recommended)', ink: '#171A19', ground: '#F3F1EB', accent: '#7D8B78', note: 'Intelligent and calm, and not tied to any sector. Gives just enough warmth.' },
+      { key: 'navy', label: '3 · Navy + Ivory', ink: '#1B2433', ground: '#F3F1EB', accent: '#8C9096', note: 'Dependable but conventional. It sits too close to banks and consultancies.' },
+      { key: 'bronze', label: '4 · Graphite + Bronze', ink: '#2A2C2B', ground: '#F3F1EB', accent: '#9A7B5A', note: 'Premium, but drifts towards luxury, which goes against "affordable".' }
+    ];
+
+    const W2=[20,20,15,15,15,15];
+    const r2 = [
+      { id:'K1', name:'Keystone', d:p.mark, s:[8,9,8,9,7,8], idea:'An arch block, and the one piece that locks it. Understands the structure, finds the piece that matters.', note:'Strongest idea and silhouette. The joints need a small-size version, so it loses a point on versatility.' },
+      { id:'K2', name:'The Fit', d:p.k2, s:[7,8,7,7,6,7], idea:'The solution takes the exact shape of the problem: a disc sitting in its own bite.', note:'Good idea, but the shape breaks out of its box and drifts toward "connector" and "plug" icons.' },
+      { id:'K3', name:'Decisive Cut', d:p.k3, s:[4,6,9,7,8,7], idea:'One cut placed exactly where it should be, not through the centre.', note:'Split circles are everywhere. Precise, but not ownable.' },
+      { id:'K4', name:'Insight Point', d:p.k4, s:[4,6,10,8,8,6], idea:'A solid block with one point found at the golden section.', note:'Reads as a hole punch or a camera. Placement alone can\'t carry the idea.' },
+      { id:'K5', name:'Found Circle', d:p.k5, s:[5,7,7,8,8,7], idea:'Four parts organised so that a circle (the answer) appears between them.', note:'Owes too much to the Chase octagon and to window icons.' }
+    ].map(c=>{ const t=c.s.reduce((a,v,i)=>a+v*W2[i],0)/10; return {...c,total:t.toFixed(1),bg:c.id==='K1'?'#FFFFFF':'#F3F1EB'}; });
+    const lessons = [
+      { ref:'Chase · Chermayeff & Geismar, 1961', lesson:'Abstraction signals confidence.', apply:'Widely described as the first entirely abstract corporate symbol. It depicts nothing, and that is the point. Hary shouldn\'t illustrate its services.' },
+      { ref:'IBM · Paul Rand, 1972', lesson:'Authority comes from structure and optical correction.', apply:'The black stripes are drawn heavier than the white so they look equal. Hary\'s joints get the same treatment at small sizes.' },
+      { ref:'Deloitte · 2003 / Accenture · 2001', lesson:'One precise gesture becomes the entire identity.', apply:'A dot and a ">" sign each carry a global firm. Hary needs one memorable detail, not several.' },
+      { ref:'Sagi Haviv · C&G&H', lesson:'Appropriate, distinctive, simple. Silhouette before colour.', apply:'If someone can describe it in one sentence or draw it from memory, it passes. "A block with an arched door and a wedge at the top."' },
+      { ref:'McKinsey · Wolff Olins, 2019', lesson:'Confidence is restraint and high contrast.', apply:'A deep colour against white to cut through noise. Hary stays with charcoal and ivory and uses sage only as a ground.' }
+    ];
+    const k1why = [
+      { k:'Understands business', v:'An arch is how real structures are engineered to carry load. The mark shows knowing how things are built, not just how they look.' },
+      { k:'Finds solutions', v:'The keystone is set apart by two precise cuts. The eye goes straight to it, the one piece that matters, picked out from the whole.' },
+      { k:'Capable', v:'76% solid mass, two load-bearing pillars, a flat top and ground line. It looks like it can carry weight.' },
+      { k:'Intelligent, not clever', v:'There\'s no hidden trick to decode. The geometry is derived (radial joints, a true semicircle), and the meaning is visible once explained.' },
+      { k:'Future-proof', v:'It references no letter, technology, sector or service. A keystone means the same thing in any category Hary moves into.' }
+    ];
+
+    const r3 = [
+      { id:'K1', name:'Keystone (baseline)', d:p.mark, ds:p.markSmall, s:[7,7,9,8,8,9,6,3], idea:'An arch block with a separated keystone.', note:'Strong idea, but the arch is a universal sign for "door". It leads the reading and drags the brand into the wrong sector.', risk:'Architecture, construction, real estate, a bank vault, a museum.' },
+      { id:'R1', name:'Wedge Square', d:p.wsq, ds:p.wsqS, s:[7,6,7,9,8,9,6,7], idea:'Pure abstraction: two halves of a square, locked by a full-height wedge.', note:'The cleanest form, but there\'s no point of decision, so it reads as stripes or a stylised V. Calm without being intelligent.', risk:'A "V" monogram, a striped textile, a stationery brand.' },
+      { id:'R2', name:'Locked H', d:p.lockH, ds:p.lockH, s:[8,7,8,7,8,8,6,6], idea:'The keystone becomes the crossbar of an H, held in place by two angled shelves.', note:'The H appears naturally, but the positive H shape is too readable, and the shelves disappear below 24 px.', risk:'Hospital or hotel signage, a helipad.' },
+      { id:'R3', name:'Convergence', d:p.conv, ds:p.convSmall, s:[9,6,9,8,9,9,7,6], idea:'The wedge is set where two sides converge, and they continue below it as one line. Options, then the right piece, then a clear way forward.', note:'Strongest overall, but upright, the V plus the line reads directly as a Y. That costs distinctiveness and needs a trademark check. Next to the wordmark it risks reading as "Yhary".', risk:'A Y monogram, Y-in-a-square marks, a collar and tie.' },
+      { id:'R4', name:'Held Disc', d:p.heldDisc, ds:p.heldDisc, s:[6,6,7,7,6,7,8,4], idea:'The wedge becomes a disc, held exactly where the options narrow.', note:'Strong at small sizes, but the disc over a V reads as a head and shoulders, or a funnel.', risk:'A user/avatar icon, a marketing funnel, ice cream.' },
+      { id:'R5', name:'Missing Piece', d:p.missing, ds:p.missing, s:[5,6,6,9,6,8,9,6], idea:'Negative keystone: the piece is absent, to be found.', note:'Simple and legible, but absence reads as broken or unfinished, which is the opposite of capable.', risk:'A cup, a bucket, a "U" monogram.' }
+    ].map(c=>({ ...c, score:c.s.reduce((a,v)=>a+v,0), bg:c.id==='R3'?'#F3F1EB':'#FFFFFF' }));
+    const r3sorted = [...r3].sort((a,b)=>b.score-a.score);
+    const tk = this.props.territory ?? 'sage';
+    const t = territories.find(x => x.key === tk) || territories[1];
+
+    return { p, r3, r3sorted, r2, lessons, k1why, concepts, evalRows, finalists, directions, tests, colours, territories, t,
+      showConstruction: this.props.showConstruction ?? true };
+  }
+}
+</script>
+</body>
+</html>

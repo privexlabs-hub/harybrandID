@@ -1,0 +1,1 @@
+Not registered. Nothing has been filed (see ../Trademark_Application). When a registration is granted, save the certificate here as HARY_Trademark_Registration_[Office]_[Number].pdf and update the legal documentation index.

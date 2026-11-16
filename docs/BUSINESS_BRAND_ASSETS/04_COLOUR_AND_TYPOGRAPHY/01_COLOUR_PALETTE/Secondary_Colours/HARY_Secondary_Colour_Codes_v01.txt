@@ -1,0 +1,14 @@
+HARY — SECONDARY & SUPPORT COLOURS
+
+SLATE  (secondary background only; never logo ink, never body text on charcoal)
+HEX  #5F6E6A
+RGB  95 110 106
+CMYK screen conversion 14 0 4 57
+
+SUPPORT NEUTRALS (UI and documents)
+Stone   #D9D6CE  rules, borders
+Mist    #ECE9E2  subtle fills
+Graphite #3D413F  secondary text on light grounds (passes 4.5:1 on Ivory and White)
+Ash     #5E625F  captions and labels on light grounds (passes 4.5:1 on White and Ivory)
+
+PANTONE: not specified yet. Match from physical swatch books during the first print proof; do not pick from screen.

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hary official document formatting guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="./doc-page.js"></script>
+<style>
+doc-page:not(:defined){visibility:hidden}
+body{margin:0;font-family:'Instrument Sans',system-ui,sans-serif;color:#171A19;-webkit-font-smoothing:antialiased}
+a{color:#171A19;text-decoration:underline;text-underline-offset:2px}
+a:hover{color:#5F6E6A}
+*{box-sizing:border-box}
+</style>
+</helmet>
+
+<doc-page size="a4" orientation="landscape">
+
+<section class="page" data-screen-label="01 Cover" style="background:#171A19;color:#F3F1EB;display:flex;flex-direction:column;justify-content:space-between;padding:16mm 18mm;position:relative;overflow:hidden">
+  <svg viewBox="0 0 100 89.31" style="position:absolute;right:-34mm;top:-26mm;width:190mm;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#5F6E6A"></path></svg>
+  <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:9pt;letter-spacing:.06em;text-transform:uppercase;color:#B9BCB8;position:relative"><span>11 Business document templates</span><span>Version 1.0 · November 2026</span></div>
+  <div style="display:flex;flex-direction:column;gap:7mm;position:relative">
+    <span style="font-size:40pt;font-weight:600;letter-spacing:-.04em;line-height:.95">Official document<br>formatting guide</span>
+    <div style="height:3pt;width:62mm;background:#F3F1EB"></div>
+    <span style="font-size:11.5pt;color:#E4E1DA">Page setup · Typography · Tables and numbers · Writing · Checklist</span>
+  </div>
+  <img src="../../02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="Hary" style="height:9mm;width:auto;align-self:flex-start;position:relative">
+</section>
+
+<section class="page" data-screen-label="02 Page setup" style="background:#F3F1EB;display:grid;grid-template-columns:1fr 1.25fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:grid;place-items:center">
+    <svg viewBox="-30 -10 270 320" style="width:96mm;height:auto">
+      <rect width="210" height="297" fill="#FFFFFF" stroke="#D9D6CE" stroke-width=".6"></rect>
+      <rect x="20" y="14" width="30" height="8" fill="#171A19"></rect><rect x="150" y="14" width="40" height="3" fill="#B9BCB8"></rect><rect x="160" y="19" width="30" height="3" fill="#B9BCB8"></rect>
+      <rect x="20" y="42" width="170" height="227" fill="none" stroke="#5F6E6A" stroke-width=".6" stroke-dasharray="3 2"></rect>
+      <rect x="20" y="50" width="90" height="9" fill="#171A19"></rect><rect x="20" y="63" width="56" height="1.2" fill="#171A19"></rect>
+      <rect x="20" y="72" width="170" height="2.5" fill="#D9D6CE"></rect><rect x="20" y="78" width="160" height="2.5" fill="#D9D6CE"></rect><rect x="20" y="84" width="150" height="2.5" fill="#D9D6CE"></rect>
+      <rect x="20" y="279" width="170" height=".5" fill="#171A19"></rect><rect x="20" y="282" width="80" height="2.5" fill="#B9BCB8"></rect><rect x="170" y="282" width="20" height="2.5" fill="#B9BCB8"></rect>
+      <text x="-4" y="160" text-anchor="end" font-family="JetBrains Mono" font-size="6" fill="#3D413F">20</text><text x="214" y="160" font-family="JetBrains Mono" font-size="6" fill="#3D413F">20</text>
+      <text x="196" y="45" font-family="JetBrains Mono" font-size="6" fill="#3D413F">42</text><text x="196" y="272" font-family="JetBrains Mono" font-size="6" fill="#3D413F">28</text>
+    </svg>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">01 Page setup</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">One frame for every document.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45">
+      <sc-for list="{{ setup }}" as="r" hint-placeholder-count="8"><div style="display:grid;grid-template-columns:32mm 1fr;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE"><span style="font-weight:600">{{ r.k }}</span><span style="color:#2B2F2D">{{ r.v }}</span></div></sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="03 Typography" style="background:#FFFFFF;display:grid;grid-template-columns:1.2fr 1fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;align-self:center">
+    <sc-for list="{{ type }}" as="t" hint-placeholder-count="7">
+      <div style="display:grid;grid-template-columns:34mm 1fr;align-items:baseline;gap:4mm;padding:3mm 0;border-bottom:.5pt solid #D9D6CE"><span style="font-family:'JetBrains Mono',monospace;font-size:7pt;color:#5E625F;line-height:1.5">{{ t.spec }}</span><span style="font-family:{{ t.ff }};font-size:{{ t.size }};font-weight:{{ t.w }};letter-spacing:{{ t.ls }};text-transform:{{ t.tt }};line-height:1.25">{{ t.sample }}</span></div>
+    </sc-for>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">02 Typography</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Instrument Sans for words. JetBrains Mono for references.</span>
+    <span style="font-size:10pt;line-height:1.55;color:#3D413F">Install both fonts free from Google Fonts. If a reader doesn't have them, Word falls back to Arial and Courier, so always send a PDF.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45">
+      <sc-for list="{{ typeRules }}" as="r" hint-placeholder-count="4"><div style="padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE">{{ r }}</div></sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="04 Tables and numbers" style="background:#F3F1EB;display:grid;grid-template-columns:1.2fr 1fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;gap:4mm;justify-content:center">
+    <div style="background:#FFFFFF;padding:8mm;display:flex;flex-direction:column">
+      <div style="display:grid;grid-template-columns:1fr 18mm 24mm 26mm;gap:3mm;padding:2.2mm 0;border-top:1.2pt solid #171A19;border-bottom:.5pt solid #D9D6CE;font-family:'JetBrains Mono',monospace;font-size:6.5pt;text-transform:uppercase;color:#5E625F"><span>Description</span><span style="text-align:right">Qty</span><span style="text-align:right">Rate</span><span style="text-align:right">Amount</span></div>
+      <sc-for list="{{ demo }}" as="d" hint-placeholder-count="3"><div style="display:grid;grid-template-columns:1fr 18mm 24mm 26mm;gap:3mm;padding:2.6mm 0;border-bottom:.5pt solid #D9D6CE;font-size:9pt"><span>{{ d.a }}</span><span style="text-align:right;font-family:'JetBrains Mono',monospace">{{ d.b }}</span><span style="text-align:right;font-family:'JetBrains Mono',monospace">{{ d.c }}</span><span style="text-align:right;font-family:'JetBrains Mono',monospace">{{ d.d }}</span></div></sc-for>
+      <div style="display:grid;grid-template-columns:1fr 26mm;gap:3mm;padding:2.6mm 0;margin-left:50%;border-top:1.2pt solid #171A19;margin-top:4mm;font-size:11pt;font-weight:600"><span>Total due</span><span style="text-align:right;font-family:'JetBrains Mono',monospace">4,350.00</span></div>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">03 Tables and numbers</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Rules, not boxes.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45">
+      <sc-for list="{{ tables }}" as="r" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:30mm 1fr;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE"><span style="font-weight:600">{{ r.k }}</span><span style="color:#2B2F2D">{{ r.v }}</span></div></sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="05 Writing and checklist" style="background:#FFFFFF;display:grid;grid-template-columns:1fr 1fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;gap:4mm">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">04 Writing</span>
+    <span style="font-size:18pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Lead with the answer.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+      <sc-for list="{{ writing }}" as="r" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:34mm 1fr;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE;font-size:9.5pt;line-height:1.45"><span style="font-weight:600">{{ r.k }}</span><span style="color:#2B2F2D">{{ r.v }}</span></div></sc-for>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:4mm">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">05 Before you send</span>
+    <span style="font-size:18pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Checklist</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+      <sc-for list="{{ checklist }}" as="c" hint-placeholder-count="9"><div style="display:grid;grid-template-columns:6mm 1fr;gap:3mm;padding:2.3mm 0;border-bottom:.5pt solid #D9D6CE;font-size:9.5pt;line-height:1.4;align-items:start"><span style="width:3.6mm;height:3.6mm;border:.6pt solid #171A19;margin-top:.4mm"></span><span>{{ c }}</span></div></sc-for>
+    </div>
+  </div>
+</section>
+
+</doc-page>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const done = () => { const d = document.querySelector('doc-page'); const s = d && d.shadowRoot && d.shadowRoot.querySelector('.sheet'); return s && s.classList.contains('paginated'); };
+    const kick = () => { const d = document.querySelector('doc-page'); if (d && d._measure) d._measure(); };
+    const start = Date.now();
+    this.pg = setInterval(() => { kick(); if (done() || Date.now() - start > 15000) clearInterval(this.pg); }, 250);
+  }
+  componentWillUnmount() { clearInterval(this.pg); }
+  renderVals() {
+    const kv = a => a.map(r => ({ k: r[0], v: r[1] }));
+    return {
+      setup: kv([['Paper', 'A4 portrait, 210 \u00d7 297 mm.'], ['Margins', '20 mm left and right; text starts 42 mm from the top and ends 28 mm from the bottom.'], ['Header', 'Logo top-left, 30 px high in Word (about 10.6 mm). Address top-right, 8 pt, Graphite.'], ['Footer', 'A thin Charcoal rule, the legal line on the left in 7 pt Ash, and "Page X of Y" on the right.'], ['Title', 'One per document: 24 pt, bold, with the Ground Line under it.'], ['Letters', 'No title. The recipient block starts at the top of the text area so it fits a C5 or DL window.'], ['Colour', 'Text Charcoal #171A19; secondary text Graphite #3D413F; labels Ash #5E625F. No other colours.'], ['File type', 'Edit in .docx; send as PDF. Never send an editable file to a client.']]),
+      type: [
+        { spec: 'TITLE · 24 PT BOLD', sample: 'Invoice', ff: "'Instrument Sans'", size: '24pt', w: 600, ls: '-.02em', tt: 'none' },
+        { spec: 'HEADING · 13 PT BOLD', sample: 'What we recommend', ff: "'Instrument Sans'", size: '13pt', w: 600, ls: '0', tt: 'none' },
+        { spec: 'BODY · 10.5 / 15 PT', sample: 'We look at how your business runs today and find what matters.', ff: "'Instrument Sans'", size: '10.5pt', w: 400, ls: '0', tt: 'none' },
+        { spec: 'SECONDARY · 10.5 PT GRAPHITE', sample: 'Supporting detail and notes.', ff: "'Instrument Sans'", size: '10.5pt', w: 400, ls: '0', tt: 'none' },
+        { spec: 'LABEL · 7.5 PT MONO CAPS', sample: 'Invoice number', ff: "'JetBrains Mono'", size: '7.5pt', w: 400, ls: '.06em', tt: 'uppercase' },
+        { spec: 'FIGURES · MONO', sample: 'HRY-0001 · 4,350.00', ff: "'JetBrains Mono'", size: '9.5pt', w: 400, ls: '0', tt: 'none' },
+        { spec: 'FOOTER · 7 PT ASH', sample: '[Hary legal entity] · [Registered number]', ff: "'Instrument Sans'", size: '7pt', w: 400, ls: '0', tt: 'none' }
+      ],
+      typeRules: ['Sentence case for titles and headings. No all-caps except mono labels.', 'Left-aligned, never justified. No underlines except links.', 'One idea per paragraph, three or four lines at most.', 'No colour, italics or bold for emphasis; restructure the sentence instead.'],
+      demo: [{ a: 'Needs assessment', b: '1', c: '1,200.00', d: '1,200.00' }, { a: 'Solution set-up', b: '1', c: '2,250.00', d: '2,250.00' }, { a: 'Support, monthly', b: '3', c: '300.00', d: '900.00' }],
+      tables: kv([['Lines', 'A heavy rule above the header row, hairlines between rows. No vertical lines, no boxes, no shading except the recommended option.'], ['Header row', 'Mono, 7 pt, caps, Ash.'], ['Numbers', 'JetBrains Mono, right-aligned, two decimals, thousands separators.'], ['Totals', 'Right half of the page; the final total is bold with a heavy rule above it.'], ['Dates', 'DD/MM/YYYY in tables; "13 November 2026" in running text.'], ['References', 'HRY-0001 for invoices, HRY-Q- quotes, HRY-R- receipts, HRY-PO- orders.'], ['Currency', 'State it once, in the header or the total line, not on every figure.']]),
+      writing: kv([['Lead with the answer', 'The first sentence says what the reader needs to know or do.'], ['One recommendation', 'Proposals recommend one option and say why.'], ['Plain words', 'Business language, not technology language.'], ['Short', 'If a sentence works without a word, remove the word.'], ['Placeholders', '[Square brackets] mark every field to replace. None may remain.'], ['Names', 'Always "Hary", never "HARY" in running text.'], ['Sign-off', '"Kind regards," then name and role.']]),
+      checklist: ['Every [bracketed] placeholder is replaced.', 'The reference number is unique and follows the series.', 'Names, amounts and dates have been checked twice.', 'Tax and legal details match the current registration.', 'Totals add up; currency is stated once.', 'Page numbers and the legal footer are present.', 'The fonts are installed, or the PDF has been checked.', 'Exported to PDF and named HARY_[Type]_[Ref].pdf.', 'Sent from a Hary email address with the signature.']
+    };
+  }
+}
+</script>
+</body>
+</html>

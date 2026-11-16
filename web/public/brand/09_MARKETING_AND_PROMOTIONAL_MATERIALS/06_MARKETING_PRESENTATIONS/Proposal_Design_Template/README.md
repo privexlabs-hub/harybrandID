@@ -1,0 +1,1 @@
+The proposal template (cover plus inner report page with an options table) lives in **11_BUSINESS_DOCUMENT_TEMPLATES/HARY_Business_Documents.dc.html**, so there's only one version to maintain. Open it, edit the text, and Print → Save as PDF.

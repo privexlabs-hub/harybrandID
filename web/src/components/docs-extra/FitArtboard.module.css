@@ -1,0 +1,15 @@
+.measure { width: 100%; }
+.slot { position: relative; overflow: hidden; }
+.board {
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  transform-origin: top left;
+}
+@media print {
+  .measure { max-width: none !important; width: auto; }
+  .slot { height: auto !important; overflow: visible; }
+  .board { position: relative; transform: none !important; }
+}

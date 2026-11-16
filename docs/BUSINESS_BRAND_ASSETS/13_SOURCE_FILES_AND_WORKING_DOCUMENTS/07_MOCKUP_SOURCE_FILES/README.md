@@ -1,0 +1,1 @@
+hary-mockup-generator.js: the master copy of the mockup scene helpers (surface, shadow, MOCKUP label). The copy in 10_BRAND_MOCKUPS_AND_PRESENTATION/07_MOCKUP_SOURCE_FILES is kept for that folder's structure; edit this one and copy it across.

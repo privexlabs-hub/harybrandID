@@ -1,0 +1,1 @@
+Front and back sources. Edit the name, role and contact layers only. Then export PDF/X-4 with 3 mm bleed (or send the SVG to the designer). Print_Ready_PDF holds a two-page PDF: page 1 front, page 2 back.

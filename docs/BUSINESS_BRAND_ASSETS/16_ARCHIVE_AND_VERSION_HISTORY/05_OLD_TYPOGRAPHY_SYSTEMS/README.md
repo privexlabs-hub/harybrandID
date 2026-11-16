@@ -1,0 +1,1 @@
+No typography files were produced before approval. Recorded for history: Round 4 compared Schibsted Grotesk and Red Hat Display with Instrument Sans; Instrument Sans was chosen (see "Hary Identity R4.dc.html").

@@ -1,0 +1,1 @@
+Instrument Sans and JetBrains Mono, both SIL Open Font License 1.1. See 04_COLOUR_AND_TYPOGRAPHY/03_TYPOGRAPHY/Font_Licence_Information.

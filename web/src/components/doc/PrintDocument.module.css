@@ -1,0 +1,34 @@
+.desk {
+  min-height: 100vh;
+  padding: 48px 24px;
+  text-wrap: pretty;
+}
+.desk :is(h1, h2, h3, h4) { text-wrap: balance; }
+.measure { width: 100%; max-width: 297mm; margin: 0 auto; }
+.stack { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+/* The slot reserves the scaled footprint so stacked pages don't overlap. */
+.slot {
+  width: calc(var(--page-w) * var(--page-scale));
+  height: calc(var(--page-h) * var(--page-scale));
+  flex: none;
+}
+.page {
+  position: relative;
+  width: var(--page-w);
+  height: var(--page-h);
+  overflow: hidden;
+  box-sizing: border-box;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .08), 0 8px 24px rgba(0, 0, 0, .06);
+  transform: scale(var(--page-scale));
+  transform-origin: top left;
+}
+@media (max-width: 640px) { .desk { padding: 16px 16px 48px; } }
+@media print {
+  .desk { padding: 0; background: none !important; min-height: 0; }
+  .measure { max-width: none; }
+  .stack { gap: 0; display: block; }
+  .slot { width: auto; height: auto; }
+  .page { transform: none; box-shadow: none; break-after: page; page-break-after: always; }
+  .slot:last-child .page { break-after: auto; page-break-after: auto; }
+}

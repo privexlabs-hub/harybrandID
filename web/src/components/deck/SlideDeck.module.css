@@ -1,0 +1,164 @@
+.host {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+.stage {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.canvas {
+  position: relative;
+  flex-shrink: 0;
+  transform-origin: center center;
+  background: #fff;
+  /* Faint ring so a dark slide's edge stays visible on the dark letterbox. */
+  box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.12);
+}
+.slot {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.slot[data-active] {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.slide {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Bottom-centre controls: fade in on navigation / pointer movement. */
+.overlay {
+  position: fixed;
+  left: 50%;
+  bottom: 22px;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  background: #000;
+  color: #fff;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-feature-settings: "tnum" 1;
+  letter-spacing: 0.01em;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 6px) scale(0.92);
+  transform-origin: center bottom;
+  filter: blur(6px);
+  transition: opacity 260ms ease, transform 260ms cubic-bezier(.2, .8, .2, 1), filter 260ms ease;
+  user-select: none;
+}
+.overlay[data-visible],
+.overlay:focus-within {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, 0) scale(1);
+  filter: blur(0);
+}
+.btn {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  min-width: 28px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease;
+}
+.btn:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+.btn:active { background: rgba(255, 255, 255, 0.18); }
+.btn[aria-pressed="true"] { background: rgba(255, 255, 255, 0.18); color: #fff; }
+.btn svg { width: 14px; height: 14px; display: block; }
+.text { font-size: 11px; font-weight: 500; letter-spacing: 0.02em; padding: 0 10px 0 12px; gap: 6px; }
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.88);
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 4px;
+}
+.count { font-variant-numeric: tabular-nums; font-weight: 500; padding: 0 8px; min-width: 42px; text-align: center; }
+.sep { color: rgba(255, 255, 255, 0.45); margin: 0 3px; font-weight: 400; }
+.total { color: rgba(255, 255, 255, 0.55); }
+.divider { width: 1px; height: 14px; background: rgba(255, 255, 255, 0.18); margin: 0 2px; }
+
+.notes {
+  position: fixed;
+  right: 16px;
+  bottom: 72px;
+  z-index: 60;
+  width: min(420px, calc(100vw - 32px));
+  max-height: 40vh;
+  overflow: auto;
+  padding: 14px 16px 16px;
+  background: #000;
+  color: #fff;
+  border-radius: 12px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+.notesHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+.notes p { margin: 8px 0 0; }
+
+/* Print: every slide in document flow at the design size, one per page. */
+@media print {
+  .host { position: static; inset: auto; overflow: visible; background: none !important; }
+  .stage { position: static; display: block; }
+  .canvas { transform: none !important; width: auto !important; height: auto !important; visibility: visible !important; background: none; box-shadow: none; }
+  .slot {
+    position: relative;
+    inset: auto;
+    width: var(--deck-w);
+    height: var(--deck-h);
+    contain: size;
+    opacity: 1 !important;
+    visibility: visible !important;
+    overflow: hidden;
+    break-after: page;
+    page-break-after: always;
+    break-inside: avoid;
+  }
+  .slot:last-child { break-after: auto; page-break-after: auto; }
+  .overlay, .notes { display: none !important; }
+}

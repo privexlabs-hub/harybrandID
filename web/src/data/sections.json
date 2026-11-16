@@ -1,0 +1,872 @@
+[
+  {
+    "n": "01",
+    "k": "01_PRIMARY_LOGO",
+    "t": "Primary logo",
+    "d": "The approved master logo and its technical exports.",
+    "s": "P",
+    "next": "Convert the SVG masters to AI, EPS and a print PDF after the first press proof.",
+    "cov": [
+      {
+        "l": "Master logo (SVG)",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Vector files: SVG",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Vector files: AI · EPS · editable PDF",
+        "s": "W",
+        "note": "Convert the SVG masters in a desktop vector editor"
+      },
+      {
+        "l": "PNG exports on 5 backgrounds",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "High resolution: 3000 and 4000 px",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Print-ready CMYK PDF",
+        "s": "W",
+        "note": "After the press proof"
+      },
+      {
+        "l": "Logo reference",
+        "s": "R",
+        "note": "Hub → Approved logo reference"
+      }
+    ]
+  },
+  {
+    "n": "02",
+    "k": "02_LOGO_VARIATIONS",
+    "t": "Logo variations",
+    "d": "Approved configurations of the same logo for different uses.",
+    "s": "R",
+    "next": "Add a PDF export of each variation alongside the print work.",
+    "cov": [
+      {
+        "l": "Horizontal · 4 colours",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Stacked · 4 colours",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Standalone symbol · 4 colours",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Small sizes 16–48 px",
+        "s": "R",
+        "note": "Same artwork, no optical variant"
+      },
+      {
+        "l": "App icon",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Monogram",
+        "s": "N",
+        "note": "Not part of the identity, by design"
+      },
+      {
+        "l": "Monochrome",
+        "s": "R",
+        "note": "Covered by the Black and White files"
+      },
+      {
+        "l": "Favicon · social · website · email · watermark",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "PDF export per variation",
+        "s": "W",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "n": "03",
+    "k": "03_BRAND_GUIDELINES",
+    "t": "Brand guidelines",
+    "d": "The official manual: how Hary looks, speaks and is applied.",
+    "s": "R",
+    "next": "Add a consistency checklist and an editable Figma version.",
+    "cov": [
+      {
+        "l": "Complete brand manual (16 pp)",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Brand foundation",
+        "s": "R",
+        "note": "Also in this hub, section 00"
+      },
+      {
+        "l": "Logo guidelines",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Visual identity",
+        "s": "P",
+        "note": "Iconography, photography and illustration styles not yet defined"
+      },
+      {
+        "l": "Brand communication",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Applications",
+        "s": "P",
+        "note": "No packaging"
+      },
+      {
+        "l": "Consistency checklist",
+        "s": "W",
+        "note": ""
+      },
+      {
+        "l": "Editable .fig",
+        "s": "W",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "n": "04",
+    "k": "04_COLOUR_AND_TYPOGRAPHY",
+    "t": "Colour and typography",
+    "d": "Official colour values, fonts and type rules.",
+    "s": "P",
+    "next": "Match Pantone references from physical swatches at the first proof.",
+    "cov": [
+      {
+        "l": "Primary and secondary palette",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "HEX · RGB · CMYK values",
+        "s": "R",
+        "note": "CMYK is a screen conversion"
+      },
+      {
+        "l": "Pantone references",
+        "s": "W",
+        "note": "From physical swatch books"
+      },
+      {
+        "l": "Contrast guide",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Fonts and licences",
+        "s": "R",
+        "note": "SIL OFL, Google Fonts"
+      },
+      {
+        "l": "Type hierarchy",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "CSS tokens",
+        "s": "R",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "n": "05",
+    "k": "05_BRAND_VISUAL_ELEMENTS",
+    "t": "Visual elements",
+    "d": "The supporting graphic language beyond the logo.",
+    "s": "P",
+    "next": "Commission photography to the brief, then fill 05_PHOTOGRAPHY/Approved_Brand_Images.",
+    "cov": [
+      {
+        "l": "Patterns",
+        "s": "N",
+        "note": "Tested and rejected: the cut disappears at pattern scale"
+      },
+      {
+        "l": "Graphic shapes: Ground Line, Crop, Symbol Frame",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Decorative elements",
+        "s": "N",
+        "note": "Not used, by design"
+      },
+      {
+        "l": "Primary icon set · 20 icons + sprite",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Supporting icons",
+        "s": "N",
+        "note": "Add only when needed, to the same spec"
+      },
+      {
+        "l": "Social media icons",
+        "s": "R",
+        "note": "Use official platform files; policy written"
+      },
+      {
+        "l": "Custom brand icons",
+        "s": "N",
+        "note": "The symbol is never used as an icon"
+      },
+      {
+        "l": "Illustrations",
+        "s": "N",
+        "note": "Not used; diagrams allowed"
+      },
+      {
+        "l": "Photography",
+        "s": "W",
+        "note": "Brief written; no images yet"
+      },
+      {
+        "l": "Solid backgrounds",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Textures, pattern and gradient backgrounds",
+        "s": "N",
+        "note": "Not used, by design"
+      },
+      {
+        "l": "Visual element guidelines · 9 pp",
+        "s": "R",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "n": "06",
+    "k": "06_SOCIAL_MEDIA_ASSETS",
+    "t": "Social media",
+    "d": "70 editable social templates with PNG exports, plus guidelines.",
+    "s": "R",
+    "next": "Write real post copy and replace image placeholders; export finals as _FINAL.",
+    "cov": [
+      {
+        "l": "Instagram: feed square and portrait · 8",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Instagram carousels: educational, promotional, informational, storytelling · 12",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Instagram stories: announcement, promotion, testimonial, poll, general · 5",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Instagram reels: cover, overlay, end screen · 3",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Instagram highlights: 6 covers + 6 icons",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Facebook: feed, link, cover, story, promotion · 5",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "LinkedIn: posts, banner, document carousel, announcement · 7",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "TikTok: cover, overlay, end screen · 3",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "YouTube: banner, 2 thumbnails, end screen · 4",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "General: 11 content types",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Social media guidelines · 7 pp",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Profile icons",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Real post content and photography",
+        "s": "W",
+        "note": "Needs copy and the commissioned images"
+      }
+    ]
+  },
+  {
+    "n": "07",
+    "k": "07_DIGITAL_BRAND_ASSETS",
+    "t": "Digital assets",
+    "d": "Website, email, presentation, app and advertising assets with a digital application guide.",
+    "s": "R",
+    "next": "Host the email images, then test the newsletter in Outlook, Gmail and Apple Mail.",
+    "cov": [
+      {
+        "l": "Header and footer logos",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Favicon set",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Website banners, share image, backgrounds",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Website icons and section graphics",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Website illustrations",
+        "s": "N",
+        "note": "Not used, by design"
+      },
+      {
+        "l": "Email signature, header, footer",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Newsletter template (HTML)",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Email banners",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "PowerPoint theme · 5 masters",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Google Slides theme",
+        "s": "R",
+        "note": "Same .pptx, imported"
+      },
+      {
+        "l": "Presentation cover, backgrounds, graphics",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "App icons and splash screens",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Interface icons and app branding",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Web banners and display ads · 6 IAB sizes",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Promotional ads and campaign graphics",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Digital brand application guide · 8 pp",
+        "s": "R",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "n": "08",
+    "k": "08_PRINT_AND_STATIONERY",
+    "t": "Print and stationery",
+    "d": "Business cards, letterheads, envelopes, office stationery, ID, promotional print and stickers, each with source, print PDF and preview.",
+    "s": "R",
+    "next": "Request hard proofs on the chosen paper; match Pantone references.",
+    "cov": [
+      {
+        "l": "Business cards: front, back, print PDF",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Letterhead and continuation sheet",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Envelopes DL, C5, C4",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Notepad, memo pad, folder, document cover, sticky note",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Staff ID, name badge, access card",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Flyer, brochure, poster, banner, roll-up, backdrop",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Stickers",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Packaging boxes, bags, labels, tags",
+        "s": "N",
+        "note": "No physical products"
+      },
+      {
+        "l": "Packaging inserts",
+        "s": "N",
+        "note": "Use the welcome card in 09"
+      },
+      {
+        "l": "Print production guide · 5 pp",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Hard proofs and Pantone matching",
+        "s": "W",
+        "note": "Needs a printer"
+      }
+    ]
+  },
+  {
+    "n": "09",
+    "k": "09_MARKETING_AND_PROMOTIONAL_MATERIALS",
+    "t": "Marketing",
+    "d": "Company profile, service brochure and decks, campaign concept, print ads, customer cards, event materials and presentations.",
+    "s": "P",
+    "next": "Replace placeholder content with real services, client results and approved quotes.",
+    "cov": [
+      {
+        "l": "Company profile · 7 pp + grid + PDF",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Service brochure and service presentation",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Product presentation and catalogue",
+        "s": "N",
+        "note": "Hary sells services"
+      },
+      {
+        "l": "Campaign concept board · print ads",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Key visuals, digital ads, adaptations",
+        "s": "R",
+        "note": "Masters in 07; campaign versions stored here"
+      },
+      {
+        "l": "Thank-you, welcome, promotional cards",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Client information sheet",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Event invitation, roll-up, counter, badge, agenda",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Sales and partnership presentations",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Proposal template",
+        "s": "R",
+        "note": "Lives in 11"
+      },
+      {
+        "l": "Real content: services, results, quotes",
+        "s": "W",
+        "note": "Needs approval"
+      }
+    ]
+  },
+  {
+    "n": "10",
+    "k": "10_BRAND_MOCKUPS_AND_PRESENTATION",
+    "t": "Mockups",
+    "d": "18 labelled mockups built from the production files, plus a 13-page brand presentation.",
+    "s": "R",
+    "next": "Commission photography, then replace flat mockups with photographic scenes where useful.",
+    "cov": [
+      {
+        "l": "Logo mockups: light, dark, emboss, application",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Stationery mockups",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Stickers mockup",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Product packaging, bags, labels",
+        "s": "N",
+        "note": "No physical products"
+      },
+      {
+        "l": "Digital mockups: website, mobile, email, social",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Physical: fascia, reception, ID, notebook",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Brand presentation · 4 parts, 13 pp",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Photographic mockups",
+        "s": "W",
+        "note": "Needs photography"
+      }
+    ]
+  },
+  {
+    "n": "11",
+    "k": "11_BUSINESS_DOCUMENT_TEMPLATES",
+    "t": "Business documents",
+    "d": "21 editable Word templates on one document frame, plus the formatting guide.",
+    "s": "R",
+    "next": "Confirm tax, registration and payment fields with your accountant.",
+    "cov": [
+      {
+        "l": "Financial: invoice, receipt, quotation, PO, payment confirmation",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Correspondence: letter, memo, notice, announcement",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Proposals: business, partnership, project, service",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Internal: report, minutes, agenda, company form",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Client: welcome, onboarding, service information, feedback",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Formatting guide · 5 pp",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Tax and legal fields",
+        "s": "W",
+        "note": "Confirm locally"
+      }
+    ]
+  },
+  {
+    "n": "12",
+    "k": "12_LICENCES_AND_LEGAL_DOCUMENTATION",
+    "t": "Licences and legal",
+    "d": "Real font licences and records; labelled legal templates awaiting review; trademark status recorded.",
+    "s": "P",
+    "next": "Fill in legal details, have a lawyer review the templates, sign; instruct a trademark search.",
+    "cov": [
+      {
+        "l": "Ownership declaration, schedule, IP assignment",
+        "s": "W",
+        "note": "Templates, awaiting legal review"
+      },
+      {
+        "l": "Design, service and handover agreements",
+        "s": "W",
+        "note": "Templates, awaiting legal review"
+      },
+      {
+        "l": "Font licences (SIL OFL 1.1) and usage record",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Image and graphic licences",
+        "s": "N",
+        "note": "None in use; register ready"
+      },
+      {
+        "l": "Trademark search",
+        "s": "W",
+        "note": "Not carried out; brief ready"
+      },
+      {
+        "l": "Trademark application / registration",
+        "s": "W",
+        "note": "Not filed"
+      },
+      {
+        "l": "Usage rights, permission form, usage policy",
+        "s": "W",
+        "note": "Templates / draft"
+      },
+      {
+        "l": "Legal documentation index",
+        "s": "R",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "n": "13",
+    "k": "13_SOURCE_FILES_AND_WORKING_DOCUMENTS",
+    "t": "Source files",
+    "d": "Editable sources in the 8 requested folders; generators feed the Brand Studio.",
+    "s": "R",
+    "next": "Create native AI/FIG files from the SVGs if a designer needs them.",
+    "cov": [
+      {
+        "l": "Logo geometry",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Guideline sources (mapped)",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Social, print, digital generators",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Document builder and specs",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Mockup generator",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Shared resources",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Native AI, PSD, FIG, INDD",
+        "s": "W",
+        "note": "Not created; how-to in README"
+      }
+    ]
+  },
+  {
+    "n": "14",
+    "k": "14_EXPORTS_AND_FINAL_DELIVERABLES",
+    "t": "Final exports",
+    "d": "Approved files only: the logo set (SVG, PNG, PDF). Everything else awaits approval.",
+    "s": "P",
+    "next": "Approve templates in the Brand Studio, then copy them here as _FINAL.",
+    "cov": [
+      {
+        "l": "Logo exports SVG, PNG, PDF",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Logo EPS",
+        "s": "W",
+        "note": "Export from SVG in Illustrator/Affinity"
+      },
+      {
+        "l": "Document, social, print, digital exports",
+        "s": "W",
+        "note": "Awaiting approval"
+      },
+      {
+        "l": "CMYK print files",
+        "s": "W",
+        "note": "Printer converts at proof"
+      },
+      {
+        "l": "MP4",
+        "s": "N",
+        "note": "No video assets"
+      },
+      {
+        "l": "Final asset index",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Project handover document",
+        "s": "R",
+        "note": "Template; sign at handover"
+      }
+    ]
+  },
+  {
+    "n": "15",
+    "k": "15_BRAND_ASSET_USAGE_GUIDES",
+    "t": "Usage guides",
+    "d": "14 editable usage guides (.docx), also in the Brand Studio.",
+    "s": "R",
+    "next": "Fill in approvers and turnaround times.",
+    "cov": [
+      {
+        "l": "Logo usage · 2",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Template usage · 3",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "File format guides · 3",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Production guides · 3",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Brand maintenance · 3",
+        "s": "R",
+        "note": "Names are placeholders"
+      }
+    ]
+  },
+  {
+    "n": "16",
+    "k": "16_ARCHIVE_AND_VERSION_HISTORY",
+    "t": "Archive",
+    "d": "Archive in the 10 requested folders, with three version registers.",
+    "s": "R",
+    "next": "Log every future change in the revision log.",
+    "cov": [
+      {
+        "l": "Previous and rejected logo concepts",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Old guidelines",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Superseded palettes and typography",
+        "s": "R",
+        "note": "Recorded; no files existed"
+      },
+      {
+        "l": "Previous social templates, superseded print",
+        "s": "R",
+        "note": ""
+      },
+      {
+        "l": "Old digital assets, previous exports",
+        "s": "N",
+        "note": "Empty"
+      },
+      {
+        "l": "Version history, revision log, superseded register",
+        "s": "R",
+        "note": ""
+      }
+    ]
+  }
+]

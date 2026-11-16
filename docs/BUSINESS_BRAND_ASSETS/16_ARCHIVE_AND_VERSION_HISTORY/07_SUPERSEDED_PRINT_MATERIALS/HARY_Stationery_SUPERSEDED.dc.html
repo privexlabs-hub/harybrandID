@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E4E1DA;font-family:'Instrument Sans',system-ui,sans-serif;color:#171A19;-webkit-font-smoothing:antialiased}
+a{color:#171A19}a:hover{color:#5F6E6A}
+*{box-sizing:border-box}
+</style>
+</helmet>
+
+<section style="padding:80px;display:flex;flex-direction:column;gap:48px">
+  <div style="display:flex;flex-direction:column;gap:10px;max-width:900px">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">08 Print and stationery · v01 · drawn at true size in mm</span>
+    <span style="font-size:44px;font-weight:500;letter-spacing:-.025em">Stationery</span>
+    <span style="font-size:18px;line-height:1.5;color:#3D413F">Every item uses the same 8 mm margin, logo position and type sizes. Print files need 3 mm bleed: extend the charcoal grounds past the trim when you export for press. Bracketed text is placeholder. Paper suggestion: uncoated warm white, 350 gsm for cards and 100–120 gsm for letterhead.</span>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#3D413F">BC-01 · Business card 85 × 55 mm · front / back</span>
+    <div style="display:flex;gap:32px;transform:scale(2);transform-origin:top left;height:calc(55mm * 2);width:calc(178mm * 2)">
+      <div data-screen-label="Card front" style="width:85mm;height:55mm;background:#FFFFFF;display:flex;flex-direction:column;justify-content:space-between;padding:6mm">
+        <img src="../02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg" alt="Hary" style="height:5.6mm;width:auto;align-self:flex-start">
+        <div style="display:flex;flex-direction:column;gap:.8mm"><span style="font-size:8.5pt;font-weight:600">[Name Surname]</span><span style="font-size:7pt;color:#3D413F">[Role]</span><div style="height:.6mm"></div><span style="font-size:7pt;line-height:1.45">[name@hary.com]<br>[+00 000 000 000]<br>[hary.com]</span></div>
+      </div>
+      <div data-screen-label="Card back" style="width:85mm;height:55mm;background:#171A19;display:flex;flex-direction:column;justify-content:space-between;padding:6mm;position:relative;overflow:hidden">
+        <svg viewBox="0 0 100 89.31" style="position:absolute;right:-14mm;top:-10mm;width:62mm;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#5F6E6A"></path></svg>
+        <span></span>
+        <span style="font-size:7pt;color:#F3F1EB;position:relative">Build without the unnecessary.</span>
+      </div>
+    </div></div>
+
+  <div style="display:flex;gap:56px;align-items:flex-start;flex-wrap:wrap">
+    <div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#3D413F">LH-01 · Letterhead A4 210 × 297 mm</span>
+      <div data-screen-label="Letterhead" style="width:210mm;height:297mm;background:#FFFFFF;display:flex;flex-direction:column;padding:16mm 20mm 14mm">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start"><img src="../02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg" alt="Hary" style="height:7.5mm;width:auto"><span style="font-size:8pt;line-height:1.5;text-align:right;color:#3D413F">[Street address]<br>[City, postcode]<br>[hary.com]</span></div>
+        <div style="margin-top:28mm;display:flex;flex-direction:column;gap:5mm;font-size:10.5pt;line-height:1.55">
+          <span>[Recipient name]<br>[Company]<br>[Address]</span>
+          <span style="color:#3D413F">[Date]</span>
+          <span style="font-weight:600">[Subject line]</span>
+          <span>Dear [Name],</span>
+          <span>[Body text: Instrument Sans 10.5 pt on 15.5 pt leading, left aligned. Lead with the answer, then the reason.]</span>
+          <span>Kind regards,<br><br>[Name]<br><span style="color:#3D413F">[Role]</span></span>
+        </div>
+        <div style="margin-top:auto;display:flex;flex-direction:column;gap:3mm"><div style="height:.8pt;background:#171A19"></div><div style="display:flex;justify-content:space-between;font-size:7pt;color:#5E625F"><span>[Hary legal entity name] · [Registered number] · [Registered address]</span><span>Build without the unnecessary.</span></div></div>
+      </div></div>
+
+    <div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#3D413F">LH-02 · Continuation sheet A4</span>
+      <div data-screen-label="Continuation" style="width:210mm;height:297mm;background:#FFFFFF;display:flex;flex-direction:column;padding:16mm 20mm 14mm">
+        <img src="../02_LOGO_VARIATIONS/03_STANDALONE_ICON/Charcoal/HARY_Symbol_Charcoal_v01.svg" alt="Hary" style="height:6mm;width:auto;align-self:flex-start">
+        <span style="margin-top:20mm;font-size:10.5pt;line-height:1.55;color:#3D413F">[Continued text]</span>
+        <div style="margin-top:auto;display:flex;justify-content:space-between;font-size:7pt;color:#5E625F"><span>[Hary legal entity name]</span><span>Page [2]</span></div>
+      </div></div>
+
+    <div style="display:flex;flex-direction:column;gap:48px">
+      <div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#3D413F">EN-01 · DL envelope 220 × 110 mm</span>
+        <div data-screen-label="DL envelope" style="width:220mm;height:110mm;background:#FFFFFF;display:flex;flex-direction:column;justify-content:space-between;padding:10mm">
+          <div style="display:flex;flex-direction:column;gap:2mm"><img src="../02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg" alt="Hary" style="height:6mm;width:auto;align-self:flex-start"><span style="font-size:7pt;color:#5E625F">[Return address]</span></div>
+          <div style="align-self:center;width:90mm;height:38mm;border:.5pt dashed #D9D6CE;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:7pt;color:#5E625F">ADDRESS WINDOW · per postal standard</div>
+        </div></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#3D413F">CS-01 · Compliment slip 210 × 99 mm</span>
+        <div data-screen-label="Compliment slip" style="width:210mm;height:99mm;background:#F3F1EB;display:flex;justify-content:space-between;padding:12mm 14mm">
+          <div style="display:flex;flex-direction:column;justify-content:space-between"><img src="../02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg" alt="Hary" style="height:7mm;width:auto;align-self:flex-start"><div style="display:flex;flex-direction:column;gap:3mm"><span style="font-size:16pt;font-weight:500;letter-spacing:-.02em">With compliments</span><div style="height:1.4pt;width:42mm;background:#171A19"></div></div></div>
+          <span style="font-size:8pt;line-height:1.5;text-align:right;color:#3D413F;align-self:flex-end">[Address]<br>[hary.com]</span>
+        </div></div>
+      <div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#3D413F">ID-01 · Staff ID / name badge 86 × 54 mm (CR80)</span>
+        <div style="display:flex;gap:32px;transform:scale(2);transform-origin:top left;height:calc(86mm * 2);width:calc(54mm * 2)">
+          <div data-screen-label="ID card" style="width:54mm;height:86mm;background:#171A19;color:#F3F1EB;display:flex;flex-direction:column;justify-content:space-between;padding:5mm">
+            <img src="../02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="Hary" style="height:4.6mm;width:auto;align-self:flex-start">
+            <div style="width:24mm;height:30mm;background:#3D413F;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:5pt;color:#B9BCB8">PHOTO</div>
+            <div style="display:flex;flex-direction:column;gap:.6mm"><span style="font-size:10pt;font-weight:600">[Name]</span><span style="font-size:7pt;color:#C9CCC7">[Role]</span></div>
+          </div>
+        </div></div>
+    </div>
+  </div>
+</section>
+</x-dc>
+</body>
+</html>

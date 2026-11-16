@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Hary digital brand application guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="./doc-page.js"></script>
+<style>
+doc-page:not(:defined){visibility:hidden}
+body{margin:0;font-family:'Instrument Sans',system-ui,sans-serif;color:#171A19;-webkit-font-smoothing:antialiased}
+a{color:#171A19;text-decoration:underline;text-underline-offset:2px}
+a:hover{color:#5F6E6A}
+*{box-sizing:border-box}
+</style>
+</helmet>
+
+<doc-page size="a4" orientation="landscape">
+
+<section class="page" data-screen-label="01 Cover" style="background:#171A19;color:#F3F1EB;display:flex;flex-direction:column;justify-content:space-between;padding:16mm 18mm;position:relative;overflow:hidden">
+  <svg viewBox="0 0 100 89.31" style="position:absolute;right:-34mm;top:-26mm;width:190mm;height:auto"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#5F6E6A"></path></svg>
+  <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:9pt;letter-spacing:.06em;text-transform:uppercase;color:#B9BCB8;position:relative"><span>07 Digital brand assets</span><span>Version 1.0 · November 2026</span></div>
+  <div style="display:flex;flex-direction:column;gap:7mm;position:relative">
+    <span style="font-size:40pt;font-weight:600;letter-spacing:-.04em;line-height:.95">Digital brand<br>application guide</span>
+    <div style="height:3pt;width:62mm;background:#F3F1EB"></div>
+    <span style="font-size:11.5pt;color:#E4E1DA">Website · Email · Presentations · Applications · Digital advertising</span>
+  </div>
+  <img src="../../02_LOGO_VARIATIONS/01_HORIZONTAL/Ivory/HARY_Logo_Horizontal_Ivory_v01.svg" alt="Hary" style="height:9mm;width:auto;align-self:flex-start;position:relative">
+</section>
+
+<section class="page" data-screen-label="02 Principles" style="background:#F3F1EB;display:grid;grid-template-columns:1fr 1.35fr;gap:14mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;justify-content:space-between">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">01 Principles</span>
+    <div style="display:flex;flex-direction:column;gap:5mm">
+      <span style="font-size:28pt;font-weight:500;letter-spacing:-.03em;line-height:1.05">On screen, Hary should feel the way it works: clear, quick and without clutter.</span>
+      <span style="font-size:10.5pt;line-height:1.55;color:#3D413F">Every digital touchpoint uses the same five parts as print and social: a label, a headline, the Ground Line, body text and the logo. Nothing is added for digital alone.</span>
+    </div>
+    <div style="background:#171A19;color:#F3F1EB;padding:5mm 6mm;font-size:10.5pt;line-height:1.45"><strong style="font-weight:600">Live text first.</strong> Where a platform can render HTML text, use it. Use images of text only where the platform requires them (ads, email banners, share images).</div>
+  </div>
+  <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19">
+    <sc-for list="{{ principles }}" as="p" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:44mm 1fr;gap:5mm;padding:3.4mm 0;border-bottom:.5pt solid #D9D6CE;font-size:10.5pt;line-height:1.45"><span style="font-weight:600">{{ p.t }}</span><span style="color:#2B2F2D">{{ p.d }}</span></div></sc-for>
+  </div>
+</section>
+
+<section class="page" data-screen-label="03 Website" style="background:#FFFFFF;display:grid;grid-template-columns:1.2fr 1fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;gap:4mm">
+    <div style="border:.5pt solid #D9D6CE;background:#F3F1EB;display:flex;flex-direction:column">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:4mm 6mm;background:#FFFFFF;border-bottom:.5pt solid #ECE9E2"><img src="../01_WEBSITE_ASSETS/Header_Logo/HARY_Logo_Website_Charcoal_v01.svg" alt="" style="height:5mm;width:auto"><div style="display:flex;gap:5mm;align-items:center;font-size:8pt"><span>How it works</span><span>About</span><span style="background:#171A19;color:#F3F1EB;padding:1.4mm 3mm">Talk to Hary</span></div></div>
+      <div style="padding:12mm 6mm 10mm;display:flex;flex-direction:column;gap:3mm"><span style="font-family:'JetBrains Mono',monospace;font-size:7pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">Business clarity</span><span style="font-size:22pt;font-weight:600;letter-spacing:-.04em;line-height:.98">Know what your business needs. Then make it work.</span><div style="height:1.6pt;width:52mm;background:#171A19"></div></div>
+      <div style="background:#171A19;color:#C9CCC7;display:flex;justify-content:space-between;align-items:center;padding:4mm 6mm;font-size:7pt"><img src="../01_WEBSITE_ASSETS/Footer_Logo/HARY_Logo_Footer_Ivory_v01.svg" alt="" style="height:4mm;width:auto"><span>Build without the unnecessary.</span></div>
+    </div>
+    <span style="font-size:9pt;line-height:1.5;color:#5E625F">The header logo sits at 24–28 px on the left margin, with navigation on the right. Footers are Charcoal with the Ivory logo at 20–24 px.</span>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">02 Website</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">Type does the work. Images support it.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45">
+      <sc-for list="{{ web }}" as="r" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:30mm 1fr;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE"><span style="color:#5E625F">{{ r.k }}</span><span>{{ r.v }}</span></div></sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="04 Email" style="background:#F3F1EB;display:grid;grid-template-columns:1fr 1.2fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:grid;place-items:center">
+    <div style="width:78mm;background:#FFFFFF;box-shadow:0 0 0 .5pt #D9D6CE;display:flex;flex-direction:column">
+      <img src="../02_EMAIL_BRANDING/Email_Headers/HARY_Email_Header_1200x240_v01.png" alt="" style="width:100%;height:auto;display:block">
+      <div style="padding:5mm 5mm 0;display:flex;flex-direction:column;gap:2.4mm"><span style="font-family:'JetBrains Mono',monospace;font-size:5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">[Month YYYY] · [Issue 01]</span><span style="font-size:11pt;font-weight:600;letter-spacing:-.03em;line-height:1.05">[Main headline: the useful point.]</span><div style="height:.8pt;width:24mm;background:#171A19"></div><span style="font-size:6.5pt;line-height:1.55;color:#3D413F">[Two or three sentences. Lead with the answer, then the reason.]</span><span style="align-self:flex-start;background:#171A19;color:#F3F1EB;font-size:6pt;padding:1.6mm 3mm">[Read the guide]</span></div>
+      <img src="../02_EMAIL_BRANDING/Email_Banner_Assets/HARY_Email_Banner_Guide_1200x600_v01.png" alt="" style="width:100%;height:auto;display:block;margin-top:5mm">
+      <div style="background:#171A19;color:#C9CCC7;padding:4mm 5mm;font-size:5.5pt;line-height:1.6"><span style="color:#F3F1EB">Build without the unnecessary.</span><br>[Legal entity] · Unsubscribe</div>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">03 Email</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">600 px wide, one main story, readable without images.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45">
+      <sc-for list="{{ email }}" as="r" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:30mm 1fr;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE"><span style="color:#5E625F">{{ r.k }}</span><span>{{ r.v }}</span></div></sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="05 Presentations" style="background:#FFFFFF;display:grid;grid-template-columns:1.2fr 1fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm;align-content:center">
+    <img src="../03_PRESENTATION_ASSETS/Presentation_Cover/HARY_Slide_Cover_1920x1080_v01.png" alt="" style="width:100%;height:auto;display:block">
+    <img src="../03_PRESENTATION_ASSETS/Presentation_Graphics/HARY_Slide_Process_3Step_1920x1080_v01.png" alt="" style="width:100%;height:auto;display:block;box-shadow:0 0 0 .5pt #D9D6CE">
+    <img src="../03_PRESENTATION_ASSETS/Presentation_Graphics/HARY_Slide_Chart_Style_1920x1080_v01.png" alt="" style="width:100%;height:auto;display:block;box-shadow:0 0 0 .5pt #D9D6CE">
+    <img src="../03_PRESENTATION_ASSETS/Presentation_Backgrounds/HARY_Slide_Background_Crop_1920x1080_v01.png" alt="" style="width:100%;height:auto;display:block">
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">04 Presentations</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">One idea per slide. The headline is the point.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45">
+      <sc-for list="{{ slides }}" as="r" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:30mm 1fr;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE"><span style="color:#5E625F">{{ r.k }}</span><span>{{ r.v }}</span></div></sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="06 Applications" style="background:#F3F1EB;display:grid;grid-template-columns:1fr 1.2fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:flex;gap:6mm;align-items:center;justify-content:center">
+    <img src="../04_APPLICATION_ASSETS/Splash_Screens/HARY_App_Splash_1290x2796_v01.png" alt="" style="height:118mm;width:auto;display:block;border-radius:6mm">
+    <div style="display:flex;flex-direction:column;gap:5mm;align-items:center">
+      <img src="../04_APPLICATION_ASSETS/App_Icons/HARY_AppIcon_Charcoal_512px_v01.png" alt="" style="width:28mm;height:28mm;border-radius:6.3mm;display:block">
+      <img src="../04_APPLICATION_ASSETS/App_Icons/HARY_AppIcon_Charcoal_512px_v01.png" alt="" style="width:14mm;height:14mm;border-radius:3.2mm;display:block">
+      <span style="font-family:'JetBrains Mono',monospace;font-size:6.5pt;color:#5E625F;text-align:center">Corner mask is<br>applied by the OS</span>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">05 Applications</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">The symbol alone, on Charcoal.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45">
+      <sc-for list="{{ apps }}" as="r" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:30mm 1fr;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE"><span style="color:#5E625F">{{ r.k }}</span><span>{{ r.v }}</span></div></sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="07 Digital advertising" style="background:#FFFFFF;display:grid;grid-template-columns:1.25fr 1fr;gap:12mm;padding:16mm 18mm">
+  <div style="display:flex;flex-direction:column;gap:3mm;justify-content:center">
+    <img src="../05_DIGITAL_ADVERTISING/Web_Banners/HARY_Banner_Leaderboard_v01.png" alt="" style="width:100%;height:auto;display:block">
+    <div style="display:flex;gap:3mm;align-items:flex-start">
+      <img src="../05_DIGITAL_ADVERTISING/Display_Ads/HARY_Display_HalfPage_v01.png" alt="" style="width:30%;height:auto;display:block">
+      <img src="../05_DIGITAL_ADVERTISING/Display_Ads/HARY_Display_WideSkyscraper_v01.png" alt="" style="width:16%;height:auto;display:block">
+      <div style="flex:1;display:flex;flex-direction:column;gap:3mm"><img src="../05_DIGITAL_ADVERTISING/Display_Ads/HARY_Display_MediumRectangle_v01.png" alt="" style="width:100%;height:auto;display:block"><img src="../05_DIGITAL_ADVERTISING/Promotional_Ads/HARY_Promo_MediumRectangle_v01.png" alt="" style="width:100%;height:auto;display:block"></div>
+    </div>
+    <img src="../05_DIGITAL_ADVERTISING/Web_Banners/HARY_Banner_Mobile_v01.png" alt="" style="width:46%;height:auto;display:block">
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5mm;justify-content:center">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:#5E625F">06 Digital advertising</span>
+    <span style="font-size:20pt;font-weight:500;letter-spacing:-.02em;line-height:1.1">One message, one button, recognisable at a glance.</span>
+    <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:9.5pt;line-height:1.45">
+      <sc-for list="{{ ads }}" as="r" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:30mm 1fr;padding:2.4mm 0;border-bottom:.5pt solid #D9D6CE"><span style="color:#5E625F">{{ r.k }}</span><span>{{ r.v }}</span></div></sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-screen-label="08 Specifications" style="background:#F3F1EB;display:flex;flex-direction:column;gap:4mm;padding:13mm 16mm">
+  <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:16pt;font-weight:500;letter-spacing:-.02em">07 Specifications and files</span><span style="font-family:'JetBrains Mono',monospace;font-size:7.5pt;color:#5E625F">All paths relative to 07_DIGITAL_BRAND_ASSETS</span></div>
+  <div style="display:flex;flex-direction:column;border-top:1.2pt solid #171A19;font-size:8.4pt;line-height:1.3">
+    <div style="display:grid;grid-template-columns:44mm 30mm 1fr 70mm;gap:3mm;padding:1.8mm 0;border-bottom:.5pt solid #D9D6CE;font-family:'JetBrains Mono',monospace;font-size:6.5pt;text-transform:uppercase;color:#5E625F"><span>Asset</span><span>Size (px)</span><span>Use / note</span><span>Folder</span></div>
+    <sc-for list="{{ specs }}" as="d" hint-placeholder-count="20"><div style="display:grid;grid-template-columns:44mm 30mm 1fr 70mm;gap:3mm;padding:1.55mm 0;border-bottom:.5pt solid #ECE9E2;align-items:baseline"><span style="font-weight:600">{{ d.a }}</span><span style="font-family:'JetBrains Mono',monospace">{{ d.s }}</span><span style="color:#3D413F">{{ d.n }}</span><span style="font-family:'JetBrains Mono',monospace;font-size:6.8pt;color:#5E625F">{{ d.f }}</span></div></sc-for>
+  </div>
+  <div style="margin-top:auto;display:flex;justify-content:space-between;gap:6mm;font-size:8.5pt;border-top:1.2pt solid #171A19;padding-top:3mm"><span><strong style="font-weight:600">Colour tokens:</strong> <span style="font-family:'JetBrains Mono',monospace;font-size:7.5pt">--hary-charcoal #171A19 · --hary-ivory #F3F1EB · --hary-white #FFFFFF · --hary-slate #5F6E6A · --hary-graphite #3D413F</span></span><span style="font-family:'JetBrains Mono',monospace;font-size:7.5pt;color:#5E625F">Build without the unnecessary.</span></div>
+</section>
+
+</doc-page>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const done = () => { const d = document.querySelector('doc-page'); const s = d && d.shadowRoot && d.shadowRoot.querySelector('.sheet'); return s && s.classList.contains('paginated'); };
+    const kick = () => { const d = document.querySelector('doc-page'); if (d && d._measure) d._measure(); };
+    const start = Date.now();
+    this.pg = setInterval(() => { kick(); if (done() || Date.now() - start > 15000) clearInterval(this.pg); }, 250);
+    this.onLoad = () => kick();
+    window.addEventListener('load', this.onLoad);
+  }
+  componentWillUnmount() { clearInterval(this.pg); window.removeEventListener('load', this.onLoad); }
+  renderVals() {
+    const kv = a => a.map(r => ({ k: r[0], v: r[1] }));
+    return {
+      principles: [
+        ['Same five parts','Label, headline, Ground Line, body and logo, in the same positions as print and social.'],
+        ['Live text first','HTML text in Instrument Sans wherever the platform allows it.'],
+        ['Colour by role','Charcoal for text and actions, Ivory and White for grounds, Slate only as the Crop or a single chart highlight.'],
+        ['Sharp corners','Buttons, cards and images are square-cornered (2 px radius at most), like the symbol\u2019s flat.'],
+        ['One device','A Ground Line, a Crop or a Symbol Frame per screen or unit, never two.'],
+        ['Accessible','Text contrast at least 4.5 : 1. Body at least 16 px on web and email. Touch targets at least 44 px.'],
+        ['Masters stay master','Files in 07 are copies for convenience. The logo masters live in 01 and 02.']
+      ].map(p => ({ t: p[0], d: p[1] })),
+      web: kv([['Header logo','Horizontal, 24–28 px high, left margin. Links to the home page'],['Footer','Charcoal ground, Ivory logo 20–24 px, tagline, legal line'],['Favicon','favicon.svg (adapts to dark mode) plus PNG fallbacks and apple-touch-icon'],['Hero','HTML headline 48–72 px, weight 600, −4%; Ground Line under it'],['Buttons','Charcoal fill, Ivory 16 px text weight 500, padding 14 × 24 px, square corners'],['Share image','1200 × 630, set as og:image on every page without its own'],['Icons','Brand line icons, 20–24 px, 1.5 stroke, currentColor']]),
+      email: kv([['Width','600 px; images supplied at 2× (1200 px)'],['Header','Logo image 600 × 120 on Ivory'],['Type','Headline 30–36 px weight 600; body 16 px; Helvetica/Arial fallback'],['Images','Every image has meaningful alt text; the email must make sense with images blocked'],['Button','Table-based, Charcoal with Ivory text; never an image'],['Footer','Ivory logo on Charcoal, legal entity, address, unsubscribe link'],['Signature','Text plus a 160 × 40 logo; no banners or quotes']]),
+      slides: kv([['Theme','HARY_Presentation_Theme_v01.pptx: 5 masters, brand theme colours, Instrument Sans'],['Google Slides','Import the same .pptx; no separate file to maintain'],['Size','16:9, 1920 × 1080 (13.33 × 7.5 in)'],['Headline','38–54 pt, weight 600; states the point, not the topic'],['Body','18 pt minimum; nothing under 12 pt'],['Charts','Charcoal bars, one Slate highlight, JetBrains Mono labels, always a source line'],['Logo','Full logo on Title and Close; symbol only on content slides']]),
+      apps: kv([['App icon','Ivory symbol on Charcoal, symbol 50% of the canvas, supplied square; the OS rounds it'],['Splash','Symbol at 24% of the width, centred on Charcoal. No wordmark or tagline'],['Android 12+','System splash API: adaptive icon plus background #171A19'],['Store graphic','Google Play feature 1024 × 500'],['Interface','Charcoal text on White/Ivory; secondary text Graphite'],['Icons','Sprite: <use href="#hary-icon-…">'],['Tokens','App_Branding/HARY_Colour_Tokens_v01.css']]),
+      ads: kv([['Units','IAB standard: 728×90, 970×250, 320×50, 300×250, 300×600, 160×600'],['Layout','Charcoal ground; logo left or top-left; button last'],['Copy','Headline of 6 words or fewer; one button label'],['Offers','Use the Promotional_Ads versions; terms in the landing page, not the ad'],['File size','Static under 150 KB; check each network\u2019s spec'],['Border','Add a 1 px #D9D6CE border if the page background matches the ad'],['Animation','HTML5: max 15 s, 3 loops, end on the static frame']]),
+      specs: [
+        ['Header logo','24–28 high','Horizontal, Charcoal / Ivory','01_WEBSITE_ASSETS/Header_Logo'],
+        ['Footer logo','20–24 high','Horizontal or symbol, Ivory on Charcoal','01_WEBSITE_ASSETS/Footer_Logo'],
+        ['Favicon set','16–512','SVG plus PNG, apple-touch, Android','01_WEBSITE_ASSETS/Favicon'],
+        ['Hero banner','1920 × 800','Only where an image is required','01_WEBSITE_ASSETS/Website_Banners'],
+        ['Share image','1200 × 630','Default og:image','01_WEBSITE_ASSETS/Website_Banners'],
+        ['Section background','1920 × 1080','Crop, dark or light','01_WEBSITE_ASSETS/Website_Backgrounds'],
+        ['Icons','24','20 line icons plus sprite','01_WEBSITE_ASSETS/Website_Icons'],
+        ['Email header','1200 × 240','Displays at 600 × 120','02_EMAIL_BRANDING/Email_Headers'],
+        ['Email banner','1200 × 600','Displays at 600 × 300','02_EMAIL_BRANDING/Email_Banner_Assets'],
+        ['Newsletter','600 wide','HTML, tables, inline styles','02_EMAIL_BRANDING/Newsletter_Templates'],
+        ['Email footer · signature','600 / 160 × 40','HTML blocks','02_EMAIL_BRANDING'],
+        ['PowerPoint theme','1920 × 1080','5 masters; also for Google Slides','03_PRESENTATION_ASSETS/PowerPoint_Theme'],
+        ['Slide backgrounds','1920 × 1080','Ivory, White, Charcoal, Crop','03_PRESENTATION_ASSETS/Presentation_Backgrounds'],
+        ['Slide graphics','1920 × 1080','Chart style, 3-step process','03_PRESENTATION_ASSETS/Presentation_Graphics'],
+        ['App icon','1024 / 512 / 180','Square; OS applies the mask','04_APPLICATION_ASSETS/App_Icons'],
+        ['Splash','1290 × 2796 · 1080 × 2400','iOS / Android','04_APPLICATION_ASSETS/Splash_Screens'],
+        ['Store feature','1024 × 500','Google Play','04_APPLICATION_ASSETS/App_Branding'],
+        ['Display ads','6 IAB sizes','Standard message','05_DIGITAL_ADVERTISING/Web_Banners · Display_Ads'],
+        ['Promotional ads','300×250 · 300×600 · 1080²','Offer versions','05_DIGITAL_ADVERTISING/Promotional_Ads'],
+        ['Campaign graphics','1920 × 1080 · 1200 × 628','Key visual and landscape','05_DIGITAL_ADVERTISING/Campaign_Graphics']
+      ].map(d => ({ a: d[0], s: d[1], n: d[2], f: d[3] }))
+    };
+  }
+}
+</script>
+</body>
+</html>

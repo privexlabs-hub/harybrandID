@@ -1,0 +1,13 @@
+/* HARY colour + type tokens, for developers */
+:root{
+  --hary-charcoal:#171A19;
+  --hary-ivory:#F3F1EB;
+  --hary-white:#FFFFFF;
+  --hary-slate:#5F6E6A;
+  --hary-stone:#D9D6CE;
+  --hary-mist:#ECE9E2;
+  --hary-graphite:#3D413F;
+  --hary-ash:#5E625F;
+  --hary-font-sans:'Instrument Sans', 'Helvetica Neue', Arial, sans-serif;
+  --hary-font-mono:'JetBrains Mono', ui-monospace, monospace;
+}

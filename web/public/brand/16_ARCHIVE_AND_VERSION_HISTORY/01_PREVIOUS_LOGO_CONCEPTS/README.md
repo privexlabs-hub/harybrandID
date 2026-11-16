@@ -1,0 +1,2 @@
+- Rounds 1–3 (Threshold, Keystone, Convergence): full record in "Hary Identity.dc.html" at the project root; Round 3 files in Round3_Keystone
+- Round 4 (12 concepts, A1 recommended): "Hary Identity R4.dc.html" at the project root; A1 concept sketch here
