@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Logo } from "@/components/brand/Logo";
+import { ColorControl } from "@/components/studio/ColorControl";
 import { asset } from "@/lib/assets";
 import { ROUTES } from "@/lib/routes";
 import { applyImage, hasImageSlot, previewSize, setSize, showGuides, svgDataUrl } from "@/lib/studio/compose";
@@ -15,6 +16,7 @@ import { loadEdits, saveEdits, type Edits } from "@/lib/studio/storage";
 import { CATS, deriveFields, filePath, nameOf, paramsOf, setPath, sizeOf, thumbPath, hum, type Path } from "./model";
 
 const LOGO_SVG = "02_LOGO_VARIATIONS/01_HORIZONTAL/Charcoal/HARY_Logo_Horizontal_Charcoal_v01.svg";
+const FALLBACK_THUMB = "data:image/svg+xml;charset=utf-8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 89.31" width="48" height="48"><path d="M19.1 89.31A50 50 0 1 1 80.9 89.31Z" fill="#171A19"/></svg>');
 const mono = "font-mono text-[11px] uppercase tracking-[.06em] text-ash";
 const errMsg = (e: unknown) => (e instanceof Error ? e.message : String(e));
 
@@ -94,7 +96,7 @@ export function Studio() {
   const gm = new Map<string, StudioTemplate[]>();
   list.forEach((x) => { const parts = x.dir.split("/"); const g = hum(parts[1] || parts[0]); gm.set(g, [...(gm.get(g) ?? []), x]); });
 
-  const { fields, toggles, nums } = deriveFields(t, P, engine.icons);
+  const { fields, toggles, nums, colors } = deriveFields(t, P, engine.icons);
   const isArt = t.lib !== "doc" && t.lib !== "m", isDoc = t.lib === "doc", isMock = t.lib === "m", isPrint = t.lib === "p";
   const hasImage = isArt && hasImageSlot(outlined);
 
@@ -169,7 +171,8 @@ export function Studio() {
                     className={`grid cursor-pointer grid-cols-[48px_minmax(0,1fr)] items-center gap-[10px] border-0 px-[14px] py-[7px] text-left text-charcoal hover:bg-mist ${x.id === t.id ? "bg-mist" : "bg-transparent"}`}
                   >
                     <span className="grid h-12 w-12 place-items-center overflow-hidden bg-mist">
-                      <img src={asset(thumbPath(x))} alt="" loading="lazy" width={48} height={48} className="block h-12 w-12 object-contain" />
+                      <img src={asset(thumbPath(x))} alt="" loading="lazy" width={48} height={48} className="block h-12 w-12 object-contain"
+                        onError={(e) => { if (e.currentTarget.src !== FALLBACK_THUMB) e.currentTarget.src = FALLBACK_THUMB; }} />
                     </span>
                     <span className="flex min-w-0 flex-col gap-[2px]">
                       <span className="text-[13px] leading-[1.3] font-medium">{nameOf(x)}</span>
@@ -228,6 +231,15 @@ export function Studio() {
                 />
               </label>
             ))}
+            {isArt && colors.length > 0 && (
+              <>
+                <span className={`mt-[6px] ${mono}`}>Colours</span>
+                <span className="-mt-[8px] text-[12px] leading-[1.5] text-ash">Pick a preset or paste any colour code. Leave on default to keep the approved design.</span>
+                {colors.map((f) => (
+                  <ColorControl key={`${t.id}:${f.key}:${resetKey}`} k={f.key} label={f.label} v={f.v} dark={f.dark} onChange={(hex) => update([f.key], hex)} />
+                ))}
+              </>
+            )}
             {toggles.length > 0 && (
               <>
                 <span className={`mt-[6px] ${mono}`}>Options</span>

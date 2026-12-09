@@ -41,8 +41,7 @@ export function setPath(t: StudioTemplate, edits: Edits, path: (string | number)
   return e;
 }
 
-const LB: Record<string, string> = { head: "Headline", body: "Body", label: "Label", page: "Page number", num: "Number", attr: "Attribution", quote: "Quote", btn: "Button", terms: "Terms", q: "Question", a: "Answer", day: "Day", month: "Month", caption: "Caption", kicker: "Kicker", handle: "Handle", name: "Name", role: "Role", contact: "Contact", address: "Address", legal: "Legal line", ret: "Return text", sub: "Subtitle", web: "Web address", rows: "Row", steps: "Step", flap: "Flap item", coverHead: "Cover headline", coverLabel: "Cover label", flapLabel: "Flap label", rsvp: "RSVP", event: "Event", kv: "Key visual note", formats: "Formats", nums: "Figure", noLabel: "Number label" };
-const NL: Record<string, string> = { hs: "Headline size", ns: "Number size", qs: "Quote size", pt: "Headline size (pt)", fw: "Frame width (0–1)", imgH: "Image height", img: "Image height", rightSafe: "Right safe zone", m: "Margin", lh: "Logo height" };
+const LB: Record<string, string> = { head: "Headline", body: "Body", label: "Label", page: "Page number", num: "Number", attr: "Attribution", quote: "Quote", btn: "Button", terms: "Terms", q: "Question", a: "Answer", day: "Day", month: "Month", caption: "Caption", kicker: "Kicker", handle: "Handle", name: "Name", role: "Role", contact: "Contact", address: "Address", legal: "Legal line", ret: "Return text", sub: "Subtitle", web: "Web address", rows: "Row", steps: "Step", flap: "Flap item", coverHead: "Cover headline", coverLabel: "Cover label", flapLabel: "Flap label", rsvp: "RSVP", event: "Event", kv: "Key visual note", formats: "Formats", nums: "Figure", noLabel: "Number label" };const NL: Record<string, string> = { hs: "Headline size", ns: "Number size", qs: "Quote size", pt: "Headline size (pt)", fw: "Frame width (0–1)", imgH: "Image height", img: "Image height", rightSafe: "Right safe zone", m: "Margin", lh: "Logo height" };
 const TL: Record<string, string> = { dark: "Dark background", crop: "Show the Crop", photo: "Portrait photo", atTop: "Headline at top", sticker: "Sticker zone", img: "Use photo" };
 const BL: Record<string, string> = { h1: "Title", h2: "Heading", label: "Label", p: "Paragraph", field: "Field label" };
 
@@ -50,11 +49,16 @@ export type Path = (string | number)[];
 export interface TextField { key: string; label: string; v: string; rows: number; path: Path }
 export interface ToggleField { key: string; label: string; v: boolean }
 export interface NumField { key: string; label: string; v: number }
+export interface ColorField { key: string; label: string; v: string; dark: boolean }
+
+/** Colour slots: shown as pickers, not text fields. `""` = template default. */
+export const COLOR_LABELS: Record<string, string> = { bg: "Background", fg: "Text", fg2: "Supporting text", mut: "Muted labels" };
+const isColorKey = (k: string) => k in COLOR_LABELS;
 
 const rowsFor = (v: string) => Math.min(6, Math.max(1, Math.ceil(v.length / 34) + (v.split("\n").length - 1)));
 
 export function deriveFields(t: StudioTemplate, P: Params & DocParams, icons: string[]) {
-  const fields: TextField[] = [], toggles: ToggleField[] = [], nums: NumField[] = [];
+  const fields: TextField[] = [], toggles: ToggleField[] = [], nums: NumField[] = [], colors: ColorField[] = [];
   const add = (label: string, path: Path, v: string) => fields.push({ key: path.join("."), label, v, rows: rowsFor(v), path });
   const walk = (v: unknown, path: Path, label: string) => {
     if (typeof v === "string") { if (icons.includes(v)) return; add(label, path, v); }
@@ -70,10 +74,11 @@ export function deriveFields(t: StudioTemplate, P: Params & DocParams, icons: st
   } else {
     Object.keys(P).forEach((k) => {
       const v = P[k];
+      if (isColorKey(k) && typeof v === "string") { colors.push({ key: k, label: COLOR_LABELS[k], v: v, dark: !!t.dark }); return; }
       if (typeof v === "boolean") toggles.push({ key: k, label: TL[k] || k, v });
       else if (typeof v === "number") nums.push({ key: k, label: NL[k] || k, v });
       else walk(v, [k], LB[k] || k);
     });
   }
-  return { fields, toggles, nums };
+  return { fields, toggles, nums, colors };
 }

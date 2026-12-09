@@ -45,6 +45,8 @@ export interface Params {
   pt?: number; noLabel?: string; coverHead?: string; coverLabel?: string; flapLabel?: string; flap?: string[][];
   steps?: string[][]; web?: string; n?: number; tpt?: number; bpt?: number; labels?: boolean; nums?: string[][];
   kv?: string; formats?: string; rsvp?: string; event?: string;
+  // studio colour overrides ("" = template default)
+  fg?: string; fg2?: string; mut?: string;
 }
 export type Layout = (W: number, H: number, p: Params) => string;
 export interface ArtTemplate { dir: string; file: string; W: number; H: number; kind: string; p: Params; title: string; use: string }
@@ -253,6 +255,19 @@ export function createSocial(env: SocialEnv) {
     return out + stackUp([q, G(GL(m, q.w * 0.618, 84 * s * 0.06, C.ch), 84 * s * 0.34), G(a, 56 * s)], ly - 120 * s).svg + LG(m, ly, lh, C.ch);
   };
 
+  // ---- normal everyday posts (Instagram, TikTok, Twitter/X, Facebook, LinkedIn) ----
+  L.post = function (W, H, p) {
+    const s = Math.min(W, 1080) / 1080, m = 96 * s, lh = 58 * s, ly = H - m - lh, dark = !!p.dark;
+    const fg = p.fg || (dark ? C.iv : C.ch), hs = (p.hs || (W >= H ? 84 : 96)) * s, maxW = W - 2 * m;
+    const head = T({ text: p.head, size: hs, lh: 0.98, fill: fg, x: m, maxW: maxW, id: "HEADLINE" });
+    const items: El[] = [head, G(GL(m, head.w * 0.618, hs * 0.06, fg), hs * 0.34)];
+    if (p.body) items.push(G(T({ text: p.body, wt: 400, size: 36 * s, lh: 1.4, fill: p.fg2 || (dark ? C.lt : C.gr), x: m, maxW: Math.min(maxW, 840 * s), id: "BODY" }), 48 * s));
+    let out = BG(W, H, p.bg || (dark ? C.ch : C.iv));
+    if (p.label) out += label(p.label, s, p.mut || (dark ? C.lb : C.ash), m, m);
+    if (p.handle) out += T({ text: p.handle, wt: "mono", size: 26 * s, fill: p.mut || (dark ? C.lb : C.ash), x: W - m, anchor: "end", id: "HANDLE" }).svg(m - 24 * s * 0.28);
+    return out + stackUp(items, ly - 110 * s).svg + LG(m, ly, lh, fg);
+  };
+
   // ---- landscape and banner layouts ----
   L.link = function (W, H, p) {
     const s = H / 630, m = 64 * s, lw = W * 0.6, lh = 40 * s, dark = !!p.dark, fg = dark ? C.iv : C.ch, hs = (p.hs || 58) * s;
@@ -370,6 +385,18 @@ export function createSocial(env: SocialEnv) {
   A(GE + "Events", "GEN_Event", 1080, 1350, "event", { label: "Event", day: "[14]", month: "[Nov 2026]", head: "[Event title: one clear promise.]", rows: [["Clock", "[18:00–19:30]"], ["Location", "[Venue, City] or Online"]], btn: "Register: [link]" }, "Event or webinar");
   A(GE + "FAQs", "GEN_FAQ", 1080, 1350, "faq", { label: "FAQ", q: "Do you sell software?", a: "No. We recommend what fits, including tools you already have." }, "One question, one answer");
   A(GE + "Company_Milestones", "GEN_Milestone", 1080, 1350, "number", { bg: C.iv, label: "Milestone", num: "[100]", body: "businesses helped since [year]. Thank you.", ns: 300 }, "Company milestone");
+
+  // ---- normal everyday posts, per platform ----
+  const TW = SM + "08_X_TWITTER/", NP = "Normal_Posts";
+  A(sq, "IG_Normal_Post_Square", 1080, 1080, "post", { label: "[Topic]", head: "[Your everyday post: one clear line.]", body: "[One supporting sentence, if you need it.]", handle: "[@hary]" }, "Instagram: normal square feed post");
+  A(pt, "IG_Normal_Post_Portrait", 1080, 1350, "post", { label: "[Topic]", head: "[Your everyday post: one clear line.]", body: "[One supporting sentence, if you need it.]", handle: "[@hary]", hs: 100 }, "Instagram: normal portrait feed post (4:5)");
+  A(TT + NP, "TT_Normal_Post_1080x1920", 1080, 1920, "post", { label: "[Topic]", head: "[Your everyday post: one clear line.]", body: "[One supporting sentence, if you need it.]", handle: "[@hary]", hs: 104 }, "TikTok: normal photo-mode post (9:16)");
+  A(TW + NP, "TW_Normal_Post_Square_1080x1080", 1080, 1080, "post", { label: "[Topic]", head: "[Your everyday post: one clear line.]", body: "[One supporting sentence, if you need it.]", handle: "[@hary]" }, "X (Twitter): normal square post");
+  A(TW + NP, "TW_Normal_Post_Landscape_1600x900", 1600, 900, "post", { label: "[Topic]", head: "[Your everyday post: one clear line.]", body: "[One supporting sentence, if you need it.]", handle: "[@hary]", hs: 76 }, "X (Twitter): normal landscape post (16:9)");
+  A(FB + "Feed_Posts", "FB_Normal_Post_Square", 1080, 1080, "post", { label: "[Topic]", head: "[Your everyday post: one clear line.]", body: "[One supporting sentence, if you need it.]", handle: "[@hary]" }, "Facebook: normal square feed post");
+  A(FB + "Feed_Posts", "FB_Normal_Post_Portrait", 1080, 1350, "post", { label: "[Topic]", head: "[Your everyday post: one clear line.]", body: "[One supporting sentence, if you need it.]", handle: "[@hary]", hs: 100 }, "Facebook: normal portrait feed post (4:5)");
+  A(LI + "Company_Posts", "LI_Normal_Post_Square", 1080, 1080, "post", { label: "[Topic]", head: "[Your everyday post: one clear line.]", body: "[One supporting sentence, if you need it.]", handle: "[@hary]" }, "LinkedIn: normal square post");
+  A(LI + "Company_Posts", "LI_Normal_Post_Portrait_1200x627", 1200, 627, "post", { label: "[Topic]", head: "[Your everyday post: one clear line.]", body: "[One supporting sentence, if you need it.]", handle: "[@hary]", hs: 64 }, "LinkedIn: normal landscape post (1.91:1)");
 
   return { templates: X, build: build, ICONS: ICONS, K: { C: C, T: T, G: G, stackUp: stackUp, stackDown: stackDown, GL: GL, SYM: SYM, CROP: CROP, LG: LG, LOGOW: LOGOW, IMG: IMG, BTN: BTN, BG: BG, label: label, guide: guide, svgDoc: svgDoc, L: L, ICON: ICON } };
 }
